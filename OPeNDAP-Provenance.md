@@ -5,8 +5,9 @@
 
 ### What we will cover
 
-### Let's get to it
+This page shows examples for modeling the provenance of different parts of the OPeNDAP system.
 
+### Let's get to it
 
 #### Provenance of an OPeNDAP configuration
 
