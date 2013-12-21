@@ -1,6 +1,7 @@
 ### What is first
 
 * [[OPeNDAP]]
+* Our first sketch of the modeling is on [a hackpad](https://hackpad.com/PROV-of-OpeNDAP-NR2tfskTAEA).
 
 ### What we will cover
 
