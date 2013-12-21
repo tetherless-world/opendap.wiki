@@ -7,3 +7,7 @@ Hyrax is the next generation server from OPeNDAP. It utilizes a modular design t
 
 ***Q:*** How do you load data into an opendap server?
 * You throw the files in a directory and point OPeNDAP at that directory. For example, see http://opendap.rpi.edu/
+
+### What is next?
+
+* [[OPeNDAP Provenance]]
