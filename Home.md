@@ -1,3 +1,3 @@
 http://git2prov.org/
 
-[[Using Prizms]]
+Adding provenance to [[OPeNDAP]] servers [[using Prizms]].
