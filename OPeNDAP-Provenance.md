@@ -7,12 +7,188 @@
 
 ### Let's get to it
 
+
 #### Provenance of an OPeNDAP configuration
 
+```
+@prefix foaf: <http://xmlns.com/foaf/0.1/>.
+@prefix nfo: <http://www.semanticdesktop.org/ontologies/nfo/#> .
+@prefix dcterms: <http://purl.org/dc/terms/license> .
+
+# opendap config points to the data files, served in web at e.g.
+# BES config
+LOAD hdf5_handler/2.1.1
+LOAD ncml_module/1.2.2
+DATA ~/path/to/hdf_4.h5
+
+<http://opendap.tw.rpi.edu/id/opendap/D9IH6677D3I6HDIHD36IHDI7DH>
+    # The hash above is: HASH(config file, BES version that read it)
+    a prov:Agent;
+    prov:wasDerivedFrom
+       <http://opendap.tw.rpi.edu/instances/software/hdf5_handler/2.1.1>,
+       <http://opendap.tw.rpi.edu/instances/software/BES/3.12.0>,
+       <http://opendap.tw.rpi.edu/instances/software/ncml_module/1.2.2/>,
+       <http://opendap.tw.rpi.edu/instances/software/fileout_netcdf/1.2.1>;
+    .
+    prov:wasDerivedFrom :config_file_hash;
+    # b/c BES set it up:
+    prov:wasAttributedTo <http://scm.opendap.org/svn/tags/bes/3.9.2>;
+.
+```
 
 #### Provenance of an OPeNDAP module
 
+```
+<http://opendap.tw.rpi.edu/instances/software/BES>
+    a doap:Project, prov:Entity;
+    doap:name "OPeNDAP Back-End Server (BES)";
+    doap:developer <http://tw.rpi.edu/instances/PatrickWest>;
+    doap:developer <http://tw.rpi.edu/instances/DanHalloway>;
+    doap:developer <http://tw.rpi.edu/instances/James_Gallagher>;
+    doap:developer <http://tw.rpi.edu/instances/NathanPotter>;
+    doap:homepage <http://opendap.org/download/hyrax?q=BES_software>;
+    doap:vendor <http://tw.rpi.edu/instances/OPeNDAP>;
+    doap:repository <http://opendap.tw.rpi.edu/instances/Repository>;
+    doap:bug-database <http://scm.opendap.org/trac/>;
+    doap:release <http://opendap.tw.rpi.edu/instances/software/BES/3.12.0>;
+    doap:description "BES is a high-performance back-end server software framework that allows data providers more flexibility in providing end users views of their data. The current OPeNDAP data objects (DAS, DDS, and DataDDS) are still supported, but now data providers can add new data views, provide new functionality, and new features to their end users through the BES modular design. Providers can add new data handlers, new data objects/views, the ability to define views with constraints and aggregation, the ability to add reporting mechanisms, initialization hooks, and more.";
+    doap:license <http://opendap.tw.rpi.edu/instances/License>;
+.
+    
+<http://opendap.tw.rpi.edu/instances/software/BES/3.12.0>
+    a doap:Version, prov:Entity;
+    prov:specializationOf
+        <http://opendap.tw.rpi.edu/instances/software/BES>;
+    doap:name "BES-3.12.0";
+    doap:revision "3.12.0";
+    doap:download-page <http://opendap.org/download/hyrax/1.9>;
+    doap:repository <http://scm.opendap.org/svn/tags/bes/3.12.0>;
+    doap:license <http://opendap.tw.rpi.edu/instances/License>;
+    doap:created 2013-08-27;
+.
+
+<http://opendap.tw.rpi.edu/instances/Repository>
+    a doap:SVNRepository;
+    doap:location <http://scm.opendap.org/svn/>
+    doap:browse <http://scm.opendap.org/svn/>
+.
+
+<http://opendap.tw.rpi.edu/instances/License>
+    dc:description "This software is distributed under the GNU Lesser General Public License <http://www.gnu.org/licenses/gpl.html>";
+    doap:shortdesc "This software is distributed under the GNU Lesser General Public License <http://www.gnu.org/licenses/gpl.html>";
+    doap:name "GNU LESSER GENERAL PUBLIC LICENSE";
+    rdfs:seeAlso <http://www.gnu.org/licenses/gpl.html>;
+.
+
+<http://tw.rpi.edu/instances/OPeNDAP>
+    a foaf:Organization;
+    foaf:page <http://tw.rpi.edu/web/org/OPeNDAP>;
+    foaf:name "OPeNDAP";
+    tw:hasAcronym "OPeNDAP";
+    foaf:logo <http://tw.rpi.edu/img_org/Opendap-logo.gif">
+    dc:description "Open-source Project for a Network Data Access Protocol (OPeNDAP) is a framework that simplifies all aspects of scientific data networking. OPeNDAP provides software which makes local data accessible to remote locations regardless of local storage format. OPeNDAP also provides tools for transforming existing applications into OPeNDAP clients (i.e. enabling them to remotely access OPeNDAP served data).";
+.
+```
 
 #### Provenance of an OPeNDAP request handling
 
+File formats using URIs from http://provenanceweb.org/instances/dcterms:FileFormat
+
+```
+#
+# Four hdf5 files on the server's local file system:
+#
+:hdf_1 a foaf:Document, prov:Entity; 
+   nfo:fileName   "monday.h5"; 
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/286>;
+.
+:hdf_2 a foaf:Document, prov:Entity; 
+   nfo:fileName   "tuesday.h5";
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/287>
+.
+:hdf_3 a foaf:Document, prov:Entity;
+   nfo:fileName   "wednesday.h5";
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/283>
+.
+:hdf_4 a foaf:Document, prov:Entity; 
+   nfo:fileName   "thursday.h5";
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/282>
+.
+
+<http://test.opendap.org/dap/data/h5/monday.h5>
+
+#
+# User checks boxes, selects "aggregate" with constraints
+#
+
+:dds_of_reading a prov:Entity;
+    dcterms:format opendap:DataDDS;
+    prov:wasGeneratedBy [
+       a prov:Activity;
+       prov:used <http://test.opendap.org/dap/data/h5/monday.h5>,
+                 <http://test.opendap.org/dap/data/h5/tuesday.h5>,
+                 <http://test.opendap.org/dap/data/h5/wednesday.h5>,
+                 <http://test.opendap.org/dap/data/h5/thursday.h5>;
+       prov:wasAssociatedWith
+            <http://opendap.tw.rpi.edu/instances/software/hdf5_handler/2.1.1>;
+    ];
+.
+
+:constrained_dds a prov:Entity;
+    dcterms:format opendap:DataDDS;
+    prov:wasGeneratedBy [
+       a prov:Activity;
+       prov:used :dds_of_reading;
+       prov:wasAssociatedWith 
+          <http://opendap.tw.rpi.edu/instances/software/BES/3.12.0>;
+    ];
+.
+
+:result a foaf:Document;
+    nfo:fileName "thursday.h5";
+    dcterms:format netcdf;
+    prov:wasGeneratedBy [
+        a prov:Activity;
+        prov:used :constrained_dds;
+        prov:wasAssociatedWith
+            <http://opendap.tw.rpi.edu/instances/software/fileout_netcdf/1.2.1>;
+    ]
+.
+
+            
+read by hdf5_handler
+has version 2.1.1
+is of software component hdf5_handler
+which is part of OPeNDAP Back-End Server
+which is part of OPeNDAP Hyrax
+generates a DataDDS, OPeNDAP object
+http://opendap.tw.rpi.edu/instances/software/hdf5_handler/2.1.1
+
+constrained by dap_module
+generates another DataDDS, OPeNDAP object
+http://opendap.tw.rpi.edu/instances/software/BES/3.12.0
+
+aggregated by ncml_module
+has version 1.2.2
+is of software component ncml_module
+generates another DataDDS, OPeNDAP object
+http://opendap.tw.rpi.edu/instances/software/ncml_module/1.2.2/
+
+DataDDS object written out as netcdf4 file
+using fileout_netcdf module from OPeNDAP Hyrax
+http://opendap.tw.rpi.edu/instances/software/fileout_netcdf/1.1.3/
+
+data product, a netcdf file
+```
+
 #### Provenance pingback
+
+http://www.w3.org/TR/prov-aq/#provenance-pingback
+
+```
+200 OK
+S: Link: <http://opendap.tw.rpi.edu/instances/result/provenance>; 
+         rel="http://www.w3.org/ns/prov#has_provenance"
+S: Link: <http://opendap.tw.rpi.edu/instances/result/pingback>; 
+         rel="http://www.w3.org/ns/prov#pingback"
+```
