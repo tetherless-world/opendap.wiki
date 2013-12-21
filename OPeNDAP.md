@@ -2,5 +2,5 @@ OPeNDAP is a distributed system that allows researchers to present their various
 
 Hyrax is the next generation server from OPeNDAP. It utilizes a modular design that employs a light weight Java servlet (aka OLFS) to provide the public-accessible client interface, and a back-end daemon, the BES, to handle the heavy lifting. The BES loads various dynamic modules at run time to handle the loading, manipulation, and transformation of datasets.
 
-http://opendap.org - Main Web site
-http://docs.opendap.org/index.php/Hyrax_-_Installation_Instructions - Hyrax Installation Instructions
+[Main Web Site](http://opendap.org) - 
+[Installation Instructions](http://docs.opendap.org/index.php/Hyrax_-_Installation_Instructions)
