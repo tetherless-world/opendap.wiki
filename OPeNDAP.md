@@ -8,6 +8,8 @@ OPeNDAP can read csv, netcdf, hdf4, hdf5, cedar dbf, cdc, jgofs, fits, freeform 
 
 The [Installation instructions](http://docs.opendap.org/index.php/Hyrax_-_Installation_Instructions) are too informal and not specific enough. Here, we try to provide a more useful outline for how to install OPeNDAP.
 
+A lot of the builds are listed at http://www.opendap.org/pub/source/.
+
 ### Serving data with OPeNDAP
 
 ***Q:*** How do you load data into an opendap server?
