@@ -41,6 +41,13 @@ DATA ~/path/to/hdf_4.h5
 
 #### Provenance of an OPeNDAP module
 
+@Patrick, why did you strip out the links to the SVN? I'm digging them out of the titanpad history:
+
+* http://scm.opendap.org/svn/tags/bes/3.9.2
+* http://scm.opendap.org/svn/tags/hdf5_handler/2.1.1
+* http://scm.opendap.org/svn/tags/bes/3.12.0
+* <http://scm.opendap.org/svn/tags/ncml_module/1.2.2/>;
+
 ```
 <http://opendap.tw.rpi.edu/instances/software/BES>
     a doap:Project, prov:Entity;
@@ -90,6 +97,31 @@ DATA ~/path/to/hdf_4.h5
     tw:hasAcronym "OPeNDAP";
     foaf:logo <http://tw.rpi.edu/img_org/Opendap-logo.gif">
     dc:description "Open-source Project for a Network Data Access Protocol (OPeNDAP) is a framework that simplifies all aspects of scientific data networking. OPeNDAP provides software which makes local data accessible to remote locations regardless of local storage format. OPeNDAP also provides tools for transforming existing applications into OPeNDAP clients (i.e. enabling them to remotely access OPeNDAP served data).";
+.
+
+<http://opendap.tw.rpi.edu/id/opendap/D9IH6677D3I6HDIHD36IHDI7DH>
+    # The hash above is: HASH(config file, BES version that read it)
+    a prov:Agent;
+    prov:wasDerivedFrom
+       <http://scm.opendap.org/svn/tags/hdf5_handler/2.1.1>,
+       <http://scm.opendap.org/svn/tags/bes/3.9.2>,
+       <http://scm.opendap.org/svn/tags/ncml_module/1.2.2/>;
+    .
+    prov:wasDerivedFrom :config_file_hash;
+    # b/c BES set it up:
+    prov:wasAttributedTo <http://scm.opendap.org/svn/tags/bes/3.9.2>;
+.
+ 
+<http://scm.opendap.org/svn/tags/bes/3.9.2>
+   a prov:Entity, doap:Version;
+   prov:specializationOf <http://scm.opendap.org/svn/tags/bes>;
+   doap:revision "3.9.2";
+   dcterms:license <http://creativecommons.org/licenses/by-nd/4.0/>;
+.
+ 
+<http://scm.opendap.org/svn/tags/bes>
+   a doap:Project, prov:Entity;
+   doap:revision <http://scm.opendap.org/svn/tags/bes/3.9.2>;
 .
 ```
 
