@@ -48,7 +48,7 @@ Created dataset for the statsvn'ing of opendap's SVN repository: https://github.
 
 Other projects to analyze SVN:
 
-* [SvnStat](http://sourceforge.net/projects/svnstat/?source=recommended) last updated 2006-10-03 (Uses bash; permits add-ons)
+* [SvnStat](http://sourceforge.net/projects/svnstat/?source=recommended) last updated 2006-10-03
 * [Stat-SCM](http://stat-scm.sourceforge.net) last updated 2009-05-04 (Maven plugin wrapper for StatSVN)
-* [SVNCrawler](http://sourceforge.net/projects/svncrawler/?source=recommended) last updated 2010-08-31
+* [SVNCrawler](http://sourceforge.net/projects/svncrawler/?source=recommended) last updated 2010-08-31 (Uses bash; permits add-ons)
 * [svnplot](https://code.google.com/p/svnplot/) last updated 2013-07-25 (has [comparison to StatSVN](https://code.google.com/p/svnplot/wiki/WhySvnplot)) Uses python and sqlite
