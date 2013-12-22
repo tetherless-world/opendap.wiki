@@ -4,7 +4,7 @@ Approach:
 
 * Model the [provenance of OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance) system and modules using [PROV-O](http://www.w3.org/TR/prov-o/).
     * Use [DOAP](https://github.com/edumbill/doap/wiki) vocabulary to model software components.
-    * Align with http://git2prov.org 's PROV modeling of Git
+    * Align with http://git2prov.org 's PROV modeling of Git.
 * Serve the provenance using [Prizms](https://github.com/timrdf/prizms/wiki).
 * Modify OPeNDAP response handlers to include the provenance of its processing.
     * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) Link in HTTP responses.
