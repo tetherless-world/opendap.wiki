@@ -34,7 +34,7 @@ java -jar /path/to/statsvn.jar /path/to/module/logfile.log /path/to/module
 
 This command creates the HTML reports in the current directory.
 
-[User Manual](http://wiki.statsvn.org/User%20Manual.ashx) outlines the command line arguments. Of interest:
+The [User Manual](http://wiki.statsvn.org/User%20Manual.ashx) outlines the command line arguments. Of interest:
 * `-cache-dir`
 * `-tags '.*'`
 * `-xml`
