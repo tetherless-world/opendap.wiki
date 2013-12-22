@@ -5,7 +5,7 @@
 
 ### What we will cover
 
-How to use StatSVN against an SVN repository, and what we can do with the results.
+How to use StatSVN against an SVN repository (in particular, https://scm.opendap.org/svn/), and what we can do with the results.
 
 ### Let's get to it.
 
