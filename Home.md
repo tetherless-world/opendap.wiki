@@ -7,6 +7,6 @@ Approach:
     * Align with modeling by http://git2prov.org
 * Serve the provenance using [Prizms](https://github.com/timrdf/prizms/wiki).
 * Modify OPeNDAP response handlers to include the provenance of its processing.
-    * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) HTTP Link in response.
-    * Include [prov:pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback) HTTP Link in response.
+    * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) Link in HTTP responses.
+    * Include [prov:pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback) Link in HTTP responses.
 
