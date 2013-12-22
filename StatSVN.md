@@ -38,6 +38,8 @@ This command creates the HTML reports in the current directory.
 
 apt-get can install statsvn; see `apt-cache search subversion | grep statsvn`
 
+Created dataset for the statsvn'ing of opendap's SVN repository: https://github.com/tetherless-world/opendap/tree/master/data/source/opendap-org/statsvn
+
 ### What is next
 
 Two other projects to analyze SVN:
