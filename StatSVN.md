@@ -43,7 +43,7 @@ Created dataset for the statsvn'ing of opendap's SVN repository: https://github.
 
 ### What is next
 
-Two other projects to analyze SVN:
+Other projects to analyze SVN:
 
 * [SvnStat](http://sourceforge.net/projects/svnstat/?source=recommended) last updated 2006-10-03
 * [Stat-SCM](http://stat-scm.sourceforge.net) last updated 2009-05-04
