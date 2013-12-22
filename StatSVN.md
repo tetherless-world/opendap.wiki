@@ -1,6 +1,6 @@
 ### What is first
 
-* [[OPeNDAP Provenance]]
+* Our objective: [[OPeNDAP Provenance]]
 * http://statsvn.org (last active 2010-03-07)
 * http://git2prov.org is [almost](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) very much in line with what we want, but it's for Git not SVN.
 
