@@ -231,3 +231,7 @@ S: Link: <http://opendap.tw.rpi.edu/instances/result/provenance>;
 S: Link: <http://opendap.tw.rpi.edu/instances/result/pingback>; 
          rel="http://www.w3.org/ns/prov#pingback"
 ```
+
+### What is next?
+
+* [[StatSVN]] to analyze an SVN repository.
