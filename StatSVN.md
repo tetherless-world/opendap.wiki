@@ -8,3 +8,28 @@
 How to use StatSVN against an SVN repository, and what we can do with the results.
 
 ### Let's get to it.
+
+**Quick start** at http://wiki.statsvn.org, says:
+
+First, download StatSVN.
+
+Check out a working copy of your project from Subversion. You need the SVN command line client in your PATH, version 1.3 or higher. Typically, the command looks like this:
+
+```
+svn co svn://server/repo/trunk/modulename
+```
+
+Create a Subversion log file:
+
+```
+svn log -v --xml > logfile.log
+```
+
+Run StatSVN:
+
+```
+java -jar /path/to/statsvn.jar /path/to/module/logfile.log /path/to/module
+```
+
+This command creates the HTML reports in the current directory.
+
