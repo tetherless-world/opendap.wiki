@@ -35,6 +35,9 @@ java -jar /path/to/statsvn.jar /path/to/module/logfile.log /path/to/module
 This command creates the HTML reports in the current directory.
 
 
+
+apt-get can install statsvn; see `apt-cache search subversion | grep statsvn`
+
 ### What is next
 
 Two other projects to analyze SVN:
