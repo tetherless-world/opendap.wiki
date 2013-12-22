@@ -5,7 +5,12 @@ Hyrax is the next generation server from OPeNDAP. It utilizes a modular design t
 OPeNDAP can read csv, netcdf, hdf4, hdf5, cedar dbf, cdc, jgofs, fits, freeform formats.
 
 [Main Web Site](http://opendap.org) - 
-[Installation Instructions](http://docs.opendap.org/index.php/Hyrax_-_Installation_Instructions)
+
+### Installing OPeNDAP
+
+The [Installation instructions](http://docs.opendap.org/index.php/Hyrax_-_Installation_Instructions) are too informal and not specific enough.
+
+### Serving data with OPeNDAP
 
 ***Q:*** How do you load data into an opendap server?
 * You throw the files in a directory and point OPeNDAP at that directory. For example, see http://opendap.rpi.edu/
