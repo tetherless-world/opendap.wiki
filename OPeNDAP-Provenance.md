@@ -11,7 +11,7 @@ This page shows examples for modeling the provenance of different parts of the O
 
 ### Let's get to it
 
-https://scm.opendap.org/svn/ contains a lot of the software modules, and it could be analyzed to determine contribution attribution. That attribution could be modeled in PROV similar to git2prov.org does ([with improvements](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov)).
+https://scm.opendap.org/svn/ contains a lot of the software modules, and it could be analyzed to determine contribution attribution. That attribution could be modeled in PROV similar to git2prov.org does ([with improvements](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov)). Stackoverflow talks [about analyzing SVN repositories](http://stackoverflow.com/questions/960213/svn-analysis-tool) and mentions statssvn.org and [svnplot](http://code.google.com/p/svnplot/).
 
 #### Provenance of an OPeNDAP configuration
 
