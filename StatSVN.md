@@ -33,3 +33,10 @@ java -jar /path/to/statsvn.jar /path/to/module/logfile.log /path/to/module
 
 This command creates the HTML reports in the current directory.
 
+
+### What is next
+
+Two other projects to analyze SVN:
+
+* [SVNCrawler](http://sourceforge.net/projects/svncrawler/?source=recommended) last updated 2010-08-31
+* [SvnStat](http://sourceforge.net/projects/svnstat/?source=recommended) last updated 2006-10-03
