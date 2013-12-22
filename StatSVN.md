@@ -8,7 +8,7 @@
 
 How to use StatSVN against an SVN repository (in particular, https://scm.opendap.org/svn/), and what we can do with the results.
 
-### Let's get to it.
+### Let's get to it
 
 **Quick start** at http://wiki.statsvn.org, says:
 
