@@ -48,3 +48,4 @@ Two other projects to analyze SVN:
 * [SvnStat](http://sourceforge.net/projects/svnstat/?source=recommended) last updated 2006-10-03
 * [Stat-SCM](http://stat-scm.sourceforge.net) last updated 2009-05-04
 * [SVNCrawler](http://sourceforge.net/projects/svncrawler/?source=recommended) last updated 2010-08-31
+* [svnplot](https://code.google.com/p/svnplot/) last updated 2013-07-25
