@@ -8,6 +8,12 @@ This page will describe the SVN Log XML format, using the SVN XML log of https:/
 
 ### Let's get to it
 
+The possible `@actions`: `A, D, M, R`
+
+`@kind` is always an empty string.
+
+#### Action A
+
 The first commit:
 ```
    <logentry revision="1">
@@ -20,10 +26,6 @@ The first commit:
       <msg>New repository initialized by cvs2svn.</msg>
    </logentry>
 ```
-
-The possible `@actions`: `A, D, M, R`
-
-`@kind` is always an empty string.
 
 `@action="A"` can have `@copyfrom-path` and `@copyfrom-rev`:
 
@@ -45,6 +47,15 @@ Another example is a bit more readable `/tags/release-1-0-1/libdap/debug.h` was 
 
 ```
 <path kind="" copyfrom-path="/trunk/libdap/debug.h" copyfrom-rev="371" action="A">/tags/release-1-0-1/libdap/debug.h</path>
+```
+
+#### Action R
+
+```
+         <path kind=""
+               copyfrom-path="/branch/release-1-0-patches/DODS/src/clients/ncview/Makefile.in"
+               copyfrom-rev="388"
+               action="R">/tags/release-1-0-1/DODS/src/clients/ncview/Makefile.in</path>
 ```
 
 ### What is next
