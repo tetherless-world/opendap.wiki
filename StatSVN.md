@@ -14,6 +14,9 @@ How to use StatSVN against an SVN repository (in particular, https://scm.opendap
 
 **First, download StatSVN.**
 
+* apt-get can install statsvn; see `apt-cache search subversion | grep statsvn`
+* The jar is also available [on sourceforge](http://sourceforge.net/projects/statsvn/files/statsvn/0.7.0/)
+
 Check out a working copy of your project from Subversion. You need the SVN command line client in your PATH, version 1.3 or higher. Typically, the command looks like this:
 
 ```
@@ -43,8 +46,6 @@ The [User Manual](http://wiki.statsvn.org/User%20Manual.ashx) outlines the comma
 * `-tags '.*'`
 * `-xml`
 
-
-apt-get can install statsvn; see `apt-cache search subversion | grep statsvn`
 
 Created dataset for the statsvn'ing of opendap's SVN repository: https://github.com/tetherless-world/opendap/tree/master/data/source/opendap-org/statsvn
 
