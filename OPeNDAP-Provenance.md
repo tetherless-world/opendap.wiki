@@ -17,7 +17,7 @@ https://scm.opendap.org/svn/ contains a lot of the software modules and it could
 
 Promising sources:
 * SVN provides its log as XML: `svn log -v --xml`: [tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log)
-* [[StatSVN]] processes the SVN XML log into its own summary.
+* [[StatSVN]] processes the SVN XML log into its own summary: [repo-statistics.xml](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/statsvn/version/2013-Dec-22/manual/repo-statistics.xml)
 
 #### Provenance of an OPeNDAP configuration
 
