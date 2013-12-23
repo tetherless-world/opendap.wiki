@@ -26,7 +26,7 @@ Create a Subversion log file:
 svn log -v --xml > logfile.log
 ```
 
-(Our results for the above operation is at [data/source/opendap-org/opendap/version/svn/manual/tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log))
+**(Our results for the above operation are at [data/source/opendap-org/opendap/version/svn/manual/tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log))**
 
 Run StatSVN:
 
