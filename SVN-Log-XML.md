@@ -51,7 +51,7 @@ Another example is a bit more readable (saying "`/tags/release-1-0-1/libdap/debu
 
 #### Action R
 
-389's /tags/release-1-0-1/DODS/src/clients/ncview/Makefile.in was replaced with 388's /branch/release-1-0-patches/DODS/src/clients/ncview/Makefile.in
+389's `/tags/release-1-0-1/DODS/src/clients/ncview/Makefile.in` was replaced with 388's `/branch/release-1-0-patches/DODS/src/clients/ncview/Makefile.in`
 
 ```
    <logentry revision="389">
