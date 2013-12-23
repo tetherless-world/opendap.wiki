@@ -46,7 +46,7 @@ The [User Manual](http://wiki.statsvn.org/User%20Manual.ashx) outlines the comma
 * `-tags '.*'`
 * `-xml`
 
-_(Our invocations are done using [data/source/opendap-org/statsvn/version/2013-Dec-22/retrieve.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/statsvn/version/2013-Dec-22/retrieve.sh#L10) and results are cached at [data/source/opendap-org/statsvn/version/2013-Dec-22/manual.tgz](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/statsvn/version/2013-Dec-22/manual.tgz))_
+_(Our invocations are done using [data/source/opendap-org/statsvn/version/2013-Dec-22/retrieve.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/statsvn/version/2013-Dec-22/retrieve.sh#L10) and the results are cached at [data/source/opendap-org/statsvn/version/2013-Dec-22/manual.tgz](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/statsvn/version/2013-Dec-22/manual.tgz))_
 
 ### What is next
 
