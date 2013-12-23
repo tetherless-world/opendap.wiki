@@ -40,6 +40,13 @@ The possible `@actions`: `A, D, M, R`
       <msg>This commit was manufactured by cvs2svn to create tag 'release-0-9'.</msg>
    </logentry>
 ```
+
+Another example:
+
+```
+<path kind="" copyfrom-path="/trunk/libdap/debug.h" copyfrom-rev="371" action="A">/tags/release-1-0-1/libdap/debug.h</path>
+```
+
 ### What is next
 
 * [[StatSVN]] also uses the SVN XML Log to generate summaries.
