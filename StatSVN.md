@@ -46,8 +46,7 @@ The [User Manual](http://wiki.statsvn.org/User%20Manual.ashx) outlines the comma
 * `-tags '.*'`
 * `-xml`
 
-
-Created dataset for the statsvn'ing of opendap's SVN repository: https://github.com/tetherless-world/opendap/tree/master/data/source/opendap-org/statsvn
+_(Our invocations are done using [data/source/opendap-org/statsvn/version/2013-Dec-22/retrieve.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/statsvn/version/2013-Dec-22/retrieve.sh#L10))_
 
 ### What is next
 
