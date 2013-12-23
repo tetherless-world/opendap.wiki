@@ -20,6 +20,8 @@ Check out a working copy of your project from Subversion. You need the SVN comma
 svn co svn://server/repo/trunk/modulename
 ```
 
+_(Our results for the above operation are performed by [data/source/opendap-org/opendap/version/svn/retrieve.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/retrieve.sh#L5))_
+
 Create a Subversion log file:
 
 ```
