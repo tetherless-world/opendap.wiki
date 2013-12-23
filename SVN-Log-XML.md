@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-[tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log), the SVN XML log of https://scm.opendap.org/svn/tags
+This page will describe the SVN Log XML format, using the SVN XML log of https://scm.opendap.org/svn/tags as an example ([tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log)).
 
 ### Let's get to it
 
