@@ -17,7 +17,7 @@ How to use StatSVN against an SVN repository (in particular, https://scm.opendap
 * apt-get can install statsvn; see `apt-cache search subversion | grep statsvn`
 * The jar is also available [on sourceforge](http://sourceforge.net/projects/statsvn/files/statsvn/0.7.0/)
 
-Check out a working copy of your project from Subversion. You need the SVN command line client in your PATH, version 1.3 or higher. Typically, the command looks like this:
+**Check out a working copy of your project from Subversion.** You need the SVN command line client in your PATH, version 1.3 or higher. Typically, the command looks like this:
 
 ```
 svn co svn://server/repo/trunk/modulename
