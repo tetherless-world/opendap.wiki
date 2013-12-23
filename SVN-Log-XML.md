@@ -41,7 +41,7 @@ The possible `@actions`: `A, D, M, R`
    </logentry>
 ```
 
-Another example:
+Another example is a bit more readable `/tags/release-1-0-1/libdap/debug.h` was added by copying from revision 371's `/trunk/libdap/debug.h`:
 
 ```
 <path kind="" copyfrom-path="/trunk/libdap/debug.h" copyfrom-rev="371" action="A">/tags/release-1-0-1/libdap/debug.h</path>
