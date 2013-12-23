@@ -12,6 +12,26 @@ The possible `@actions`: `A, D, M, R`
 
 `@kind` is always an empty string.
 
+#### Authors
+
+146 log entries (those before 2005-07-01 / r11623) with no author.
+
+13 authors:
+
+* jimg
+* ndp
+* mjohnson
+* caron
+* pwest
+* dmh
+* rduncan
+* msheremet
+* hyoklee
+* dan
+* rmorris
+* jchamber
+* yuan
+
 #### Action A
 
 The first commit:
