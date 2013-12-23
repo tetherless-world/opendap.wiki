@@ -6,6 +6,8 @@
 
 This page will describe the SVN Log XML format, using the SVN XML log of https://scm.opendap.org/svn/tags as an example ([tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log)).
 
+[data/source/opendap-org/opendap/src/grddl.xsl](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl) will transform the SVN Log XML into [PROV-O](http://www.w3.org/TR/prov-o/), following suit (mostly) with http://git2prov.org's modeling.
+
 ### Let's get to it
 
 The possible `@actions`: `A, D, M, R`
