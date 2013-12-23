@@ -10,9 +10,9 @@ How to use StatSVN against an SVN repository (in particular, https://scm.opendap
 
 ### Let's get to it
 
-**Quick start** at http://wiki.statsvn.org, says:
+"Quick start" at http://wiki.statsvn.org, says:
 
-First, download StatSVN.
+**First, download StatSVN.**
 
 Check out a working copy of your project from Subversion. You need the SVN command line client in your PATH, version 1.3 or higher. Typically, the command looks like this:
 
@@ -22,7 +22,7 @@ svn co svn://server/repo/trunk/modulename
 
 _(Our results for the above operation are performed by [data/source/opendap-org/opendap/version/svn/retrieve.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/retrieve.sh#L5))_
 
-Create a Subversion log file:
+**Create a Subversion log file:**
 
 ```
 svn log -v --xml > logfile.log
@@ -30,7 +30,7 @@ svn log -v --xml > logfile.log
 
 _(Our results for the above operation are at [data/source/opendap-org/opendap/version/svn/manual/tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log))_
 
-Run StatSVN:
+**Run StatSVN:**
 
 ```
 java -jar /path/to/statsvn.jar /path/to/module/logfile.log /path/to/module
