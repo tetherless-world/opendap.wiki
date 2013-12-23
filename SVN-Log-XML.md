@@ -18,7 +18,7 @@ The possible `@actions`: `A, D, M, R`
 
 146 log entries (those before 2005-07-01 / r11623) with no author.
 
-13 authors:
+13 authors ([info](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdHdqU3ZFREQ4LTA1aGxJR2o2S1BFeWc#gid=0)):
 
 * jimg
 * ndp
