@@ -25,6 +25,21 @@ The possible @actions: `A, D, M, R`
 
 @kind is always an empty string.
 
+`@action="A"` can have `@copyfrom-path` and `@copyfrom-rev`:
+
+```
+   <logentry revision="327">
+      <date>1995-07-09T21:39:56.000000Z</date>
+      <paths>
+         <path kind="" action="D">/tags/release-0-9/DODS/configure.in</path>
+         ...
+         <path kind="" copyfrom-path="/trunk" copyfrom-rev="325" action="A">/tags/release-0-9</path>
+         ...
+         <path kind="" action="D">/tags/release-0-9/DODS/Makefile.in</path>
+      </paths>
+      <msg>This commit was manufactured by cvs2svn to create tag 'release-0-9'.</msg>
+   </logentry>
+```
 ### What is next
 
 * [[StatSVN]] also uses the SVN XML Log to generate summaries.
