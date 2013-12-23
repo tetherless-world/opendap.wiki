@@ -21,6 +21,8 @@ The first commit:
    </logentry>
 ```
 
+The possible actions: `A, D, M, R`
+
 ### What is next
 
 * [[StatSVN]] also uses the SVN XML Log to generate summaries.
