@@ -21,7 +21,9 @@ The first commit:
    </logentry>
 ```
 
-The possible actions: `A, D, M, R`
+The possible @actions: `A, D, M, R`
+
+@kind is always an empty string.
 
 ### What is next
 
