@@ -43,7 +43,7 @@ The first commit:
    </logentry>
 ```
 
-Another example is a bit more readable `/tags/release-1-0-1/libdap/debug.h` was added by copying from revision 371's `/trunk/libdap/debug.h`:
+Another example is a bit more readable (saying "`/tags/release-1-0-1/libdap/debug.h` was added by copying from revision 371's `/trunk/libdap/debug.h`"):
 
 ```
 <path kind="" copyfrom-path="/trunk/libdap/debug.h" copyfrom-rev="371" action="A">/tags/release-1-0-1/libdap/debug.h</path>
@@ -51,7 +51,13 @@ Another example is a bit more readable `/tags/release-1-0-1/libdap/debug.h` was 
 
 #### Action R
 
+389's /tags/release-1-0-1/DODS/src/clients/ncview/Makefile.in was replaced with 388's /branch/release-1-0-patches/DODS/src/clients/ncview/Makefile.in
+
 ```
+   <logentry revision="389">
+      <date>1995-09-26T16:42:39.000000Z</date>
+      <paths>
+         ...
          <path kind=""
                copyfrom-path="/branch/release-1-0-patches/DODS/src/clients/ncview/Makefile.in"
                copyfrom-rev="388"
