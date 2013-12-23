@@ -21,9 +21,9 @@ The first commit:
    </logentry>
 ```
 
-The possible @actions: `A, D, M, R`
+The possible `@actions`: `A, D, M, R`
 
-@kind is always an empty string.
+`@kind` is always an empty string.
 
 `@action="A"` can have `@copyfrom-path` and `@copyfrom-rev`:
 
