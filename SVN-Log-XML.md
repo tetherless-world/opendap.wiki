@@ -8,6 +8,7 @@ This page will describe the SVN Log XML format, using the SVN XML log of https:/
 
 ### Let's get to it
 
+The first commit:
 ```
    <logentry revision="1">
       <date>1993-08-21T17:28:31.000000Z</date>
