@@ -1,6 +1,7 @@
 ### What is first
 
 * Why we care: [[OPeNDAP Provenance]]
+* The conversion to RDF uses [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) to name authors, revisions, etc. mentioned in the SVN log.
 
 ### What we will cover
 
