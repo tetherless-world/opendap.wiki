@@ -75,4 +75,5 @@ Another example is a bit more readable (saying "`/tags/release-1-0-1/libdap/debu
 
 ### What is next
 
+* http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn is the VoID dataset for the Linked Data representation of the SVN XML Log described on this page.
 * [[StatSVN]] also uses the SVN XML Log to generate summaries.
