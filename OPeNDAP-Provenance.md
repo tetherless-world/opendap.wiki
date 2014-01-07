@@ -85,7 +85,7 @@ where {
 }
 ```
 
-We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07) that SPARQL-queries for the SVN files and applies [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) to the result. The following result appears to be too terse at the moment, due to a bug?
+We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07) that SPARQL-queries for the SVN files and applies [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) to the result. The following result appears to be too terse at the moment, due to a bug? It should link to `https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa` and `https://scm.opendap.org/svn/trunk/hdf5_handler` using **bte:broader**.
 
 ```
 @prefix bte: <http://purl.org/twc/vocab/between-the-edges/> .
