@@ -85,7 +85,7 @@ where {
 }
 ```
 
-We'll situate our query results and BTE processing into its own dataset.
+We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07).
 
 #### Provenance of an OPeNDAP configuration
 
