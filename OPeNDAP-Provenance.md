@@ -85,7 +85,18 @@ where {
 }
 ```
 
-We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07) that SPARQL-queries for the SVN files and applies [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) to the result.
+We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07) that SPARQL-queries for the SVN files and applies [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) to the result. The following result appears to be too terse at the moment, due to a bug?
+
+```
+@prefix bte: <http://purl.org/twc/vocab/between-the-edges/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh> a bte:RDFNode;
+    bte:length 68;
+    bte:netloc "scm.opendap.org";
+    bte:path "/svn/trunk/hdf5_handler/data.nasa/download.sh";
+    bte:scheme "https" .
+```
 
 #### Provenance of an OPeNDAP configuration
 
