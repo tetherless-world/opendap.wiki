@@ -69,6 +69,22 @@ To relate descendent files under a root back to its ancestors, we could use [Bet
 
 (where the first is mentioned from our SVN commit PROV-O, and the second is mentioned by our "OPeNDAP Components" dataset, both shown above).
 
+It probably isn't prudent to run BTE against the entire SPARQL endpoint, so we'll query to find the SVN files that we're interested in. We can start with this query against http://opendap.tw.rpi.edu/sparql:
+
+```
+prefix prov:   <http://www.w3.org/ns/prov#>
+prefix schema: <http://schema.org/>
+
+select distinct ?svn ?developer
+where {
+  ?commit a prov:Activity;
+   prov:generated ?versioned .
+  optional { ?commit prov:wasAttributedTo ?developer }
+  ?versioned schema:version ?version;
+     prov:specializationOf ?svn .
+}
+```
+
 #### Provenance of an OPeNDAP configuration
 
 ```
