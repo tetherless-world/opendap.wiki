@@ -27,6 +27,7 @@ We can find a commit that modified a file in the "hdf5 handler" module.
 
 ```
 <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/commit/27563>
+   a prov:Activity;
    prov:wasAttributedTo 
       <http://opendap.tw.rpi.edu/source/opendap-org/id/developer/hyoklee>
    prov:generated 
@@ -34,6 +35,7 @@ We can find a commit that modified a file in the "hdf5 handler" module.
 .
 
 <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/revision/27563/trunk/hdf5_handler/data.nasa/download.sh>
+   a prov:Entity;
    schema:version 27563;
    prov:specializationOf 
       <https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh>
