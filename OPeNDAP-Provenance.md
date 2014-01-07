@@ -23,7 +23,7 @@ The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/ma
 
 <img src="https://raw.github.com/tetherless-world/opendap/master/doc/datasets.graffle.png" width="600"/>
 
-We can find a commit that modified a file in the "hdf5 handler" module.
+We can find a commit that modified a file in the "hdf5 handler" module. The specific version of the file that "hyoklee" committed is a prov:specializationOf the "latest" file that the SVN server hosts at https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh.
 
 ```
 <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/commit/27563>
