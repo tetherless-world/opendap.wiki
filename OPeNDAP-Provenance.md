@@ -42,7 +42,18 @@ We can find a commit that modified a file in the "hdf5 handler" module. The spec
 .
 ```
 
-If we want to find all contributors to the "hdf5_handler" module, we need to know what files are in the module, and we need to know what SVN directory is the module's "root". To relate descendent files under a root back to its ancestors, we could use [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) graph augmentation. To enumerate the SVN root directories for the OpenDAP modules, we created [a new dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components).
+If we want to find all contributors to the "hdf5_handler" module, we need to know what files are in the module, and we need to know what SVN directory is the module's "root". To relate descendent files under a root back to its ancestors, we could use [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) graph augmentation. To enumerate the SVN root directories for the OpenDAP modules, we created [a new dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components) that provides the following description:
+
+```
+<http://opendap.tw.rpi.edu/id/component/hdf5_handler>
+   a opendap-components_vocab:OPeNDap_Component;
+   dcterms:title "hdf5_handler";
+   a value_of_type:Module;
+   e1:svn_root <https://scm.opendap.org/svn/trunk/hdf5_handler>;
+   e1:svn_tags_root <https://scm.opendap.org/svn/tags/hdf5_handler>;
+   dcterms:description "A BES dynamically loadable module...
+.
+```
 
 #### Provenance of an OPeNDAP configuration
 
