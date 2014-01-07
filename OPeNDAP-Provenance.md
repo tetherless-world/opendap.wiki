@@ -21,7 +21,7 @@ Promising sources:
 
 The following diagram illustrates the provenance of how we derived the PROV-O representation of the SVN's provenance:
 
-<img src="https://raw.github.com/tetherless-world/opendap/master/doc/datasets.graffle.png"/>
+<img src="https://raw.github.com/tetherless-world/opendap/master/doc/datasets.graffle.png" width="400"/>
 
 #### Provenance of an OPeNDAP configuration
 
