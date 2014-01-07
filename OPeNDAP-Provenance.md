@@ -13,11 +13,15 @@ This page shows examples for modeling the provenance of different parts of the O
 
 #### Analyzing the SVN repository
 
+##### Existing SVN tools
+
 https://scm.opendap.org/svn/ contains a lot of the software modules and it could be analyzed to determine contribution attribution; That attribution could be modeled in PROV similar to http://git2prov.org does ([with improvements](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov)). Stackoverflow talks about [analyzing SVN repositories](http://stackoverflow.com/questions/960213/svn-analysis-tool) and mentions [[StatSVN]] ([applied to ant project](http://www.statsvn.org/demo/ant/)) and [svnplot](http://code.google.com/p/svnplot/). [TortoiseSVN](http://tortoisesvn.net/docs/release/TortoiseSVN_en/tsvn-dug-showlog.html) shows some analysis that could help inspire ideas for analysis, but it isn't likely to be useful as a tool.
 
 Promising sources:
 * SVN provides its [log as XML](SVN Log XML): `svn log -v --xml`: [tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log)
 * [[StatSVN]] processes the SVN XML log into its own summary: [repo-statistics.xml](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/statsvn/version/2013-Dec-22/manual/repo-statistics.xml)
+
+##### PROV-O from SVN XML Logs: Our dataset
 
 The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/master/doc/datasets.graffle.pdf)) illustrates the provenance of how we derived the PROV-O representation of the SVN's provenance. The process uses the [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) and [Triggers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) pattern embodied by our [Prizms](https://github.com/timrdf/prizms/wiki) linked data publication framework. Most of the materials are available on the web, and many are version controlled in our [GitHub repository](https://github.com/tetherless-world/opendap).
 
@@ -42,6 +46,8 @@ We can find a commit that modified a file in the "hdf5 handler" module. The spec
 .
 ```
 
+##### Linking SVN files to OPeNDAP modules: A two-part problem
+
 If we want to find all contributors to the "hdf5_handler" module, we need to know what files are in the module, and we need to know what SVN directory is the module's "root". To enumerate the SVN root directories for the OpenDAP modules, we created [a new dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components) that provides the following description. We started this dataset from scratch because there is no existing authoritative list of OPeNDAP components. According to one developer, *There is no place that lists all the modules. The documentation is lacking. It's quite frustrating, actually.* Thus, the Linked Data catalog that we created can be a valuable resource for those interested in OPeNDAP components.
 
 ```
@@ -54,6 +60,8 @@ If we want to find all contributors to the "hdf5_handler" module, we need to kno
    dcterms:description "A BES dynamically loadable module...
 .
 ```
+
+##### Linking SVN files to OPeNDAP modules: SVN Files within Module Roots
 
 To relate descendent files under a root back to its ancestors, we could use [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) graph augmentation. This would allow us to get a path from, e.g. https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh to https://scm.opendap.org/svn/trunk/hdf5_handler (where the first is mentioned from our SVN commit PROV-O, and the second is mentioned by our "OPeNDAP Components" dataset, both shown above).
 
