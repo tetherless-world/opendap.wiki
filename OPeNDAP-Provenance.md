@@ -23,6 +23,22 @@ The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/ma
 
 <img src="https://raw.github.com/tetherless-world/opendap/master/doc/datasets.graffle.png" width="600"/>
 
+We can find a commit that modified a file in the "hdf5 handler" module.
+
+```
+<http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/commit/27563>
+   prov:wasAttributedTo 
+      <http://opendap.tw.rpi.edu/source/opendap-org/id/developer/hyoklee>
+   prov:generated 
+      <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/revision/27563/trunk/hdf5_handler/data.nasa/download.sh>
+.
+
+<http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/revision/27563/trunk/hdf5_handler/data.nasa/download.sh>
+   schema:version 27563;
+   prov:specializationOf 
+      <https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh>
+.
+```
 #### Provenance of an OPeNDAP configuration
 
 ```
