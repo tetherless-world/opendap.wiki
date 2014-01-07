@@ -19,7 +19,7 @@ Promising sources:
 * SVN provides its [log as XML](SVN Log XML): `svn log -v --xml`: [tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log)
 * [[StatSVN]] processes the SVN XML log into its own summary: [repo-statistics.xml](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/statsvn/version/2013-Dec-22/manual/repo-statistics.xml)
 
-The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/master/doc/datasets.graffle.pdf)) illustrates the provenance of how we derived the PROV-O representation of the SVN's provenance:
+The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/master/doc/datasets.graffle.pdf)) illustrates the provenance of how we derived the PROV-O representation of the SVN's provenance. The process uses the [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) and [Triggers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) pattern embodied by our [Prims](https://github.com/timrdf/prizms/wiki) linked data publication framework.
 
 <img src="https://raw.github.com/tetherless-world/opendap/master/doc/datasets.graffle.png" width="600"/>
 
