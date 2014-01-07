@@ -42,7 +42,7 @@ We can find a commit that modified a file in the "hdf5 handler" module. The spec
 .
 ```
 
-If we want to find all contributors to the "hdf5_handler" module, we need to know what files are in the module, and we need to know what SVN directory is the module's "root". To enumerate the SVN root directories for the OpenDAP modules, we created [a new dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components) that provides the following description. We started this dataset from scratch because there is no existing authoritative list of OPeNDAP components. According to one developer, **There is no place that lists all the modules. The documentation is lacking. It's quite frustrating, actually.** Thus, the Linked Data catalog that we created can be a valuable resource for those interested in OPeNDAP components.
+If we want to find all contributors to the "hdf5_handler" module, we need to know what files are in the module, and we need to know what SVN directory is the module's "root". To enumerate the SVN root directories for the OpenDAP modules, we created [a new dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components) that provides the following description. We started this dataset from scratch because there is no existing authoritative list of OPeNDAP components. According to one developer, *There is no place that lists all the modules. The documentation is lacking. It's quite frustrating, actually.* Thus, the Linked Data catalog that we created can be a valuable resource for those interested in OPeNDAP components.
 
 ```
 <http://opendap.tw.rpi.edu/id/component/hdf5_handler>
