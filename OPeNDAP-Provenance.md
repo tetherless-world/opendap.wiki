@@ -42,7 +42,7 @@ We can find a commit that modified a file in the "hdf5 handler" module. The spec
 .
 ```
 
-If we want to find all contributors to the "hdf5_handler" module, we need to know what files are in the module, and we need to know what SVN directory is the module's "root". To relate descendent files under a root back to its ancestors, we could use [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) graph augmentation. To enumerate the SVN root directories for the OpenDAP modules, we created [a new dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components) that provides the following description:
+If we want to find all contributors to the "hdf5_handler" module, we need to know what files are in the module, and we need to know what SVN directory is the module's "root". To enumerate the SVN root directories for the OpenDAP modules, we created [a new dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components) that provides the following description:
 
 ```
 <http://opendap.tw.rpi.edu/id/component/hdf5_handler>
@@ -54,6 +54,8 @@ If we want to find all contributors to the "hdf5_handler" module, we need to kno
    dcterms:description "A BES dynamically loadable module...
 .
 ```
+
+To relate descendent files under a root back to its ancestors, we could use [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) graph augmentation. This would allow us to get a path from, e.g. https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh to https://scm.opendap.org/svn/trunk/hdf5_handler.
 
 #### Provenance of an OPeNDAP configuration
 
