@@ -55,7 +55,7 @@ If we want to find all contributors to the "hdf5_handler" module, we need to kno
 .
 ```
 
-To relate descendent files under a root back to its ancestors, we could use [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) graph augmentation. This would allow us to get a path from, e.g. https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh to https://scm.opendap.org/svn/trunk/hdf5_handler.
+To relate descendent files under a root back to its ancestors, we could use [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) graph augmentation. This would allow us to get a path from, e.g. https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh to https://scm.opendap.org/svn/trunk/hdf5_handler (where the first is mentioned from our SVN commit PROV-O, and the second is mentioned by our "OPeNDAP Components" dataset, both shown above).
 
 #### Provenance of an OPeNDAP configuration
 
