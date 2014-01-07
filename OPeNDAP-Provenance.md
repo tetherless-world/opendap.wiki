@@ -85,7 +85,7 @@ where {
 }
 ```
 
-We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07).
+We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07) that SPARQL-queries for the SVN files and applies [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) to the result.
 
 #### Provenance of an OPeNDAP configuration
 
