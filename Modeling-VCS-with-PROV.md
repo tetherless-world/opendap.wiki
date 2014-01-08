@@ -14,7 +14,7 @@ Perhaps we'll name it http://prefix.cc/vcsp, the Version Control Systems Provena
 
 As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html) eight vocabularies that specialize PROV, and one that draws equivalences.
 
-* http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html
+* [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
 * http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html
 * http://lov.okfn.org/dataset/lov/details/vocabulary_org.html
 * http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html
