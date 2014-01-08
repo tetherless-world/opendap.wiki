@@ -18,7 +18,7 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
 * [Open Annotation Core Data Model](http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html) (Stian)
 * [W3C Organization Ontology](http://lov.okfn.org/dataset/lov/details/vocabulary_org.html)
 * [Provenance, Authoring and Versioning](http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html) (Stian)
-* http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html
+* [Provenance Vocabulary](http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html) (Jun/Olaf)
 * http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html
 * http://lov.okfn.org/dataset/lov/details/vocabulary_spt.html
 * http://lov.okfn.org/dataset/lov/details/vocabulary_voag.html
