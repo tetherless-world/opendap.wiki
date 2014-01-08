@@ -19,7 +19,7 @@ Make sure our extension shows up in LOV.
 As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html) eight vocabularies that specialize PROV, and one that draws equivalences. Names of PROV-WG members are noted, since we can assume their work is aligned with the Rec. Vocabularies are sorted by most relevant at the top.
 
 * [Provenance Vocabulary](http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html) (Jun/Olaf)
-    * They offer prv:File that is disjoint from prv:DataItem. We can also use Nepomuk.
+    * They offer prv:File that is disjoint from prv:DataItem. prv:DataItems are prv:serializedBy prv:Files. We can also use Nepomuk.
     * They offer prov:Activities prv:DataCreation that is disjoint from prov:DataAccess. In narrative, it says "creation of data items" -- but is that prv:DataItem specifically (and thus not files)?
     * They offer disjoint classes prv:HumanAgent and prv:NonHumanAgent.
     * They offer prv:NonHumanAgent prv:DataProvidingService (which includes nokia:Service and nokia:Server and WebServer)
