@@ -62,6 +62,8 @@ We want to minimize the number of concepts that we introduce, to avoid a clutter
     * have a prov:specializationOf [the general, version-less {file, repository}]
 * An abstract superclass [FileDataObject](http://www.semanticdesktop.org/ontologies/nfo/#FileDataObject) with exactly one :hasHash but NO nfo:fileCreated, nfo:fileLastAccessed, nfo:fileLastModified, nfo:fileName, nfo:fileOwner, nfo:fileSize, nfo:fileUrl, or nfo:permissions. This abstract FileDataObject is suitable for being prov:specializationOf each of its copies, which could have different more detailed attributes that we're excluding on the abstract one. We can't reuse nfo:hasHash because its domain is the too-specific nfo:FileDataObject.
 
+* The latest (more abstract) file is Mutable, while each revision is prv:Immutable.
+
 ### Concerns
 
 * How to distinguish the file metadata from the file access itself? This is a perennial problem in web resource modeling.
