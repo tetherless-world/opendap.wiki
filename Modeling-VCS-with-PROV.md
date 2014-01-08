@@ -14,12 +14,15 @@ Make sure our extension shows up in LOV.
 
 ### Let's get to it
 
+#### What we can reuse
+
 As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html) eight vocabularies that specialize PROV, and one that draws equivalences. Names of PROV-WG members are noted, since we can assume their work is aligned with the Rec. Vocabularies are sorted by most relevant at the top.
 
+* [Provenance Vocabulary](http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html) (Jun/Olaf)
+    * The offer prv:File, but we can use Nepomuk
 * [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
 * [Open Annotation Core Data Model](http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html) (Stian)
 * [Provenance, Authoring and Versioning](http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html) (Stian)
-* [Provenance Vocabulary](http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html) (Jun/Olaf)
 * [Spitfire](http://lov.okfn.org/dataset/lov/details/vocabulary_spt.html) Describes sensors, observations.
     * Very little of this actually extends PROV (they reproduce Agent and Activity into their own namespace), so it's more difficult to determine how we would reuse their concepts.
 * [Vocabulary Of Attribution and Governance](http://lov.okfn.org/dataset/lov/details/vocabulary_voag.html) (Ralph/TopQuadrant)
@@ -28,6 +31,8 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
     * This will only be useful if we want to model the organizational structures of the developers that are contributing to the repository. For example, which of the 50 OPeNDAP committers are actually in non-profit http://www.opendap.org/about? We know that some RPI people contributed, and they also did so when they worked back at UCAR. But this stuff is ancillary.
 * [P-Plan](http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html) Linking plans and parts of plans to their respective executions (Daniel, Yolanda)
     * This is focused on planning, they extend Activity, Bundle, Entity, and Plan in the proscriptive sense (as opposed to the retrospective sense). So, this just doesn't apply.
+
+[Nepomuk](http://www.semanticdesktop.org/ontologies/nfo/)
 
 ### Concepts that we need
 
