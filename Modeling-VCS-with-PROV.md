@@ -42,6 +42,7 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
 [Nepomuk](http://www.semanticdesktop.org/ontologies/nfo/)
 
 [COGS](http://lov.okfn.org/dataset/lov/details/vocabulary_cogs.html) Vocabulary for describing ETL and data transformation activities.
+    * Also offers cogs:File
 
 ### Concepts that we need
 
