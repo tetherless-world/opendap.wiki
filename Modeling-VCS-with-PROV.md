@@ -73,7 +73,6 @@ We want to minimize the number of concepts that we introduce, to avoid a clutter
 * Make sure our extension shows up in LOV.
 * Being a Committer doesn't imply that you actually did the work that you're committing.
 
-
 ### Version Control Systems
 
 #### Git
