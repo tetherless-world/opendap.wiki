@@ -60,7 +60,7 @@ We want to minimize the number of concepts that we introduce, to avoid a clutter
     * are either Files or RepositoryStates (if both, then Files can relate to being part of RepositoryStates)
     * have a schema:version literal
     * have a prov:specializationOf [the general, version-less {file, repository}]
-* pvcs:FileDataObject, an abstract superclass of [nfo:FileDataObject](http://www.semanticdesktop.org/ontologies/nfo/#FileDataObject) with exactly one :hasHash and exactly one prov:value, but NO nfo:fileCreated, nfo:fileLastAccessed, nfo:fileLastModified, nfo:fileName, nfo:fileOwner, nfo:fileSize, nfo:fileUrl, or nfo:permissions. This abstract FileDataObject is suitable for being prov:specializationOf each of its copies, which could have different more detailed attributes that we're excluding on the abstract one. We can't reuse nfo:hasHash because its domain is the too-specific nfo:FileDataObject (so make its superproperty pvcs:hasHash).
+* pvcs:FileDataObject, an abstract superclass of [nfo:FileDataObject](http://www.semanticdesktop.org/ontologies/nfo/#FileDataObject) with exactly one :hasHash, exactly one prov:value, and exactly one nfo:fileName -- but NO nfo:fileCreated, nfo:fileLastAccessed, nfo:fileLastModified, nfo:fileOwner, nfo:fileSize, nfo:fileUrl, or nfo:permissions. This abstract FileDataObject is suitable for being prov:specializationOf each of its copies, which could have different more detailed attributes that we're excluding on the abstract one. We can't reuse nfo:hasHash because its domain is the too-specific nfo:FileDataObject (so make its superproperty pvcs:hasHash).
 
 * The latest (more abstract) file is Mutable, while each revision is prv:Immutable.
 
