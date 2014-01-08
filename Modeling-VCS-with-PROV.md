@@ -49,7 +49,7 @@ We want to minimize the number of concepts that we introduce, to avoid a clutter
     * The name "Commit" can be ambiguous -- it could be the activity or the resulting state.
     * Perhaps contrast CommitActivity with RepositoryState
     * "Joe committed the code" (CommitActivity ) vs. "Which commit should I grab to fix the bug?" (RepositoryState)
-    * The CommitActivity could include not just the "sending files", but also everything that went into creating what is being sent -- the file edits, ticket conversations, etc. This would make the CommitActivity quite abstract.
+    * The CommitActivity could include not just the "sending files", but also everything that went into creating what is being sent -- the file edits, ticket conversations, etc. This would make the CommitActivity quite abstract, with many sub-activities.
 
 * vcsp:Committer subclassOf prov:Role .
     * Being a Committer doesn't imply that you actually did the work that you're committing.
