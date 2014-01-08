@@ -65,3 +65,15 @@ We want to minimize the number of concepts that we introduce, to avoid a clutter
 * How to distinguish the file metadata from the file access itself? This is a perennial problem in web resource modeling.
 * Make sure our extension shows up in LOV.
 * Being a Committer doesn't imply that you actually did the work that you're committing.
+
+
+### Version Control Systems
+
+#### Git
+
+http://git2prov.org - some pretty cool prior work, applied to Git repositories.
+    * [Some thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.
+
+#### SVN
+
+https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository
