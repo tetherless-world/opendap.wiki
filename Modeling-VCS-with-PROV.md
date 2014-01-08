@@ -22,6 +22,7 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
 * [Provenance Vocabulary](http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html) (Jun/Olaf)
 * [P-Plan](http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html) Linking plans and parts of plans to their respective executions (Daniel, Yolanda)
 * [Spitfire](http://lov.okfn.org/dataset/lov/details/vocabulary_spt.html) Describes sensors, observations.
+    * Very little of this actually extends PROV (they reproduce Agent and Activity into their own namespace), so it's more difficult to determine how we would reuse their concepts.
 * [Vocabulary Of Attribution and Governance](http://lov.okfn.org/dataset/lov/details/vocabulary_voag.html) (Ralph/TopQuadrant)
     * Very little of this actually extends PROV, so it's more difficult to determine how we would reuse their concepts.
 * [W3C Organization Ontology](http://lov.okfn.org/dataset/lov/details/vocabulary_org.html)
