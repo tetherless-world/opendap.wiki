@@ -30,6 +30,9 @@ The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/ma
 We can find a commit that modified a file in the "hdf5 handler" module. The specific version of the file that "hyoklee" committed is a prov:specializationOf the "latest" file that the SVN server hosts at https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh.
 
 ```
+@prefix prov:   <http://www.w3.org/ns/prov#>.
+@prefix schema: <http://schema.org/>.
+
 <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/commit/27563>
    a prov:Activity;
    prov:wasAttributedTo 
@@ -55,6 +58,8 @@ If we want to find all contributors to the "hdf5_handler" module, we need to kno
 To enumerate the SVN root directories for the OpenDAP modules, we created [a new dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components) that provides the following description. We started this dataset from scratch because there is no existing authoritative list of OPeNDAP components. According to one developer, *There is no place that lists all the modules. The documentation is lacking. It's quite frustrating, actually.* Thus, the Linked Data catalog that we created can be a valuable resource for those interested in OPeNDAP components.
 
 ```
+@prefix dcterms: <http://purl.org/dc/terms/>.
+
 <http://opendap.tw.rpi.edu/id/component/hdf5_handler>
    a opendap-components_vocab:OPeNDap_Component;
    dcterms:title "hdf5_handler";
