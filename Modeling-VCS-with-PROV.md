@@ -6,7 +6,7 @@
 
 ### What we will cover
 
-This page discusses a potential new RDFS vocabulary to model the provenance of Version Control Systems (svn, git, etc.). Perhaps we'll name it http://prefix.cc/vcsp, the Version Control Systems Provenance? Or PROV-VCS? PVCS?
+This page discusses a potential new RDFS vocabulary to model the provenance of Version Control Systems (svn, git, etc.). Perhaps we'll name it http://prefix.cc/pvcs, the PROVenance for Version Control Systems?
 
 ### Let's get to it
 
