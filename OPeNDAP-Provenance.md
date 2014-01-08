@@ -23,7 +23,7 @@ Promising sources:
 
 ##### PROV-O from SVN XML Logs: Our Seedling Dataset
 
-The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/master/doc/datasets.graffle.pdf)) illustrates the provenance of how we derived the PROV-O representation of the SVN's provenance. The process uses the [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) and [Triggers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) pattern embodied by our [Prizms](https://github.com/timrdf/prizms/wiki) linked data publication framework. Most of the materials are available on the web, and many are version controlled in our [GitHub repository](https://github.com/tetherless-world/opendap).
+The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/master/doc/datasets.graffle.pdf)) illustrates the provenance of how we derived the PROV-O representation of the SVN's provenance. The process uses the [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) and [Triggers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) pattern embodied by our [Prizms](https://github.com/timrdf/prizms/wiki) linked data publication framework. Most of the materials are available on the web, and many are version controlled in our [GitHub repository](https://github.com/tetherless-world/opendap) -- including [the xsl](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl) that converts SVN XML Log to PROV-O.
 
 <img src="https://raw.github.com/tetherless-world/opendap/master/doc/datasets.graffle.png" width="600"/>
 
