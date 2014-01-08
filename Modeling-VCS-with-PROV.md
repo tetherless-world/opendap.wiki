@@ -24,10 +24,11 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
     * They offer subproperty of wasAssociatedWith **prv:performedBy** - "that whom performed the activity".
     * Their distinction between prv:usedData and prv:usedGuideline (both subproperties of prov:used) can be very helpful.
     * They offer prv:precededBy to tie new versions to the previous. This is subproperty of dcterms:replaces, (and should also be subproperty of prov:wasDerivedFrom?).
+* [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
+    * This focuses on the provenance of string manipulations, and is thus too granular for much of our needs.
+    * However, nif:String allows us to zero in on the serial nature of a File.
 * [W3C Organization Ontology](http://lov.okfn.org/dataset/lov/details/vocabulary_org.html)
     * This will only be useful if we want to model the organizational structures of the developers that are contributing to the repository. For example, which of the 50 OPeNDAP committers are actually in non-profit http://www.opendap.org/about? We know that some RPI people contributed, and they also did so when they worked back at UCAR. But this stuff is ancillary.
-* [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
-    * This focuses on the provenance of string manipulations, and is thus too granular for our needs.
 * [Provenance, Authoring and Versioning](http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html) (Stian)
     * This offers a hierarchy of prov:wasInfluencedBy, but nothing that seems general enough to warrant adoption.
 * [Open Annotation Core Data Model](http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html) (Stian)
