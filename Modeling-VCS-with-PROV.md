@@ -12,7 +12,7 @@ Perhaps we'll name it http://prefix.cc/vcsp, the Version Control Systems Provena
 
 ### Let's get to it
 
-As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html) eight vocabularies that specialize PROV, and one that draws equivalences.
+As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html) eight vocabularies that specialize PROV, and one that draws equivalences. Names of PROV-WG members are noted, since we can assume their work is aligned with the Rec.
 
 * [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
 * [Open Annotation Core Data Model](http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html) (Stian)
@@ -20,5 +20,5 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
 * [Provenance, Authoring and Versioning](http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html) (Stian)
 * [Provenance Vocabulary](http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html) (Jun/Olaf)
 * [P-Plan](http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html) PROV extension for linking Plans and parts of plans to their respective executions (Daniel, Yolanda)
-* http://lov.okfn.org/dataset/lov/details/vocabulary_spt.html
+* [Spitfire](http://lov.okfn.org/dataset/lov/details/vocabulary_spt.html) Describes sensors, observations.
 * http://lov.okfn.org/dataset/lov/details/vocabulary_voag.html
