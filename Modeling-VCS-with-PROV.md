@@ -59,6 +59,6 @@ We want to minimize the number of concepts that we introduce, to avoid a clutter
 
 ### Concerns
 
-* How to distinguish the file metadata from the file access itself :-/
+* How to distinguish the file metadata from the file access itself? This is a perennial problem in web resource modeling.
 * Make sure our extension shows up in LOV.
 * Being a Committer doesn't imply that you actually did the work that you're committing.
