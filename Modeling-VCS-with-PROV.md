@@ -10,6 +10,8 @@ Some discussion on a new RDFS vocabulary to model the provenance of Version Cont
 
 Perhaps we'll name it http://prefix.cc/vcsp, the Version Control Systems Provenance?
 
+Make sure our extension shows up in LOV.
+
 ### Let's get to it
 
 As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html) eight vocabularies that specialize PROV, and one that draws equivalences. Names of PROV-WG members are noted, since we can assume their work is aligned with the Rec.
