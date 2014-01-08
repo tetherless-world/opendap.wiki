@@ -85,17 +85,46 @@ where {
 }
 ```
 
-We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07) that SPARQL-queries for the SVN files and applies [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) to the result. The following result appears to be too terse at the moment, due to a bug? It should link to `https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa` and `https://scm.opendap.org/svn/trunk/hdf5_handler` using **bte:broader**. BTE is available as part of Prizms, so it's at http://opendap.tw.rpi.edu/services/sadi/faqt/naming/between-the-edges.py. It can also be invoked locally from `$DATAFAQS_HOME/services/sadi/faqt/naming/between-the-edges.py`.
+We'll situate our query results and BTE processing into its [own dataset](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07) that SPARQL-queries for the SVN files and applies [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) to the result. BTE produces the following result and links the "download.sh" file to its parent directories `https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa` and `https://scm.opendap.org/svn/trunk/hdf5_handler` using **bte:broader**. BTE is available as part of Prizms, so it's at http://opendap.tw.rpi.edu/services/sadi/faqt/naming/between-the-edges.py. It can also be invoked locally from `$DATAFAQS_HOME/services/sadi/faqt/naming/between-the-edges.py`.
 
 ```
 @prefix bte: <http://purl.org/twc/vocab/between-the-edges/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh> a bte:RDFNode;
+<https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh> a bte:Node,
+        bte:RDFNode;
+    bte:broader <https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa>;
+    bte:depth 5;
+    bte:extension ".sh";
     bte:length 68;
     bte:netloc "scm.opendap.org";
     bte:path "/svn/trunk/hdf5_handler/data.nasa/download.sh";
-    bte:scheme "https" .
+    bte:scheme "https";
+    bte:step "download.sh" .
+
+<https://scm.opendap.org> a bte:Node;
+    bte:depth 0 .
+
+<https://scm.opendap.org/svn> a bte:Node;
+    bte:broader <https://scm.opendap.org>;
+    bte:depth 1;
+    bte:step "svn" .
+
+<https://scm.opendap.org/svn/trunk> a bte:Node;
+    bte:broader <https://scm.opendap.org/svn>;
+    bte:depth 2;
+    bte:step "trunk" .
+
+<https://scm.opendap.org/svn/trunk/hdf5_handler> a bte:Node;
+    bte:broader <https://scm.opendap.org/svn/trunk>;
+    bte:depth 3;
+    bte:step "hdf5_handler" .
+
+<https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa> a bte:Node;
+    bte:broader <https://scm.opendap.org/svn/trunk/hdf5_handler>;
+    bte:depth 4;
+    bte:extension ".nasa";
+    bte:step "data.nasa" .
 ```
 
 #### Provenance of an OPeNDAP configuration
