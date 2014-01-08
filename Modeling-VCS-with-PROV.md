@@ -26,6 +26,7 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
     * They offer prv:NonHumanAgent prv:DataProvidingService (which includes nokia:Service and nokia:Server and WebServer)
     * They offer prv:Immutable prov:Entities
     * They offer subproperty of wasAssociatedWith **prv:performedBy** - "that whom performed the activity".
+    * Their distinction between prv:usedData and prv:usedGuideline (both subproperties of prov:used) can be very helpful.
 * [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
 * [Open Annotation Core Data Model](http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html) (Stian)
 * [Provenance, Authoring and Versioning](http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html) (Stian)
