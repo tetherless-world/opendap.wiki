@@ -136,6 +136,12 @@ We'll situate our query results and BTE processing into its [own dataset](https:
     bte:step "data.nasa" .
 ```
 
+###### Walking the connections from SVN Commits to OPeNDAP Module roots
+
+Need transitivity to walk the bte:broader relations.
+* SPARQL 1.1? (Not supported in Virtuoso 6...)
+* Custom dataset to materialize bte:broader?
+
 #### Provenance of an OPeNDAP configuration
 
 ```
