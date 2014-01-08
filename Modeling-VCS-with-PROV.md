@@ -28,9 +28,10 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
     * They offer subproperty of wasAssociatedWith **prv:performedBy** - "that whom performed the activity".
     * Their distinction between prv:usedData and prv:usedGuideline (both subproperties of prov:used) can be very helpful.
     * They offer prv:precededBy to tie new versions to the previous. This is subproperty of dcterms:replaces, (and should also be subproperty of prov:wasDerivedFrom?).
-* [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
 * [Open Annotation Core Data Model](http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html) (Stian)
 * [Provenance, Authoring and Versioning](http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html) (Stian)
+* [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
+    * This focuses on the provenance of string manipulations, and is thus too granular for our needs.
 * [Spitfire](http://lov.okfn.org/dataset/lov/details/vocabulary_spt.html) Describes sensors, observations.
     * Very little of this actually extends PROV (they reproduce Agent and Activity into their own namespace), so it's more difficult to determine how we would reuse their concepts.
 * [Vocabulary Of Attribution and Governance](http://lov.okfn.org/dataset/lov/details/vocabulary_voag.html) (Ralph/TopQuadrant)
