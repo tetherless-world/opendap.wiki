@@ -40,9 +40,12 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
 * [P-Plan](http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html) Linking plans and parts of plans to their respective executions (Daniel, Yolanda)
     * This is focused on planning, they extend Activity, Bundle, Entity, and Plan in the proscriptive sense (as opposed to the retrospective sense). So, this just doesn't apply.
 
-[Nepomuk](http://www.semanticdesktop.org/ontologies/nfo/)
+Not extending PROV (according to LOV):
 
-[COGS](http://lov.okfn.org/dataset/lov/details/vocabulary_cogs.html) Vocabulary for describing ETL and data transformation activities.
+* [Nepomuk](http://www.semanticdesktop.org/ontologies/nfo/)
+    * We've used this a lot to model the provenance of files. It includes file hash, file name, etc.
+
+* [COGS](http://lov.okfn.org/dataset/lov/details/vocabulary_cogs.html) Vocabulary for describing ETL and data transformation activities.
     * Also offers cogs:File
 
 ### Concepts that we need
