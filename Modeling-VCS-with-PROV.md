@@ -16,7 +16,7 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
 
 * [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
 * [Open Annotation Core Data Model](http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html)
-* http://lov.okfn.org/dataset/lov/details/vocabulary_org.html
+* [W3C Organization Ontology](http://lov.okfn.org/dataset/lov/details/vocabulary_org.html)
 * http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html
 * http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html
 * http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html
