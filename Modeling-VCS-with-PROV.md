@@ -41,6 +41,8 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
 
 [Nepomuk](http://www.semanticdesktop.org/ontologies/nfo/)
 
+[COGS](http://lov.okfn.org/dataset/lov/details/vocabulary_cogs.html) Vocabulary for describing ETL and data transformation activities.
+
 ### Concepts that we need
 
 We want to minimize the number of concepts that we introduce, to avoid a cluttered and redundant vocabulary. We also don't want to get into the nuances between different version control systems. We're just looking for some pinpoints that lets users navigate and leverage the change history -- and to enable provenance developers to reference VCS elements more easily from within the rest of their systems.
