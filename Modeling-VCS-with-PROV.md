@@ -1,7 +1,7 @@
 ### What is first
 
-* [[OPeNDAP Provenance]]
-* http://git2prov.org/
+* [[OPeNDAP Provenance]] - our initial motivation for exploring how to model VCS in PROV.
+* http://git2prov.org - some pretty cool prior work, applied to Git repositories.
 
 ### What we will cover
 
