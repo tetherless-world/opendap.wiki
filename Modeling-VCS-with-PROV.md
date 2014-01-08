@@ -19,7 +19,8 @@ Make sure our extension shows up in LOV.
 As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html) eight vocabularies that specialize PROV, and one that draws equivalences. Names of PROV-WG members are noted, since we can assume their work is aligned with the Rec. Vocabularies are sorted by most relevant at the top.
 
 * [Provenance Vocabulary](http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html) (Jun/Olaf)
-    * The offer prv:File, but we can use Nepomuk
+    * They offer prv:File that is disjoint from prv:DataItem. We can also use Nepomuk.
+    * They offer prov:Activities prv:DataCreation that is disjoint from prov:DataAccess. In narrative, it says "creation of data items" -- but is that prv:DataItem specifically (and thus not files)?
 * [NLP Interchange Format](http://lov.okfn.org/dataset/lov/details/vocabulary_nif.html)
 * [Open Annotation Core Data Model](http://lov.okfn.org/dataset/lov/details/vocabulary_oa.html) (Stian)
 * [Provenance, Authoring and Versioning](http://lov.okfn.org/dataset/lov/details/vocabulary_pav.html) (Stian)
