@@ -91,8 +91,8 @@ We'll situate our query results and BTE processing into its [own dataset](https:
 @prefix bte: <http://purl.org/twc/vocab/between-the-edges/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh> a bte:Node,
-        bte:RDFNode;
+<https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh> 
+    a bte:Node, bte:RDFNode;
     bte:broader <https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa>;
     bte:depth 5;
     bte:extension ".sh";
