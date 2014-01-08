@@ -21,4 +21,4 @@ As of 8 Jan 2013, Linked Open Vocabularies [lists](http://lov.okfn.org/dataset/l
 * [Provenance Vocabulary](http://lov.okfn.org/dataset/lov/details/vocabulary_prv.html) (Jun/Olaf)
 * [P-Plan](http://lov.okfn.org/dataset/lov/details/vocabulary_p-plan.html) PROV extension for linking Plans and parts of plans to their respective executions (Daniel, Yolanda)
 * [Spitfire](http://lov.okfn.org/dataset/lov/details/vocabulary_spt.html) Describes sensors, observations.
-* http://lov.okfn.org/dataset/lov/details/vocabulary_voag.html
+* [Vocabulary Of Attribution and Governance](http://lov.okfn.org/dataset/lov/details/vocabulary_voag.html) (TopQuadrant)
