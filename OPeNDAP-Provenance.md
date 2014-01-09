@@ -30,6 +30,12 @@ The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/ma
 We can find a commit that modified a file in the "hdf5 handler" module. The specific version of the file that "hyoklee" committed is a prov:specializationOf the "latest" file that the SVN server hosts at https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh. (The commented out assertions are awaiting some vocabulary creation before we put it to use)
 
 ```
+@prefix prov:   <http://www.w3.org/ns/prov#>.
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix prv:    <http://purl.org/net/provenance/ns#>.
+@prefix nif:    <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#>.
+@prefix schema: <http://schema.org/>.
+
 <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn/commit/27563>
    #pvcs:Commit;
    a prov:Activity;
