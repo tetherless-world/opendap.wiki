@@ -73,6 +73,8 @@ To enumerate the SVN root directories for the OpenDAP modules, we created [a new
 
 ```
 @prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix doap:    <http://usefulinc.com/ns/doap#>.
+@prefix opendap-components_vocab: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-components/vocab/>.
 
 <http://opendap.tw.rpi.edu/id/component/hdf5_handler>
    a opendap-components_vocab:OPeNDAP_Component;
