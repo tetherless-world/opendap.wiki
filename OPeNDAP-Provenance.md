@@ -27,25 +27,32 @@ The following diagram ([pdf](https://github.com/tetherless-world/opendap/blob/ma
 
 <img src="https://raw.github.com/tetherless-world/opendap/master/doc/datasets.graffle.png" width="600"/>
 
-We can find a commit that modified a file in the "hdf5 handler" module. The specific version of the file that "hyoklee" committed is a prov:specializationOf the "latest" file that the SVN server hosts at https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh.
+We can find a commit that modified a file in the "hdf5 handler" module. The specific version of the file that "hyoklee" committed is a prov:specializationOf the "latest" file that the SVN server hosts at https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh. (The commented out assertions are awaiting some vocabulary creation before we put it to use)
 
 ```
-@prefix prov:   <http://www.w3.org/ns/prov#>.
-@prefix schema: <http://schema.org/>.
-
-<http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/commit/27563>
+<http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn/commit/27563>
+   #pvcs:Commit;
    a prov:Activity;
-   prov:wasAttributedTo 
-      <http://opendap.tw.rpi.edu/source/opendap-org/id/developer/hyoklee>
-   prov:generated 
-      <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/revision/27563/trunk/hdf5_handler/data.nasa/download.sh>
+   prov:wasAttributedTo <http://opendap.tw.rpi.edu/source/opendap-org/id/developer/hyoklee>;
+   prov:endedAtTime "2013-12-18T18:56:14.764583Z"^^xsd:dateTime;
+   prov:wasInformedBy <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn/commit/27562>;
+   prov:generated <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn/revision/27563/trunk/hdf5_handler/data.nasa/download.sh>;
+   rdfs:comment """added support for symbolic linked NASA files.""";
 .
 
-<http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/revision/27563/trunk/hdf5_handler/data.nasa/download.sh>
-   a prov:Entity;
-   schema:version 27563;
-   prov:specializationOf 
-      <https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh>
+<http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn/revision/27563/trunk/hdf5_handler/data.nasa/download.sh>
+   a prv:Immutable, nif:String, prov:Entity;
+   schema:version "27563";
+   #prov:value __contents of the file__
+   #pvcs:hasHash [ nfo:hashAlgorithm, nfo:hashValue ];
+   prov:specializationOf <http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn/trunk/hdf5_handler/data.nasa/download.sh>;
+.
+<http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn/trunk/hdf5_handler/data.nasa/download.sh>
+   #a pvcs:Mutable;
+   a  nfo:FileDataObject, prov:Entity;
+   nfo:fileName                                "/trunk/hdf5_handler/data.nasa/download.sh";
+   prv:serializedBy <https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh>;
+   nfo:fileURL      <https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh>;
 .
 ```
 
