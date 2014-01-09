@@ -75,13 +75,18 @@ To enumerate the SVN root directories for the OpenDAP modules, we created [a new
 @prefix dcterms: <http://purl.org/dc/terms/>.
 
 <http://opendap.tw.rpi.edu/id/component/hdf5_handler>
-   a opendap-components_vocab:OPeNDap_Component;
+   a opendap-components_vocab:OPeNDAP_Component;
    dcterms:title "hdf5_handler";
-   a value_of_type:Module;
-   e1:svn_root <https://scm.opendap.org/svn/trunk/hdf5_handler>;
+   a opendap-components_vocab:Module;
+   doap:repository <http://opendap.tw.rpi.edu/id/component/hdf5_handler/svn>;
    e1:svn_tags_root <https://scm.opendap.org/svn/tags/hdf5_handler>;
    dcterms:description "A BES dynamically loadable module...
 .
+
+<http://opendap.tw.rpi.edu/id/component/hdf5_handler/svn> 
+   a doap:SVNRepository;
+   doap:location <https://scm.opendap.org/svn/trunk/hdf5_handler>;
+   doap:browse   <https://scm.opendap.org/svn/trunk/hdf5_handler> .
 ```
 
 ###### Problem 2/2: Grouping SVN Files by their Module/Directory Roots
