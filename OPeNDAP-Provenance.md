@@ -33,6 +33,7 @@ We can find a commit that modified a file in the "hdf5 handler" module. The spec
 @prefix prov:   <http://www.w3.org/ns/prov#>.
 @prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#>.
 @prefix prv:    <http://purl.org/net/provenance/ns#>.
+@prefix nfo:    <http://www.semanticdesktop.org/ontologies/nfo/#>.
 @prefix nif:    <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#>.
 @prefix schema: <http://schema.org/>.
 
