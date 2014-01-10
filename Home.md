@@ -7,7 +7,7 @@ Approach:
     * Align with http://git2prov.org 's PROV modeling of Git.
 * Serve the provenance using [Prizms](https://github.com/timrdf/prizms/wiki).
 * Modify OPeNDAP response handlers to include the provenance of its processing.
-    * Model the transformations using [COGS](https://github.com/timrdf/pml/wiki/COGS)
+    * Model the transformations using [COGS](https://github.com/timrdf/pml/wiki/COGS).
     * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) Link in HTTP responses.
     * Include [prov:pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback) Link in HTTP responses.
 
