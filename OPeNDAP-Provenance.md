@@ -196,6 +196,19 @@ https://scm.opendap.org/svn/tags/hdf5_handler
 
 #### Provenance of an OPeNDAP configuration
 
+The BES loads modules dynamically, based on its "bes.conf" and the "*.conf" within "modules/". For example,
+
+```
+/opt/opendap/hyrax-1.8_1/etc/bes$ find .
+.
+./bes.conf
+./modules
+./modules/nc.conf
+./modules/dap-server.conf
+./modules/dap.conf
+./modules/h5.conf
+```
+
 ```
 @prefix foaf: <http://xmlns.com/foaf/0.1/>.
 @prefix nfo: <http://www.semanticdesktop.org/ontologies/nfo/#> .
