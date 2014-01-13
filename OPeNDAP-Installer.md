@@ -15,7 +15,7 @@ netcdf_handler/3.10.2
 The installer prints its usage:
 
 ```
-install-opendap.sh
+$install-opendap.sh
 Usage:
    install-opendap.sh <path/to/module-list.conf>
 
