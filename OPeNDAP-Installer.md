@@ -12,6 +12,17 @@ hdf5_handler/2.1.1
 netcdf_handler/3.10.2
 ```
 
+The installer prints its usage:
+
+```
+install-opendap.sh
+Usage:
+   install-opendap.sh <path/to/module-list.conf>
+
+ <path/to/module-list.conf> - a file listing the <module>/<version> to install.
+
+see https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#shell-based-installer
+```
 
 ### Package-based installer
 
