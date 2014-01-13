@@ -165,6 +165,35 @@ Need transitivity to walk the bte:broader relations.
 * SPARQL 1.1? (Not supported in Virtuoso 6...)
 * Custom dataset to materialize bte:broader?
 
+###### Provenance of OPeNDAP Module Versions
+
+Our module curation dataset points to the "tags root", which shows all versions of the module. The modeling (`e1:svn_tags_root`) should be updated once we understand the need better.
+
+```
+<http://opendap.tw.rpi.edu/id/component/hdf5_handler>
+   a opendap-components_vocab:OPeNDAP_Component;
+   dcterms:title "hdf5_handler";
+   a opendap-components_vocab:Module;
+   doap:repository <http://opendap.tw.rpi.edu/id/component/hdf5_handler/svn>;
+   e1:svn_tags_root <https://scm.opendap.org/svn/tags/hdf5_handler>;
+```
+
+If we look at https://scm.opendap.org/svn/tags/hdf5_handler, we can see versions of the Module listed as directories (e.g. 1.2.0, 2.1.1, etc.). How should these different modules be modeled?
+
+```
+<http://opendap.tw.rpi.edu/id/component/hdf5_handler/1.2.0>
+   a opendap-components_vocab:OPeNDAP_Component;
+   dcterms:title "hdf5_handler version 1.2.0";
+   prov:specializationOf <http://opendap.tw.rpi.edu/id/component/hdf5_handler>;
+   schema:version "1.2.0";
+.
+```
+
+
+
+
+https://scm.opendap.org/svn/tags/hdf5_handler
+
 #### Provenance of an OPeNDAP configuration
 
 ```
