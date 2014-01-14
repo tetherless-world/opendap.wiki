@@ -6,7 +6,7 @@ Approach:
     * Use [DOAP](https://github.com/edumbill/doap/wiki) vocabulary to model software components.
     * Align with http://git2prov.org 's PROV modeling of Git.
 * Serve the provenance using [Prizms](https://github.com/timrdf/prizms/wiki).
-    * List it [on datahub.io](http://datahub.io/dataset/twc-opendap)
+    * List it [on datahub.io](http://datahub.io/dataset/twc-opendap).
 * Modify OPeNDAP response handlers to include the provenance of its processing.
     * Model the transformations using [COGS](https://github.com/timrdf/pml/wiki/COGS).
     * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) Link in HTTP responses.
