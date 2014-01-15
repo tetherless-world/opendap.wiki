@@ -2,7 +2,7 @@
 
 [install-opendap.sh](https://github.com/tetherless-world/opendap/blob/master/opendap/bin/install-opendap.sh) is a shell script to install [[OPeNDAP]].
 
-The shell script takes a file path argumetn that lists the module versions that should be installed (See [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0An84UEjofnaydFRrUF9YWk03Y3NHNjJqUEg0NUhUZXc#gid=0) for a list of modules). For example, [hyrax-1.8_1.conf](https://github.com/tetherless-world/opendap/blob/master/opendap/conf/hyrax-1.8_1.conf) lists the following module versions that should be installed:
+The shell script takes a file path argument that lists the module versions that should be installed (See [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0An84UEjofnaydFRrUF9YWk03Y3NHNjJqUEg0NUhUZXc#gid=0) for a list of modules). For example, [hyrax-1.8_1.conf](https://github.com/tetherless-world/opendap/blob/master/opendap/conf/hyrax-1.8_1.conf) lists the following module versions that should be installed:
 
 ```
 libdap/3.11.7
