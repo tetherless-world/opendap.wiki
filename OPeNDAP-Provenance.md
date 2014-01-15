@@ -99,7 +99,7 @@ To relate descendent files under a root back to its ancestors, we could use [Bet
 * `https://scm.opendap.org/svn/trunk/hdf5_handler/data.nasa/download.sh` to 
 * `https://scm.opendap.org/svn/trunk/hdf5_handler` 
 
-(where the first is mentioned from our [SVN commit PROV-O](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#an-svn-commit-modeled-as-prov), and the second is mentioned by our "OPeNDAP Components" dataset, both shown above).
+(where the first is mentioned from our [SVN commit PROV-O](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#an-svn-commit-modeled-as-prov), and the second is mentioned by our [OPeNDAP Components](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules) dataset, both shown above).
 
 It probably isn't prudent to run BTE against the entire SPARQL endpoint, so we'll query to find the SVN files that we're interested in. We can start with the following query against http://opendap.tw.rpi.edu/sparql, which also materializes a property chain inference for attribution across prov:specialization. We'll need to revisit the query to get ONLY the SVN files that we're interested in (see [[Modeling VCS with PROV]]). At the moment, it's too general ([updated](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07/manual/svn-files.rq)). We'll also need to revisit it to avoid processing the files that we've already processed. At the moment, it'll process everything again -- or the same 10,000 over and over again.
 
