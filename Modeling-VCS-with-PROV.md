@@ -48,6 +48,7 @@ Not extending PROV (according to LOV):
 
 * [COGS](http://lov.okfn.org/dataset/lov/details/vocabulary_cogs.html) Vocabulary for describing ETL and data transformation activities.
     * Also offers cogs:File
+    * Their documentation is at https://sites.google.com/site/cogsvocab/
 
 ### Concepts that we need
 
