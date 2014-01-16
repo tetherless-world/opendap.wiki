@@ -165,6 +165,21 @@ Need transitivity to walk the bte:broader relations.
 * SPARQL 1.1? (Not supported in Virtuoso 6...)
 * Custom dataset to materialize bte:broader?
 
+At the moment, there are [76k SVN file paths](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+prv%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fnet%2Fprovenance%2Fns%23%3E%0D%0Aprefix+bte%3A++++%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fbetween-the-edges%2F%3E%0D%0A%0D%0Aselect+count%28distinct+%3Fsvn%29%0D%0Awhere+%7B%0D%0A%0D%0A+++%23+Avoid+processing+those+that+have+already+been+processed.%0D%0A+++filter+not+exists+%7B+%3Fsvn+a+bte%3ARDFNode+%7D%0D%0A%0D%0A+++%5B%5D+prv%3AserializedBy+%3Fsvn%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) of [87k](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+prv%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fnet%2Fprovenance%2Fns%23%3E%0D%0Aprefix+bte%3A++++%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fbetween-the-edges%2F%3E%0D%0A%0D%0Aselect+count%28distinct+%3Fsvn%29%0D%0Awhere+%7B%0D%0A%0D%0A+++%23+Avoid+processing+those+that+have+already+been+processed.%0D%0A+++%23filter+not+exists+%7B+%3Fsvn+a+bte%3ARDFNode+%7D%0D%0A%0D%0A+++%5B%5D+prv%3AserializedBy+%3Fsvn%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) that have not been processed.
+
+```
+prefix prv:    <http://purl.org/net/provenance/ns#>
+prefix bte:    <http://purl.org/twc/vocab/between-the-edges/>
+
+select count(distinct ?svn)
+where {
+
+   # Avoid processing those that have already been processed.
+   #filter not exists { ?svn a bte:RDFNode }
+
+   [] prv:serializedBy ?svn
+}
+```
 ###### Provenance of OPeNDAP Module Versions
 
 Our module curation dataset points to the "tags root", which shows all versions of the module. The modeling (`e1:svn_tags_root`) should be updated once we understand the need better.
