@@ -177,11 +177,7 @@ where {
 
 ###### Walking the connections from SVN Commits to OPeNDAP Module roots
 
-Need transitivity to walk the bte:broader relations.
-* SPARQL 1.1? (Not supported in Virtuoso 6...)
-* Custom dataset to materialize bte:broader?
-
-The following query ([results](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=PREFIX+prov%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0APREFIX+bte%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fbetween-the-edges%2F%3E%0D%0A%0D%0Aselect+%3Fdev+%28count%28%3Ffile%29+as+%3Ffiles%29%0D%0Awhere+%7B%0D%0A++%3Ffile+bte%3Abroader%2B+%3Chttps%3A%2F%2Fscm.opendap.org%2Fsvn%2Ftrunk%2Fhdf5_handler%3E+.%0D%0A++optional+%7B+%3Ffile+prov%3AwasAttributedTo+%3Fdev+%7D%0D%0A%7D%0D%0Agroup+by+%3Fdev%0D%0Aorder+by+desc%28%3Ffiles%29&format=text%2Fhtml&timeout=0&debug=on)) uses [property paths](http://www.w3.org/TR/sparql11-query/#propertypaths) to show the number of files each developer committed for the "hdf5_handler":
+The following query ([results](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=PREFIX+prov%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0APREFIX+bte%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fbetween-the-edges%2F%3E%0D%0A%0D%0Aselect+%3Fdev+%28count%28%3Ffile%29+as+%3Ffiles%29%0D%0Awhere+%7B%0D%0A++%3Ffile+bte%3Abroader%2B+%3Chttps%3A%2F%2Fscm.opendap.org%2Fsvn%2Ftrunk%2Fhdf5_handler%3E+.%0D%0A++optional+%7B+%3Ffile+prov%3AwasAttributedTo+%3Fdev+%7D%0D%0A%7D%0D%0Agroup+by+%3Fdev%0D%0Aorder+by+desc%28%3Ffiles%29&format=text%2Fhtml&timeout=0&debug=on)) uses SPARQL 1.1's [property paths](http://www.w3.org/TR/sparql11-query/#propertypaths) to show the number of files each developer committed for the "hdf5_handler". The property path allows us to walk the bte:broader property "transitively".
 
 ```
 PREFIX prov: <http://www.w3.org/ns/prov#>
