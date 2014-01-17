@@ -159,12 +159,6 @@ We'll situate our query results and BTE processing into its [own dataset](https:
     bte:step "data.nasa" .
 ```
 
-###### Walking the connections from SVN Commits to OPeNDAP Module roots
-
-Need transitivity to walk the bte:broader relations.
-* SPARQL 1.1? (Not supported in Virtuoso 6...)
-* Custom dataset to materialize bte:broader?
-
 At the moment, there are [76k](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+prv%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fnet%2Fprovenance%2Fns%23%3E%0D%0Aprefix+bte%3A++++%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fbetween-the-edges%2F%3E%0D%0A%0D%0Aselect+count%28distinct+%3Fsvn%29%0D%0Awhere+%7B%0D%0A%0D%0A+++%23+Avoid+processing+those+that+have+already+been+processed.%0D%0A+++filter+not+exists+%7B+%3Fsvn+a+bte%3ARDFNode+%7D%0D%0A%0D%0A+++%5B%5D+prv%3AserializedBy+%3Fsvn%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) of [87k](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+prv%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fnet%2Fprovenance%2Fns%23%3E%0D%0Aprefix+bte%3A++++%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fbetween-the-edges%2F%3E%0D%0A%0D%0Aselect+count%28distinct+%3Fsvn%29%0D%0Awhere+%7B%0D%0A%0D%0A+++%23+Avoid+processing+those+that+have+already+been+processed.%0D%0A+++%23filter+not+exists+%7B+%3Fsvn+a+bte%3ARDFNode+%7D%0D%0A%0D%0A+++%5B%5D+prv%3AserializedBy+%3Fsvn%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) SVN file paths that have not been processed.
 
 ```
@@ -180,6 +174,28 @@ where {
    [] prv:serializedBy ?svn
 }
 ```
+
+###### Walking the connections from SVN Commits to OPeNDAP Module roots
+
+Need transitivity to walk the bte:broader relations.
+* SPARQL 1.1? (Not supported in Virtuoso 6...)
+* Custom dataset to materialize bte:broader?
+
+The following query ([results](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=PREFIX+prov%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0APREFIX+bte%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fbetween-the-edges%2F%3E%0D%0A%0D%0Aselect+%3Fdev+%28count%28%3Ffile%29+as+%3Ffiles%29%0D%0Awhere+%7B%0D%0A++%3Ffile+bte%3Abroader%2B+%3Chttps%3A%2F%2Fscm.opendap.org%2Fsvn%2Ftrunk%2Fhdf5_handler%3E+.%0D%0A++optional+%7B+%3Ffile+prov%3AwasAttributedTo+%3Fdev+%7D%0D%0A%7D%0D%0Agroup+by+%3Fdev%0D%0Aorder+by+desc%28%3Ffiles%29&format=text%2Fhtml&timeout=0&debug=on)) uses [property paths](http://www.w3.org/TR/sparql11-query/#propertypaths) to show the number of files each developer committed for the "hdf5_handler":
+
+```
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX bte: <http://purl.org/twc/vocab/between-the-edges/>
+
+select ?dev (count(?file) as ?files)
+where {
+  ?file bte:broader+ <https://scm.opendap.org/svn/trunk/hdf5_handler> .
+  optional { ?file prov:wasAttributedTo ?dev }
+}
+group by ?dev
+order by desc(?files)
+```
+
 ###### Provenance of OPeNDAP Module Versions
 
 Our module curation dataset points to the "tags root", which shows all versions of the module. The modeling (`e1:svn_tags_root`) should be updated once we understand the need better.
