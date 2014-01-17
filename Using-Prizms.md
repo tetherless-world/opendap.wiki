@@ -13,3 +13,7 @@ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email ti
 ```
 
 Any other developer would use the same install arguments, but changing their URI and email address (`--me` and `--my-email`).
+
+#### On datahub.io
+
+Every week, Prizms submits http://opendap.tw.rpi.edu's metadata to datahub.io, at http://datahub.io/dataset/twc-opendap. Although the site doesn't link to it, we can observe the edit history at http://datahub.io/dataset/history/twc-opendap.
