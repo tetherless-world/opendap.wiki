@@ -175,6 +175,30 @@ where {
 }
 ```
 
+Taking a step away from the SVN (into the abstract modelling of the Modules), this query should work. But it doesn't:
+
+```
+prefix prov:    <http://www.w3.org/ns/prov#>
+prefix doap:    <http://usefulinc.com/ns/doap#>
+prefix bte:     <http://purl.org/twc/vocab/between-the-edges/>
+prefix opendap: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-components/vocab/>
+
+select ?dev (count(?file) as ?files)
+where {
+   <http://opendap.tw.rpi.edu/id/component/hdf5_handler>
+      doap:repository [
+         a doap:SVNRepository;
+         doap:location ?root;
+      ]
+  .
+
+  ?file bte:broader+ ?root .
+  optional { ?file prov:wasAttributedTo ?dev }
+}
+group by ?dev
+order by desc(?files)
+```
+
 ###### Walking the connections from SVN Commits to OPeNDAP Module roots
 
 Need transitivity to walk the bte:broader relations.
