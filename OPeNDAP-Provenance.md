@@ -18,6 +18,7 @@ This page shows examples for modeling the provenance of different parts of the O
         * [Problem 1/2: Knowing which SVN directories are "OPeNDAP Modules"](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules)
         * [Problem 2/2: Grouping SVN Files by their Module/Directory Roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules)
             * [Walking the connections from SVN Commits to OPeNDAP Module roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#walking-the-connections-from-svn-commits-to-opendap-module-roots)
+    * [Provenance of OPeNDAP Module Versions](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-opendap-module-versions)
 
 ### Let's get to it
 
@@ -226,7 +227,7 @@ group by ?dev
 order by desc(?files)
 ```
 
-###### Provenance of OPeNDAP Module Versions
+##### Provenance of OPeNDAP Module Versions
 
 Our module curation dataset points to the "tags root", which shows all versions of the module. The modeling (`e1:svn_tags_root`) should be updated once we understand the need better.
 
