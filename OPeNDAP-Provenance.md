@@ -10,6 +10,8 @@
 
 This page shows examples for modeling the provenance of different parts of the OPeNDAP system.
 
+* [Analyzing the SVN repository](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository)
+
 ### Let's get to it
 
 #### Analyzing the SVN repository
