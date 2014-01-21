@@ -17,6 +17,7 @@ This page shows examples for modeling the provenance of different parts of the O
     * [Linking SVN files to OPeNDAP modules: A two-part problem](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#linking-svn-files-to-opendap-modules-a-two-part-problem)
         * [Problem 1/2: Knowing which SVN directories are "OPeNDAP Modules"](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules)
         * [Problem 2/2: Grouping SVN Files by their Module/Directory Roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules)
+            * [Walking the connections from SVN Commits to OPeNDAP Module roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#walking-the-connections-from-svn-commits-to-opendap-module-roots)
 
 ### Let's get to it
 
