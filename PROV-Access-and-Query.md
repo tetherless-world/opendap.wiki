@@ -1,5 +1,6 @@
 ### What is first
 
+* Our motivation: [[OPeNDAP Provenance]]
 * The solution described here follows the [W3C Provenance Access and Query](http://www.w3.org/TR/prov-aq/) document.
 * The solution described here uses Prizms' [prov-pingback feature](https://github.com/timrdf/prizms/wiki/prov-pingback).
 
