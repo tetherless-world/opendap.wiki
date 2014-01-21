@@ -4,6 +4,7 @@
 * Our first sketch of the modeling was at [this hackpad](https://hackpad.com/PROV-of-OpeNDAP-NR2tfskTAEA).
 * We reuse the [DOAP vocabulary](https://github.com/edumbill/doap/wiki) to model software components.
 * We will align with provenance modeling used by http://git2prov.org (see [Modeling VCS with PROV](https://github.com/timrdf/pvcs/wiki/Modeling-VCS-with-PROV))
+* [[PROV Access and Query]] describes how we are publishing OPeNDAP's provenance.
 
 ### What we will cover
 
@@ -479,3 +480,4 @@ S: Link: <http://opendap.tw.rpi.edu/instances/result/pingback>;
 
 * [[StatSVN]] to analyze an SVN repository.
 * [[Modeling VCS with PROV]]
+* [[PROV Access and Query]]
