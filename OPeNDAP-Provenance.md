@@ -18,7 +18,6 @@ This page shows examples for modeling the provenance of different parts of the O
         * [Problem 1/2: Knowing which SVN directories are "OPeNDAP Modules"](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules)
         * [Problem 2/2: Grouping SVN Files by their Module/Directory Roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules)
             * [Walking the connections from SVN Commits to OPeNDAP Module roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#walking-the-connections-from-svn-commits-to-opendap-module-roots)
-    * [Provenance of OPeNDAP Module Versions](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-opendap-module-versions)
 * [Provenance of an OPeNDAP configuration](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-configuration)
 * [Provenance of an OPeNDAP module](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-module)
 * [Provenance of an OPeNDAP request handling](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-request-handling)
@@ -231,35 +230,6 @@ group by ?dev
 order by desc(?files)
 ```
 
-##### Provenance of OPeNDAP Module Versions
-
-Our module curation dataset points to the "tags root", which shows all versions of the module. The modeling (`e1:svn_tags_root`) should be updated once we understand the need better.
-
-```
-<http://opendap.tw.rpi.edu/id/component/hdf5_handler>
-   a opendap-components_vocab:OPeNDAP_Component;
-   dcterms:title "hdf5_handler";
-   a opendap-components_vocab:Module;
-   doap:repository <http://opendap.tw.rpi.edu/id/component/hdf5_handler/svn>;
-   e1:svn_tags_root <https://scm.opendap.org/svn/tags/hdf5_handler>;
-```
-
-If we look at https://scm.opendap.org/svn/tags/hdf5_handler, we can see versions of the Module listed as directories (e.g. 1.2.0, 2.1.1, etc.). How should these different modules be modeled?
-
-```
-<http://opendap.tw.rpi.edu/id/component/hdf5_handler/1.2.0>
-   a opendap-components_vocab:OPeNDAP_Component;
-   dcterms:title "hdf5_handler version 1.2.0";
-   prov:specializationOf <http://opendap.tw.rpi.edu/id/component/hdf5_handler>;
-   schema:version "1.2.0";
-.
-```
-
-
-
-
-https://scm.opendap.org/svn/tags/hdf5_handler
-
 #### Provenance of an OPeNDAP configuration
 
 The BES loads modules dynamically, based on its "bes.conf" and the "*.conf" within "modules/". For example,
@@ -301,7 +271,34 @@ DATA ~/path/to/hdf_4.h5
 .
 ```
 
-#### Provenance of an OPeNDAP module
+#### Provenance of an OPeNDAP Module
+
+Our module curation dataset points to the "tags root", which shows all versions of the module. The modeling (`e1:svn_tags_root`) should be updated once we understand the need better.
+
+```
+<http://opendap.tw.rpi.edu/id/component/hdf5_handler>
+   a opendap-components_vocab:OPeNDAP_Component;
+   dcterms:title "hdf5_handler";
+   a opendap-components_vocab:Module;
+   doap:repository <http://opendap.tw.rpi.edu/id/component/hdf5_handler/svn>;
+   e1:svn_tags_root <https://scm.opendap.org/svn/tags/hdf5_handler>;
+```
+
+If we look at https://scm.opendap.org/svn/tags/hdf5_handler, we can see versions of the Module listed as directories (e.g. 1.2.0, 2.1.1, etc.). How should these different modules be modeled?
+
+```
+<http://opendap.tw.rpi.edu/id/component/hdf5_handler/1.2.0>
+   a opendap-components_vocab:OPeNDAP_Component;
+   dcterms:title "hdf5_handler version 1.2.0";
+   prov:specializationOf <http://opendap.tw.rpi.edu/id/component/hdf5_handler>;
+   schema:version "1.2.0";
+.
+```
+
+
+
+
+https://scm.opendap.org/svn/tags/hdf5_handler
 
 @Patrick, why did you strip out the links to the SVN? I'm digging them out of the titanpad history:
 
