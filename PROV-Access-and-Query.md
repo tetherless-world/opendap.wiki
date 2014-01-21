@@ -1,7 +1,7 @@
 ### What is first
 
 * The solution described here follows the [W3C Provenance Access and Query](http://www.w3.org/TR/prov-aq/) document.
-* The solution described here uses Prizms' [prov-pingback](https://github.com/timrdf/prizms/wiki/prov-pingback) feature.
+* The solution described here uses Prizms' [prov-pingback feature](https://github.com/timrdf/prizms/wiki/prov-pingback).
 
 ### What we will cover
 
