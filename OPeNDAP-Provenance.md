@@ -375,6 +375,8 @@ DATA ~/path/to/hdf_4.h5
 
 #### Provenance of an OPeNDAP request handling
 
+The example for this modeling is version controlled at [opendap-provenance.ttl](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/2014-Jan-21/source/opendap-provenance.ttl).
+
 File formats using URIs from http://provenanceweb.org/instances/dcterms:FileFormat
 
 ```
