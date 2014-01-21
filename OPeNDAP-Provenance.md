@@ -20,6 +20,7 @@ This page shows examples for modeling the provenance of different parts of the O
             * [Walking the connections from SVN Commits to OPeNDAP Module roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#walking-the-connections-from-svn-commits-to-opendap-module-roots)
     * [Provenance of OPeNDAP Module Versions](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-opendap-module-versions)
 * [Provenance of an OPeNDAP configuration](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-configuration)
+* [Provenance of an OPeNDAP module](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-module)
 
 ### Let's get to it
 
