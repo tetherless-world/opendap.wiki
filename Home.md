@@ -2,6 +2,7 @@ Provenance trace and pingback services for [[OPeNDAP]] using [Prizms](https://gi
 
 Approach:
 
+* Make it easier to install OPeNDAP with our own [[OPeNDAP Installer]].
 * Model the [provenance of OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance) system and modules using [PROV-O](http://www.w3.org/TR/prov-o/).
     * Use [DOAP](https://github.com/edumbill/doap/wiki) vocabulary to model software components.
     * Align with http://git2prov.org 's PROV modeling of Git.
