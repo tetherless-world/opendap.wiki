@@ -6,8 +6,8 @@ Approach:
 * Model the [provenance of OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance) system and modules using [PROV-O](http://www.w3.org/TR/prov-o/).
     * Use [DOAP](https://github.com/edumbill/doap/wiki) vocabulary to model software components.
     * Create a [PROVenance for Version Control Systems](https://github.com/timrdf/pvcs/wiki) ([PVCS](http://prefix.cc/pvcs)) extension to PROV-O.
-    * Serve the static provenance using [Prizms](https://github.com/timrdf/prizms/wiki), which lists it [on datahub.io](http://datahub.io/dataset/twc-opendap).
-* Modify OPeNDAP response handlers to include the dynamic provenance of its processing.
+    * Serve the *static* provenance using [Prizms](https://github.com/timrdf/prizms/wiki), which lists it [on datahub.io](http://datahub.io/dataset/twc-opendap).
+* Modify OPeNDAP response handlers to include the *dynamic* provenance of its processing.
     * Model the transformations using [COGS](https://github.com/timrdf/pml/wiki/COGS).
     * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) Link in HTTP responses, served up by Prizms.
     * Include [prov:pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback) Link in HTTP responses, accepted and served up by Prizms.
