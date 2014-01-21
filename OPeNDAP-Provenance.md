@@ -377,7 +377,7 @@ DATA ~/path/to/hdf_4.h5
 
 The example for this modeling is version controlled at [opendap-provenance.ttl](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/2014-Jan-21/source/opendap-provenance.ttl).
 
-We reuse URIs for file formats [from provenanceweb.org](http://provenanceweb.org/instances/dcterms:FileFormat).
+We reuse [URIs for file formats from provenanceweb.org](http://provenanceweb.org/instances/dcterms:FileFormat).
 
 ```
 #
