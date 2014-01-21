@@ -468,6 +468,8 @@ data product, a netcdf file
 
 #### Provenance pingback
 
+See discussion at [[PROV Access and Query]].
+
 http://www.w3.org/TR/prov-aq/#provenance-pingback
 
 ```
