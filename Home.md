@@ -12,4 +12,4 @@ Approach:
     * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) Link in HTTP responses, served up by Prizms.
     * Include [prov:pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback) Link in HTTP responses, accepted and served up by Prizms.
 
-Note: We use the term *static* to refer to any provenance that exists **before** response handling, and the term *dynamic* to refer to any provenance creating **during** the response handling.
+Note: We use the term *static* to refer to any provenance that exists **before** OPeNDAP response handling, and the term *dynamic* to refer to any provenance creating **during** the OPeNDAP response handling.
