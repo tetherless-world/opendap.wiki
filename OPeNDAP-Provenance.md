@@ -3,7 +3,7 @@
 * [[OPeNDAP]]
 * Our first sketch of the modeling was at [this hackpad](https://hackpad.com/PROV-of-OpeNDAP-NR2tfskTAEA).
 * We reuse the [DOAP vocabulary](https://github.com/edumbill/doap/wiki) to model software components.
-* We will align with provenance modeling used by http://git2prov.org (see [[Modeling VCS with PROV]])
+* We will align with provenance modeling used by http://git2prov.org (see [Modeling VCS with PROV](https://github.com/timrdf/pvcs/wiki/Modeling-VCS-with-PROV))
 
 ### What we will cover
 
