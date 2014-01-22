@@ -11,8 +11,7 @@ This page describes how we follow the W3C Provenance and Access Query to publish
 
 ### Let's get to it
 
-https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-request-handling
-
+https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-request-handling talks about how to configure our OPeNDAP provenance-capturing widget to situate its records into a Prizms-compliant SDV-organized file.
 
 #### Authenticating to the prov-pingback Service with Request-Specific $p3c1a7-S@uc3
 
