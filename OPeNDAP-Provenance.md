@@ -391,9 +391,12 @@ The example for this modeling is version controlled at [opendap-provenance.ttl](
 After the provenance record is written, Prizms' `cr-publish.sh` publishes it as Linked Data. This creates a void:Dataset with URI such as http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b (this is the one for our manual mockup). This same URI is the one given as the "Link:" HTTP Response Header, e.g.
 
 ```
-Link: http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b rel="prov:has_provenance"
+Link: http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b;
+  rel="http://www.w3.org/ns/prov#has_provenance";
+  anchor="target-URI"
 ```
 
+TODO: determine what the target-URI should be. This will fall out of figuring out how to model the request handling. Could we situate `response` inside the dataset UR? e.g. http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b/response 
 
 We reuse [URIs for file formats from provenanceweb.org](http://provenanceweb.org/instances/dcterms:FileFormat).
 
