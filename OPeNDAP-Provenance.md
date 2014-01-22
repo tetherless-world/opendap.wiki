@@ -388,6 +388,13 @@ https://scm.opendap.org/svn/tags/hdf5_handler
 
 The example for this modeling is version controlled at [opendap-provenance.ttl](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/20140121-1390404237-df2b/source/opendap-provenance.ttl). We use [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) to group all provenance traces into the "Abstract Dataset" [source: us, dataset:opendap-prov](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-prov). A new "Versioned Dataset" is created to contain the provenance for each OPeNDAP request, and the [OPeNDAP system writes it](https://github.com/tetherless-world/opendap/issues/24) into the `source/` directory of the versioned dataset's [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit) so that we can publish the provenance as Linked Data "for free" as part of Prizms. The [retrieval trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) [retrieve.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/retrieve.sh#L77) simulates the provenance capture of a single OPeNDAP request. Each time the retrieval trigger is pulled, a new Versioned Dataset is created and published. This is available to allow us to prototype the modeling and prov-pingback without depending on the actual OPeNDAP provenance capture to be implemented.
 
+After the provenance record is written, Prizms' `cr-publish.sh` publishes it as Linked Data. This creates a void:Dataset with URI such as http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b (this is the one for our manual mockup). This same URI is the one given as the "Link:" HTTP Response Header, e.g.
+
+```
+Link: http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b rel="prov:has_provenance"
+```
+
+
 We reuse [URIs for file formats from provenanceweb.org](http://provenanceweb.org/instances/dcterms:FileFormat).
 
 ```
