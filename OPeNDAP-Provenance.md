@@ -396,7 +396,7 @@ Link: http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-
   anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b/response"
 ```
 
-TODO: determine what the target-URI should be. This will fall out of figuring out how to model the request handling. Could we situate `response` inside the dataset UR? e.g. http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b/response a prov:Entity .
+TODO: determine what the target-URI should be. This will fall out of figuring out how to model the request handling. We situate the token `response` inside the dataset UR? e.g. http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b/response a prov:Entity .
 
 We reuse [URIs for file formats from provenanceweb.org](http://provenanceweb.org/instances/dcterms:FileFormat).
 
