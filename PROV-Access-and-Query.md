@@ -11,6 +11,8 @@ This page describes how we follow the W3C Provenance and Access Query to publish
 
 ### Let's get to it
 
+https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-request-handling
+
 https://github.com/tetherless-world/opendap/issues/24
 
 ### What is next
