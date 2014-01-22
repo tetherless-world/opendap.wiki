@@ -393,7 +393,7 @@ After the provenance record is written, Prizms' `cr-publish.sh` publishes it as 
 ```
 Link: http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b;
   rel="http://www.w3.org/ns/prov#has_provenance";
-  anchor="target-URI"
+  anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b/response"
 ```
 
 TODO: determine what the target-URI should be. This will fall out of figuring out how to model the request handling. Could we situate `response` inside the dataset UR? e.g. http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b/response a prov:Entity .
