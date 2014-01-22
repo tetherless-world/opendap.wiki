@@ -491,16 +491,6 @@ data product, a netcdf file
 
 See discussion at [[PROV Access and Query]].
 
-http://www.w3.org/TR/prov-aq/#provenance-pingback
-
-```
-200 OK
-S: Link: <http://opendap.tw.rpi.edu/instances/result/provenance>; 
-         rel="http://www.w3.org/ns/prov#has_provenance"
-S: Link: <http://opendap.tw.rpi.edu/instances/result/pingback>; 
-         rel="http://www.w3.org/ns/prov#pingback"
-```
-
 ### What is next?
 
 * [[StatSVN]] to analyze an SVN repository.
