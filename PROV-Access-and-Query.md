@@ -15,6 +15,6 @@ https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-o
 
 https://github.com/tetherless-world/opendap/issues/24
 
-#### Authenticating with request-specific $p3c1a7-S@uc3
+#### Authenticating to the prov-pingback Service with request-specific $p3c1a7-S@uc3
 
 ### What is next
