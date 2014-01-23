@@ -79,7 +79,6 @@ Requesting the URI above will result in a provenance record placed within Prizms
 cd /home/prizms/prizms/opendap/data/source/
 head -2 us/opendap-prov/version/20140123-1390489968-016e/source/opendap-provenance.ttl
 
-head opendap-provenance.ttl 
 @prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#> .
 ```
