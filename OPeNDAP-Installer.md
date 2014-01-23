@@ -41,10 +41,10 @@ Discussed on [2014-Jan-21](https://hackpad.com/OPeNDAPPROV-2014-Jan-21-d101g3OGf
 
 #### Running OPeNDAP
 
-##### Manually
+##### Running OPeNDAP Manually
 
 `ps -eaf | grep bes | grep -v grep` will show if the server is running.
 
-##### init.d
+##### Running OPeNDAP with init.d
 
 The script `besd` (e.g. /opt/opendap/hyrax-1.9_1/bin/besd) can go into `/etc/init_d`.
