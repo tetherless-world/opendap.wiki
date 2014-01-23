@@ -27,3 +27,7 @@ total 1592
 First, we need to make sure [OPeNDAP server is running](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#running-opendap).
 
 TODO: Need OLFS to access it via HTTP.
+
+```
+/opt/opendap/hyrax-1.9_1/bin/bescmdln -h localhost -p 10022
+```
