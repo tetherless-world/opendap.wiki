@@ -2,7 +2,9 @@
 
 ### Let's get to it
 
-#### Shell-based installer
+#### Installing OPeNDAP
+
+##### Shell-based installer
 
 [install-opendap.sh](https://github.com/tetherless-world/opendap/blob/master/opendap/bin/install-opendap.sh) is a shell script to install [[OPeNDAP]].
 
@@ -28,7 +30,7 @@ Usage:
 see https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#shell-based-installer
 ```
 
-#### Package-based installer
+##### Package-based installer
 
 (will do after shell-based installer)
 
