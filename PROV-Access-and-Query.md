@@ -14,7 +14,7 @@ https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-o
 
 #### prov-pingback
 
-_A consumer of the resource, or some other system, may perform an HTTP POST operation to the pingback URI, with a request body containing a list of provenance-URIs for provenance records describing uses of the resource._ -[prov-aq](http://www.w3.org/TR/prov-aq/#provenance-pingback)
+_A consumer of the resource, or some other system, may perform an HTTP POST operation to the pingback URI, with a request body containing **a list of provenance-URIs** for provenance records describing uses of the resource._ -[prov-aq](http://www.w3.org/TR/prov-aq/#provenance-pingback)
 
 #### Authenticating to the prov-pingback Service with Request-Specific $p3c1a7-S@uc3
 
