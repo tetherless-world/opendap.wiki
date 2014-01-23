@@ -30,4 +30,31 @@ TODO: Need OLFS to access it via HTTP.
 
 ```
 /opt/opendap/hyrax-1.9_1/bin/bescmdln -h localhost -p 10022
+
+BESClient> show catalog;
+...
+BESClient> show catalog for "ipaw2014";
+...
+BESClient> show catalog for "ipaw2014/mockup-tracer";
+
+dataset
+    catalog: catalog
+    count: 2
+    lastModified: 2014-01-23T15:39:31
+    name: ipaw2014/mockup-tracer
+    node: true
+    size: 4096
+    dataset
+        catalog: catalog
+        lastModified: 2014-01-23T15:39:31
+        name: b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
+        node: false
+        size: 1620480
+        serviceRef: dap
+    dataset
+        catalog: catalog
+        lastModified: 2014-01-23T15:39:31
+        name: b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.prov.ttl
+        node: false
+        size: 6268
 ```
