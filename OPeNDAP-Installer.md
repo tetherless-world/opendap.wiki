@@ -1,4 +1,8 @@
-### Shell-based installer
+### What we will cover
+
+### Let's get to it
+
+#### Shell-based installer
 
 [install-opendap.sh](https://github.com/tetherless-world/opendap/blob/master/opendap/bin/install-opendap.sh) is a shell script to install [[OPeNDAP]].
 
@@ -24,21 +28,23 @@ Usage:
 see https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#shell-based-installer
 ```
 
-### Package-based installer
+#### Package-based installer
 
 (will do after shell-based installer)
 
 https://github.com/tetherless-world/opendap/issues/8
 
 
-### Configuring OPeNDAP
+#### Configuring OPeNDAP
 
 Discussed on [2014-Jan-21](https://hackpad.com/OPeNDAPPROV-2014-Jan-21-d101g3OGf54); move that here.
 
-### Running OPeNDAP
+#### Running OPeNDAP
 
-#### Manually
+##### Manually
 
 `ps -eaf | grep bes | grep -v grep` will show if the server is running.
 
-#### init.d
+##### init.d
+
+The script `besd` (e.g. /opt/opendap/hyrax-1.9_1/bin/besd) can go into `/etc/init_d`.
