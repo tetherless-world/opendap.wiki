@@ -30,6 +30,8 @@ First, we need to make sure [OPeNDAP server is running](https://github.com/tethe
 
 TODO: Need OLFS to access it via HTTP.
 
+The URL will be something like: http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
+
 #### Accessing data from OPeNDAP using the Command Line
 
 ```
@@ -66,3 +68,7 @@ dataset
         node: false
         size: 6268
 ```
+
+#### Processing data from OPeNDAP using HTTP
+
+The URL will be something like http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]
