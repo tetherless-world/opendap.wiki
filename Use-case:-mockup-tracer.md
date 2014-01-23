@@ -85,6 +85,7 @@ grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opend
 OPeNDAP will also return the following in its HTTP Response Header:
 
 ```
+HTTP/1.1 200 OK
 Link: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e>;
   rel="http://www.w3.org/ns/prov#has_provenance";
   anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e/response"
