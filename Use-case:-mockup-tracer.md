@@ -72,3 +72,13 @@ dataset
 #### Processing data from OPeNDAP using HTTP
 
 The URL will be something like http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]
+
+Requesting the URI above will result in a provenance record within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) `/home/prizms/prizms/opendap/data/source/`:
+
+```
+head -2 us/opendap-prov/version/20140123-1390489968-016e/source/opendap-provenance.ttl
+
+head opendap-provenance.ttl 
+@prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#> .
+```
