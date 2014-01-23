@@ -96,3 +96,17 @@ grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opend
 ```
 
 cron will invoke the [publication trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers) for dataset [source/us/opendap-prov](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh) to publish the unpublished provenance record as the [void](http://www.w3.org/TR/void/):Dataset http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e. Notice that this is the same URI that OPenDAP points to with its "HTTP http://www.w3.org/ns/prov#has_provenance Response Header Link" shown above.
+
+We'll pretend that our client is someone on provenanceweb.org, and request it using:
+
+```
+cd /home/lebot/prizms/provenanceweb/data # Go to our data root.
+cd source/provenanceweb/opendap-mockup-tracer/version/2014-Jan-23/source # Situate our retrieval.
+
+lebot@provenanceweb:$ pcurl.sh 'http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004
+.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]' -n 1-239 -e nc
+
+lebot@provenanceweb:$ ls -lt
+-rw-r--r-- 1 lebot tw    6213 2014-01-23 16:36 1-239.nc.prov.ttl
+-rw-r--r-- 1 lebot tw 1620480 2014-01-23 16:36 1-239.nc
+```
