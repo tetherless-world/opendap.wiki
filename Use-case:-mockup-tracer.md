@@ -103,8 +103,7 @@ We'll pretend that our client is someone on provenanceweb.org, and request it us
 lebot@provenanceweb:$ cd /home/lebot/prizms/provenanceweb/data                                 # Go to our data root.
 lebot@provenanceweb:$ cd source/provenanceweb/opendap-mockup-tracer/version/2014-Jan-23/source # Situate our retrieval.
 
-lebot@provenanceweb:$ pcurl.sh 'http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004
-.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]' -n 1-239 -e nc
+lebot@provenanceweb:$ pcurl.sh 'http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]' -n 1-239 -e nc
 
 lebot@provenanceweb:$ ls -lt
 -rw-r--r-- 1 lebot tw    6213 2014-01-23 16:36 1-239.nc.prov.ttl
