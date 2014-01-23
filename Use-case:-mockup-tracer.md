@@ -86,7 +86,7 @@ Link: <http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/$p3c1a7-
   rel="http://www.w3.org/ns/prov#pingback";
 ```
 
- After the request, we can see the provenance record on the file system:
+ After the request, we can see the provenance record on the server's file system:
 
 ```
 cd /home/prizms/prizms/opendap/data/source/
