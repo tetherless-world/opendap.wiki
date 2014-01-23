@@ -100,7 +100,7 @@ cron will invoke the [publication trigger](https://github.com/timrdf/csv2rdf4lod
 We'll pretend that our client is someone on provenanceweb.org, and request it using:
 
 ```
-lebot@provenanceweb:$ cd /home/lebot/prizms/provenanceweb/data # Go to our data root.
+lebot@provenanceweb:$ cd /home/lebot/prizms/provenanceweb/data                                 # Go to our data root.
 lebot@provenanceweb:$ cd source/provenanceweb/opendap-mockup-tracer/version/2014-Jan-23/source # Situate our retrieval.
 
 lebot@provenanceweb:$ pcurl.sh 'http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004
