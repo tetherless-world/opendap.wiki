@@ -73,14 +73,7 @@ dataset
 
 The URL will be something like http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]
 
-Requesting the URI above will result in a provenance record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). OPeNDAP will be configured to name the request using the date (as YYYYMMdd and epoch) and a short UUID. It will also create the [directory structure based on that name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization), rooted at the "abstract dataset" location `/home/prizms/prizms/opendap/data/source/us/opendap-prov`  (e.g. "/version/20140123-1390489968-016e/source/"). After the request, we can see the provenance record on the file system:
-
-```
-cd /home/prizms/prizms/opendap/data/source/
-grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opendap-provenance.ttl
-
-<a1> a prov:Activity .
-```
+Requesting the URI above will result in a provenance record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). OPeNDAP will be configured to name the request using the date (as YYYYMMdd and epoch) and a short UUID. It will also create the [directory structure based on that name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization), rooted at the "abstract dataset" location `/home/prizms/prizms/opendap/data/source/us/opendap-prov`  (e.g. "/version/20140123-1390489968-016e/source/").
 
 OPeNDAP will also return the following in its HTTP Response Header:
 
@@ -91,6 +84,15 @@ Link: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123
   anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e/response"
 Link: <http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/$p3c1a7-S@uc3>;
   rel="http://www.w3.org/ns/prov#pingback";
+```
+
+ After the request, we can see the provenance record on the file system:
+
+```
+cd /home/prizms/prizms/opendap/data/source/
+grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opendap-provenance.ttl
+
+<a1> a prov:Activity .
 ```
 
 cron will invoke the [publication trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers) for dataset [source/us/opendap-prov](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh) to publish the unpublished provenance record as the [void](http://www.w3.org/TR/void/):Dataset http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e. Notice that this is the same URI that OPenDAP points to with its "HTTP http://www.w3.org/ns/prov#has_provenance Response Header Link" shown above.
