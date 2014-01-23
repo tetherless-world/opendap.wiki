@@ -76,6 +76,7 @@ The URL will be something like http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.0
 Requesting the URI above will result in a provenance record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`):
 
 ```
+cd /home/prizms/prizms/opendap/data/source/
 head -2 us/opendap-prov/version/20140123-1390489968-016e/source/opendap-provenance.ttl
 
 head opendap-provenance.ttl 
