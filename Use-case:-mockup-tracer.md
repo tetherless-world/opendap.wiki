@@ -1,6 +1,7 @@
 ### What is first
 
 * We assume that OPeNDAP is installed; see [[OPenDAP Installer]].
+* This simple example highlights how we've added [[OPeNDAP Provenance]].
 
 ### What we will cover
 
