@@ -82,4 +82,4 @@ grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opend
 <a1> a prov:Activity .
 ```
 
-cron will invoke [cr-publish.sh]() to publish the provenance record as the [void](http://www.w3.org/TR/void/):Dataset http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e.
+cron will invoke [cr-publish.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers) to publish the provenance record as the [void](http://www.w3.org/TR/void/):Dataset http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e.
