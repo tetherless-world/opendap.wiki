@@ -24,4 +24,6 @@ total 1592
 
 #### Accessing data from OPeNDAP
 
+First, we need to make sure [OPeNDAP server is running](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#running-opendap).
+
 TODO: Need OLFS to access it via HTTP.
