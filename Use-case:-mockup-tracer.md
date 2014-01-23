@@ -82,4 +82,14 @@ grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opend
 <a1> a prov:Activity .
 ```
 
+OPeNDAP will also return the following in its HTTP Response Header:
+
+``
+Link: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e>;
+  rel="http://www.w3.org/ns/prov#has_provenance";
+  anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e/response"
+Link: <http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/$p3c1a7-S@uc3>;
+  rel="http://www.w3.org/ns/prov#pingback";
+```
+
 cron will invoke the [source/us/opendap-prov](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh) [publication trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers) to publish the provenance record as the [void](http://www.w3.org/TR/void/):Dataset http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e.
