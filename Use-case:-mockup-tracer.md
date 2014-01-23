@@ -21,3 +21,7 @@ total 1592
 -rw-r--r-- 1 lebot tw    6268 2014-01-23 15:39 b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.prov.ttl
 -rw-r--r-- 1 lebot tw 1620480 2014-01-23 15:39 b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
 ```
+
+#### Accessing data from OPeNDAP
+
+TODO: Need OLFS to access it via HTTP.
