@@ -109,3 +109,5 @@ lebot@provenanceweb:$ ls -lt
 -rw-r--r-- 1 lebot tw    6213 2014-01-23 16:36 1-239.nc.prov.ttl
 -rw-r--r-- 1 lebot tw 1620480 2014-01-23 16:36 1-239.nc
 ```
+
+The downstream client hosts its copy at [1-239.nc](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc), with provenance about it at [1-239.nc.prov.ttl](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl).
