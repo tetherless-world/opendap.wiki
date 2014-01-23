@@ -9,6 +9,9 @@ This page walks through an end-to-end example of loading data into OPeNDAP, requ
 
 ### Let's get to it
 
+#### Loading data into OPeNDAP
+
+Data is loaded into OPenDAP by placing files into its "BES.Catalog.catalog.RootDirectory", which is a [configuration variable](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#configuring-opendap).
 
 ```
 lebot@opendap:/opt/opendap/hyrax-1.9_1/share/hyrax/ipaw2014/mockup-tracer$ pcurl.sh http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
