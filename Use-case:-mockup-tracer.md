@@ -1,0 +1,19 @@
+### What is first
+
+* We assume that OPeNDAP is installed; see [[OPenDAP Installer]].
+
+### What we will cover
+
+This page walks through an end-to-end example of loading data into OPeNDAP, requesting it, accessing the provenance of the request, and reporting downstream derivations back to the server.
+
+### Let's get to it
+
+
+```
+lebot@opendap:/opt/opendap/hyrax-1.9_1/share/hyrax/ipaw2014/mockup-tracer$ pcurl.sh http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
+
+lebot@opendap:/opt/opendap/hyrax-1.9_1/share/hyrax/ipaw2014/mockup-tracer$ ls -lt
+total 1592
+-rw-r--r-- 1 lebot tw    6268 2014-01-23 15:39 b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.prov.ttl
+-rw-r--r-- 1 lebot tw 1620480 2014-01-23 15:39 b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
+```
