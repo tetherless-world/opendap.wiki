@@ -34,3 +34,11 @@ https://github.com/tetherless-world/opendap/issues/8
 ### Configuring OPeNDAP
 
 Discussed on [2014-Jan-21](https://hackpad.com/OPeNDAPPROV-2014-Jan-21-d101g3OGf54); move that here.
+
+### Running OPeNDAP
+
+#### Manually
+
+`ps -eaf | grep bes | grep -v grep` will show if the server is running.
+
+#### init.d
