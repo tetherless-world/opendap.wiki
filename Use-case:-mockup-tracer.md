@@ -119,3 +119,24 @@ POST [our provenance](http://provenanceweb.org/source/provenanceweb/file/opendap
 ```
 curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/mykey
 ```
+
+POSTing to the URI above will result in a DCAT access metadata record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). Beyond the "host" and "port" parameters to [prov-pingpback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py), the `--cr-base-uri` and `--cr-conversion-root` parameters are assigned values http://opendap.tw.rpi.edu and `/home/prizms/prizms/opendap/data/source`, respectively. The curl command above results in a new "versioned dataset":
+
+```
+lebot@opendap:$ cd /home/prizms/prizms/opendap/data/source
+lebot@opendap:$ cd provenanceweb-org/prov-pingback/version/20140123-1390489968-016e-f716f5b6fa6e2aa10164b4cd2ea51a7a
+lebot@opendap:$ cat access.ttl
+
+...
+<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140123-1390489968-016e-f716f5b6fa6e2aa10164b4cd2ea51a7a>
+   a void:Dataset, dcat:Dataset, conversion:PingbackDataset;
+   conversion:source_identifier  "provenanceweb-org";
+   conversion:dataset_identifier "prov-pingback";
+   prov:wasDerivedFrom :download_f716f5b6fa6e2aa10164b4cd2ea51a7a;
+.
+
+:download_f716f5b6fa6e2aa10164b4cd2ea51a7a
+   a dcat:Distribution;
+   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl>;
+.
+...
