@@ -144,4 +144,4 @@ lebot@opendap:$ cat access.ttl
 
 The prizms cron will use cr-retrieve.sh to trigger on the access metadata to retrieve it. It won't publish it, which is a good thing because we'll want to curate/verify it before we publish it. One could point to a virus that we just pulled onto the server!
 
-[pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh) verifies and aggregates all pingbacks that the Prizms node receives.
+[pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh) verifies and aggregates all pingbacks that the Prizms node receives. It is enabled using the [Secondary Derived Datasets framework](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#wiki-enabling).
