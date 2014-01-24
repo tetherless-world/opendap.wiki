@@ -117,5 +117,5 @@ The downstream client hosts its copy at [1-239.nc](http://provenanceweb.org/sour
 POST [our provenance](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl) to the [pingback URL](http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/$p3c1a7-S@uc3) that we were given when we requested the [file](http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]):
 
 ```
-curl --data-urlencode provenance=http://...1-239.nc.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/mykey
+curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/mykey
 ```
