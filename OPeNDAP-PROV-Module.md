@@ -1,7 +1,7 @@
 ### What is first
 
 * [[OPenDAP Provenance]]
-* The OPeNDAP Module is part of [[Our OPeNDAP Branch]]
+* The OPeNDAP Module is part of [[Our branch of OPeNDAP]]
 
 ### What we'll cover
 
