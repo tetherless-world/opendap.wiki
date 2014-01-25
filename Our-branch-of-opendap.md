@@ -1,3 +1,12 @@
+### What is first
+
+
+### What we will cover
+
+This page describes our we are coordinating the [tetherless-world branch](https://scm.opendap.org/svn/branch/tetherless-world) at the "authoritative" OPeNDAP SVN with our GitHub repository.
+
+### Let's get to it
+
 We have a branch on the opendap SVN: https://scm.opendap.org/svn/branch/tetherless-world/
 
 This branch is kept in sync with our GitHub repository.
