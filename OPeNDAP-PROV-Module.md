@@ -13,4 +13,4 @@ prov_module is created and builds. The methods are empty. Includes the ProvModul
 
 #### Configuration
 
-`/opt/opendap/branch/etc/bes/modules/prov.conf` will contain the solution to #24.
+`/opt/opendap/branch/etc/bes/modules/prov.conf` will contain the solution to [#24](https://github.com/tetherless-world/opendap/issues/24).
