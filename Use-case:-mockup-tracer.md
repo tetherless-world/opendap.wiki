@@ -28,9 +28,11 @@ First, we need to make sure [OPeNDAP server is running](https://github.com/tethe
 
 #### Accessing data from OPeNDAP using HTTP
 
-TODO: Need OLFS to access it via HTTP.
+OLFS is an OPeNDAP module to provide HTTP access.
 
-The URL will be something like: http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
+http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/contents.html
+
+We stole [a copy from opendap.rpi.edu](http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc) and put it at http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.html.
 
 #### Accessing data from OPeNDAP using the Command Line
 
