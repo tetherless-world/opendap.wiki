@@ -12,3 +12,5 @@ We have a branch on the opendap SVN: https://scm.opendap.org/svn/branch/tetherle
 This branch is kept in sync with our GitHub repository.
 
 The branch instance of OPeNDAP is installed in `/opt/opendap/branch`. Add the bin directory to your path and you should be able to start and stop the BES
+
+http://opendap.tw.rpi.edu/tomcat/opendap/data/nc/contents.html is running against the branched version of the BES with the prov module. From http://opendap.tw.rpi.edu/tomcat/opendap/version/, you’ll see the prov_module in there at version 0.0.1.
