@@ -3,7 +3,7 @@
 
 ### What we will cover
 
-This page describes how we are coordinating the [tetherless-world branch](https://scm.opendap.org/svn/branch/tetherless-world) at the "authoritative" OPeNDAP SVN with [our GitHub repository](https://github.com/tetherless-world/opendap).
+This page describes how we are coordinating the [tetherless-world branch](https://scm.opendap.org/svn/branch/tetherless-world) at the "authoritative" OPeNDAP SVN with [our GitHub repository](https://github.com/tetherless-world/opendap). http://opendap.tw.rpi.edu deploys our branch of OPeNDAP.
 
 ### Let's get to it
 
