@@ -14,3 +14,32 @@ prov_module is created and builds. The methods are empty. Includes the ProvModul
 #### Configuration
 
 `/opt/opendap/branch/etc/bes/modules/prov.conf` will contain the solution to [#24](https://github.com/tetherless-world/opendap/issues/24).
+
+It starts out looking like:
+
+```
+#-----------------------------------------------------------------------#
+# OPeNDAP NetCDF Data Handler BES Module Configuration file             #
+#-----------------------------------------------------------------------#
+
+#-----------------------------------------------------------------------#
+# An requirements?
+#-----------------------------------------------------------------------#
+#BES.Include=dap.conf
+
+#-----------------------------------------------------------------------#
+# modules to load, includes data modules and command modules            #
+#-----------------------------------------------------------------------#
+
+BES.modules+=prov
+BES.module.prov=/opt/opendap/branch/lib/bes/libprov_module.so
+
+#-----------------------------------------------------------------------#
+# Prov handler specific parameters
+#-----------------------------------------------------------------------#
+Prov.PlaceToStoreShtuff=/tmp
+```
+
+#### Implementation
+
+https://github.com/tetherless-world/opendap/tree/master/opendap/prov_module
