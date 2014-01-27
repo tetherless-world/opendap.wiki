@@ -44,10 +44,9 @@ Prov.PlaceToStoreShtuff=/tmp
 
 ##### Base URI
 
-A [Prizms-aligned configuration](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
-
 The **Base URI** is the web domain name under which instances of PROV-O will be asserted when recording provenance. This variable is the same as Prizms' [CSV2RDF4LOD_BASE_URI](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_BASE_URI) environment variable and the [conversion](http://prefix.cc/conversion):base_uri property.
 
+A [Prizms-aligned configuration](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
 
 ```
 Prov.cr_base_uri=http://opendap.tw.rpi.edu
@@ -55,9 +54,9 @@ Prov.cr_base_uri=http://opendap.tw.rpi.edu
 
 ##### Data Root
 
-These are [Prizms-aligned configurations](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
-
 The **Data Root** is the absolute directory path of a Prizms dataset collection. This variable is the same as Prizms' [CSV2RDF4LOD_CONVERT_DATA_ROOT](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_CONVERT_DATA_ROOT) environment variable.
+
+These are [Prizms-aligned configurations](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
 
 ```
 Prov.cr_data_root=/home/prizms/prizms/opendap/data/source
