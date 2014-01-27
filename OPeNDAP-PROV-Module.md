@@ -2,6 +2,7 @@
 
 * The OPeNDAP PROV Module started life in our [[Our branch of OPeNDAP]].
 * [[Use case: mockup tracer]] provides a simple, end-to-end example of [[OPenDAP Provenance]].
+* This addresses [issue 25](https://github.com/tetherless-world/opendap/issues/25).
 
 ### What we'll cover
 
