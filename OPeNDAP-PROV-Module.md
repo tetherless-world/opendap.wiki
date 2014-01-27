@@ -44,11 +44,15 @@ Prov.PlaceToStoreShtuff=/tmp
 
 ##### Base URI
 
+A [Prizms configuration](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
+
 ```
 Prov.cr_base_uri=http://opendap.tw.rpi.edu
 ```
 
 ##### Conversion Root
+
+These are [Prizms configurations](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
 
 ```
 Prov.cr_conversion_root=/home/prizms/prizms/opendap/data/source
