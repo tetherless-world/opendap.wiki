@@ -49,6 +49,10 @@ Configuration is maintained in the OPeNDAP's `/etc/` directory, in "*.conf" file
 
 `ps -eaf | grep bes | grep -v grep` will show if the server is running.
 
+##### Shutting down OPeNDAP Manually
+
+??
+
 ##### Running OPeNDAP with init.d
 
 The script `besd` (e.g. /opt/opendap/hyrax-1.9_1/bin/besd) can go into `/etc/init_d`.
