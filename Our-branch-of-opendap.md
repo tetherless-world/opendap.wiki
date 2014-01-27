@@ -2,7 +2,7 @@
 
 * The production version of OPeNDAP lives at https://scm.opendap.org/svn/trunk.
 * We have a branch hosted in the same repository at https://scm.opendap.org/svn/branch/tetherless-world.
-* That branch is coordinated with our GitHub repository https://github.com/tetherless-world/opendap.
+* We coordinate that branch with our GitHub repository https://github.com/tetherless-world/opendap.
 
 ### What we will cover
 
