@@ -1,4 +1,4 @@
-Provenance trace and pingback services for [[OPeNDAP]] using [Prizms](https://github.com/timrdf/prizms/wiki).
+Provenance trace and pingback services for [[OPeNDAP]], using [Prizms](https://github.com/timrdf/prizms/wiki).
 
 Approach:
 
