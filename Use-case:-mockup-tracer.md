@@ -29,13 +29,13 @@ total 1592
 
 First, we need to make sure [OPeNDAP server is running](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#running-opendap).
 
-#### Accessing data from OPeNDAP using HTTP
+##### Accessing data from OPeNDAP using HTTP
 
 OLFS is an OPeNDAP module to provide HTTP access, rooted at http://opendap.tw.rpi.edu/tomcat/opendap/.
 
 We stole [a copy of some netCDF file from opendap.rpi.edu](http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc) and put it at http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.html.
 
-#### Accessing data from OPeNDAP using the Command Line
+##### Accessing data from OPeNDAP using the Command Line
 
 ```
 /opt/opendap/branch/share/hyrax/bin/bescmdln -h localhost -p 10022
