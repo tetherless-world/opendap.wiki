@@ -2,7 +2,7 @@
 
 * We assume that OPeNDAP is installed; see [[OPenDAP Installer]].
 * This simple example highlights how we've added [[OPeNDAP Provenance]].
-* This example requires [[our OPeNDAP PROV Module]], maintained within [[our branch of OPeNDAP]].
+* This example requires our [[OPeNDAP PROV Module]], maintained within [[our branch of OPeNDAP]].
 
 ### What we will cover
 
