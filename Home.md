@@ -13,4 +13,4 @@ Approach:
     * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) Link in HTTP responses, served up by Prizms.
     * Include [prov:pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback) Link in HTTP responses, accepted and served up by Prizms.
 
-Note: We use the term *structural* to refer to any provenance that exists **before** OPeNDAP response handling, and the term *behavioral* to refer to any provenance creating **during** the OPeNDAP response handling.
+Note: We use the term *structural* to refer to any provenance that exists **before** OPeNDAP handles a response, and the term *behavioral* to refer to any provenance creating **during** the OPeNDAP's response handling.
