@@ -17,7 +17,7 @@ Right now, the prov_module [src](https://github.com/tetherless-world/opendap/tre
 
 [opendap/prov_module/prov.conf.in](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/prov.conf.in) is the default template for the "prov.conf" that gets installed for any particular OPeNDAP instance. For example, our prov.conf appears at `/opt/opendap/branch/etc/bes/modules/prov.conf`. The design of most of the configuration variables follow suit with Prizms' [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) principles.
 
-It starts out looking like:
+Your prov.conf starts out looking like:
 
 ```
 #-----------------------------------------------------------------------#
