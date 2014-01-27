@@ -98,6 +98,4 @@ The Module class registered the reporter so will get called for any and all requ
 
 #### Building prov_module
 
-#### What's in scope?
-
 #### Mapping TheBESKeys+TheBESLog to PROV
