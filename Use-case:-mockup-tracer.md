@@ -115,6 +115,8 @@ grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opend
 
 cron will invoke the [publication trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers) for dataset [source/us/opendap-prov](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh) to publish the unpublished provenance record as the [void](http://www.w3.org/TR/void/):Dataset http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e. Notice that this is the same URI that OPenDAP points to with its "HTTP http://www.w3.org/ns/prov#has_provenance Response Header Link" shown above.
 
+Unfortunately, there will be a delay between the time that OPeNDAP reports the "has_provenance" and "pingback" URLs, and the time that they are available for request. This is because Prizms uses cron and is not event based. As a stopgap, we'll try to tighten up Prizms' cron so that we can rerun it more regularly than it's current nightly. We'd be happy to hear any suggestions you may have for how to address this current technological limitation.
+
 #### Reporting derivations of OPeNDAP requests
 
 POST [our provenance](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl) to the [pingback URL](http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/mykey) that we were given when we requested the [file](http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]):
