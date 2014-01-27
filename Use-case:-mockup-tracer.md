@@ -100,7 +100,7 @@ grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opend
 
 cron will invoke the [publication trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers) for dataset [source/us/opendap-prov](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh) to publish the unpublished provenance record as the [void](http://www.w3.org/TR/void/):Dataset http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e. Notice that this is the same URI that OPenDAP points to with its "HTTP http://www.w3.org/ns/prov#has_provenance Response Header Link" shown above.
 
-We'll pretend that our client is someone on provenanceweb.org, and request it using:
+We'll pretend that our client is someone on provenanceweb.org, and request a filtered version of b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc using:
 
 ```
 lebot@provenanceweb:$ cd /home/lebot/prizms/provenanceweb/data                                 # Go to our data root.
