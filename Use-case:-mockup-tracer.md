@@ -100,7 +100,7 @@ HTTP/1.1 200 OK
 Link: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e>;
   rel="http://www.w3.org/ns/prov#has_provenance";
   anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e/response"
-Link: <http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/$p3c1a7-S@uc3>;
+Link: <http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/mykey>;
   rel="http://www.w3.org/ns/prov#pingback";
 ```
 
