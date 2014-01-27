@@ -42,13 +42,13 @@ BES.module.prov=/opt/opendap/branch/lib/bes/libprov_module.so
 Prov.PlaceToStoreShtuff=/tmp
 ```
 
-##### "CR" Base URI
+##### Base URI
 
 ```
 --cr-base-uri=http://opendap.tw.rpi.edu
 ```
 
-##### "CR" Conversion Root
+##### Conversion Root
 
 ```
 --cr-conversion-root=/home/prizms/prizms/opendap/data/source
