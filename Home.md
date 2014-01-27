@@ -5,7 +5,7 @@ Approach:
 * Make it easier to install OPeNDAP with our own [[OPeNDAP Installer]].
 * Model the [provenance of OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance) system and modules using [PROV-O](http://www.w3.org/TR/prov-o/).
     * Use [DOAP](https://github.com/edumbill/doap/wiki) vocabulary to model software components.
-    * Model OPeNDAP's SVN repository changes using PROV-O.
+    * Model OPeNDAP's [SVN repository changes using PROV-O](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-analyzing-the-svn-repository).
     * Create a [PROVenance for Version Control Systems](https://github.com/timrdf/pvcs/wiki) ([PVCS](http://prefix.cc/pvcs)) extension to PROV-O.
     * Serve the *structural* provenance using [Prizms](https://github.com/timrdf/prizms/wiki), which lists it [on datahub.io](http://datahub.io/dataset/twc-opendap).
 * Modify OPeNDAP response handlers to include the *behavioral* provenance of its processing.
