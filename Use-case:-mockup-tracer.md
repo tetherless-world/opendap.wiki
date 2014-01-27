@@ -35,7 +35,7 @@ OLFS is an OPeNDAP module that provides HTTP access, rooted in our case at http:
 
 ##### Accessing data from OPeNDAP using the Command Line
 
-The OPeNDAP server can be access at a particular port. The following interaction shows the data listing for our `ipaw2014/mockup-tracer` directory.
+The OPeNDAP server can be accessed at a particular port. The following interaction shows the data listing for our `ipaw2014/mockup-tracer` directory.
 
 ```
 /opt/opendap/branch/share/hyrax/bin/bescmdln -h localhost -p 10022
