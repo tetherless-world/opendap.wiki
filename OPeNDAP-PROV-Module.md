@@ -12,7 +12,7 @@ This page introduces a new OPeNDAP module, *prov_module*, that records provenanc
 
 #### Installing prov_module
 
-Right now, the prov_module [source code](https://github.com/tetherless-world/opendap/tree/master/opendap/prov_module) only lives in [[our branch of OPeNDAP]], deployed at http://opendap.tw.rpi.edu/tomcat/opendap/. As our new module gets back into the mainstream OPeNDAP SVN, it'll show up in the [tetherless-world](https://scm.opendap.org/svn/branch/tetherless-world/prov_module) branch, then hopefully to into their [production trunk](https://scm.opendap.org/svn/trunk/prov_module). The design of the configuration variables is [issue 24](https://github.com/tetherless-world/opendap/issues/24).
+Right now, the prov_module [source code](https://github.com/tetherless-world/opendap/tree/master/opendap/prov_module) only lives in [[our branch of OPeNDAP]], deployed at http://opendap.tw.rpi.edu/tomcat/opendap/. As our new module gets back into the mainstream OPeNDAP SVN, it'll show up in the [tetherless-world](https://scm.opendap.org/svn/branch/tetherless-world/prov_module) branch, then hopefully into their [production trunk](https://scm.opendap.org/svn/trunk/prov_module). The design of the configuration variables is [issue 24](https://github.com/tetherless-world/opendap/issues/24).
 
 #### Configuration
 
