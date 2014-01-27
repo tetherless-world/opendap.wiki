@@ -10,7 +10,7 @@ This page walks through an end-to-end example of loading data into OPeNDAP, requ
 
 ### Let's get to it
 
-See [[our branch of opendap]] about the similarities and differences between `/opt/opendap/branch/share/hyrax` and `/opt/opendap/hyrax-1.8_1/share/hyrax` (they're both opendap roots, the former has prov_module and sits around GitHub, the latter doesn't and comes straight from opendap.org's SVN).
+See [[our branch of opendap]] about the similarities and differences between `/opt/opendap/branch/share/hyrax` and `/opt/opendap/hyrax-1.8_1/share/hyrax` (they're both opendap roots, the former has prov_module and sits around our GitHub, the latter doesn't and comes straight from opendap.org's SVN).
 
 #### Loading data into OPeNDAP
 
