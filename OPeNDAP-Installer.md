@@ -96,3 +96,10 @@ The script `besd` (e.g. /opt/opendap/hyrax-1.9_1/bin/besd) can go into `/etc/ini
 BES can be configured to use a different user and group than the user that starts the server.
 
 To get the user/group ID, `cat /etc/passwd | grep prizms`
+
+`/opt/opendap/branch/etc/bes/bes.conf` update to:
+
+```
+BES.User=prizms
+BES.Group=prizms
+```
