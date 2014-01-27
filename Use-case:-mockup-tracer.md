@@ -76,9 +76,9 @@ dataset
 
 OPeNDAP allows the client to request certain processing of a file within the request itself. For example, to filter the data elements in [b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc) and return only the portion of the file, one can requet the URL http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239].
 
-Requesting the URI above will result in a provenance record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). OPeNDAP will be configured to name the request using the date (as YYYYMMdd and epoch) and a short UUID. It will also create the [directory structure based on that name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization), rooted at the "abstract dataset" location `/home/prizms/prizms/opendap/data/source/us/opendap-prov`  (e.g. "/version/20140123-1390489968-016e/source/").
+When the [prov_module](OPeNDAP PROV Module) is installed and configured, requesting the URL above will result in a provenance record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). The prov_module first names the request using the date (as YYYYMMdd and epoch) and a short UUID. It also creates the [directory structure based on that name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization), rooted at the "abstract dataset" location `/home/prizms/prizms/opendap/data/source/us/opendap-prov`  (e.g. "/version/20140123-1390489968-016e/source/").
 
-OPeNDAP will also return the following in its HTTP Response Header:
+The OPeNDAP prov_module returns the following in its HTTP Response Header:
 
 ```
 HTTP/1.1 200 OK
@@ -89,7 +89,7 @@ Link: <http://opendap.tw.rpi.edu/prov-pingback/20140123-1390489968-016e/$p3c1a7-
   rel="http://www.w3.org/ns/prov#pingback";
 ```
 
- After the request, we can see the provenance record on the server's file system:
+After the request, we can see the provenance record on the server's file system:
 
 ```
 cd /home/prizms/prizms/opendap/data/source/
