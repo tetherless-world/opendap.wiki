@@ -42,6 +42,24 @@ BES.module.prov=/opt/opendap/branch/lib/bes/libprov_module.so
 Prov.PlaceToStoreShtuff=/tmp
 ```
 
+##### "CR" Base URI
+
+e.g. `http://opendap.tw.rpi.edu`
+
+##### "CR" Conversion Root
+
+```
+--cr-conversion-root=/home/prizms/prizms/opendap/data/source
+--cr-source-id=us
+--cr-dataset-id=opendap-prov
+```
+
+or, all in one:
+
+```
+--cr-dataset-dir=/home/prizms/prizms/opendap/data/source/us/opendap-prov
+```
+
 #### Implementation
 
 https://github.com/tetherless-world/opendap/tree/master/opendap/prov_module
