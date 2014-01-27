@@ -89,3 +89,10 @@ sudo /opt/opendap/branch/bin/besctl stop
 ##### Running OPeNDAP with init.d
 
 The script `besd` (e.g. /opt/opendap/hyrax-1.9_1/bin/besd) can go into `/etc/init_d`.
+
+
+##### Changing the user
+
+BES can be configured to use a different user and group than the user that starts the server.
+
+To get the user/group ID, `cat /etc/passwd | grep prizms`
