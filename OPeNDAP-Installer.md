@@ -62,7 +62,9 @@ PID: 32661 UID: 528
 
 ##### Shutting down OPeNDAP Manually
 
-??
+```
+sudo /opt/opendap/branch/bin/besctl stop
+```
 
 ##### Running OPeNDAP with init.d
 
