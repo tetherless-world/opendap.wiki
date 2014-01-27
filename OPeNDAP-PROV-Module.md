@@ -108,6 +108,7 @@ To build, cd into `prov_module` and do the following (as per [issue 25](https://
 % autoreconf --force --install
 % ./configure --prefix=$OPENDAP_ROOT
 % make
+% make install
 ```
 
 Then, [restart OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#wiki-running-opendap):
