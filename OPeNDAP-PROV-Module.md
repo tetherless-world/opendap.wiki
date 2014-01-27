@@ -64,7 +64,7 @@ Prov.cr_source_id=us
 Prov.cr_dataset_id=opendap-prov
 ```
 
-or, all in one:
+or, alternatively, the three variables above can be expressed all in one:
 
 ```
 Prov.cr_dataset_dir=/home/prizms/prizms/opendap/data/source/us/opendap-prov
