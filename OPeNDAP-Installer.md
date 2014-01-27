@@ -51,7 +51,14 @@ Configuration is maintained in the OPeNDAP's `/etc/` directory, in "*.conf" file
 
 ##### Running OPeNDAP Manually
 
-??
+```
+lebot@opendap:/opt/opendap/hyrax-1.9_1/bin$ ./besctl start
+Starting the BES
+Developer Mode: Not testing if BES is run by root
+Developer Mode: Not setting group or user ids
+OK: Successfully started the BES
+PID: 32661 UID: 528
+```
 
 ##### Shutting down OPeNDAP Manually
 
