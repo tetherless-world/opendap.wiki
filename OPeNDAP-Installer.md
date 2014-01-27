@@ -74,6 +74,13 @@ besctl -d "/opt/opendap/branch/var/bes.debug,all" start
 
 Turns on debug mode and we can see what's going on. Logging just says "hey I got a request, request is being handled step 1, step 2, step 3, done".
 
+The -d option you can specify a specific module. Or you can set to "all" which is what I did above. We could have replaced "all" with a comma separated list of modules that we wanted debug information from.
+
+this one we would just see debugging from the prov module:
+```
+besctl -d "/opt/opendap/branch/var/bes.debug,prov" start
+```
+
 ##### Shutting down OPeNDAP Manually
 
 ```
