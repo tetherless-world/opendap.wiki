@@ -88,7 +88,7 @@ Prov.request_name_template=yyyyMMdd-s-uuid[4]
 
 * ProvModule class ([.h](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvModule.h) / [.cc](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvModule.cc)), which is where things are registered with the BES Software Framework for our prov module. 
 * ProvReporter class ([.h](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.h) / [.cc](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.cc)).
-    * The report method is what we'll use ([.h](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.h#L56) / [.cc](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.cc#L59)). 
+    * The report method ([.h](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.h#L56) / [.cc](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.cc#L59)) is what we'll use. 
     * You can take a look at the *dhi* ([BESDataHandlerInterface](https://scm.opendap.org/svn/trunk/bes/dispatch/BESDataHandlerInterface.h)) parameter to that method to see the kinds of things we can report.
     * Configuration information will come from the TheBESKeys singleton ([.h](https://scm.opendap.org/svn/trunk/bes/dispatch/BESKeys.h) / [.cc](https://scm.opendap.org/svn/trunk/bes/dispatch/BESKeys.cc))
     * logging is done against TheBESLog singleton ([.h](https://scm.opendap.org/svn/trunk/bes/dispatch/BESLog.h) / [.cc](https://scm.opendap.org/svn/trunk/bes/dispatch/BESLog.cc)). 
