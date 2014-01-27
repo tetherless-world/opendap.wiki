@@ -44,7 +44,7 @@ Prov.PlaceToStoreShtuff=/tmp
 
 ##### Base URI
 
-The **Base URI** is the web domain name under which instances of PROV-O will be asserted when recording provenance. This variable is the same as Prizms' [CSV2RDF4LOD_BASE_URI](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_BASE_URI) environment variable and the [conversion](http://prefix.cc]:base_uri property.
+The **Base URI** is the web domain name under which instances of PROV-O will be asserted when recording provenance. This variable is the same as Prizms' [CSV2RDF4LOD_BASE_URI](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_BASE_URI) environment variable and the [conversion](http://prefix.cc/conversion):base_uri property.
 
 A [Prizms configuration](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
 
