@@ -70,6 +70,8 @@ or, alternatively, the three variables above can be expressed all in one:
 Prov.cr_dataset_dir=/home/prizms/prizms/opendap/data/source/us/opendap-prov
 ```
 
+The default values for `Prov.cr_source_id` and `Prov.cr_source_id` are `us` and `opendap-prov`, respectively.
+
 ##### Request Name Template
 
 How to name each request made? This becomes the "version" of the "opendap-prov" dataset.
