@@ -10,7 +10,7 @@
 
 This page shows examples for modeling the provenance of different parts of the OPeNDAP system.
 
-* [Analyzing the SVN repository](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository)
+* [Analyzing the SVN repository](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-analyzing-the-svn-repository)
     * [Existing SVN tools](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#existing-svn-tools)
     * [PROV-O from SVN XML Logs: Our Seedling Dataset](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#prov-o-from-svn-xml-logs-our-seedling-dataset)
         * [An SVN Commit modeled as PROV](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#an-svn-commit-modeled-as-prov)
