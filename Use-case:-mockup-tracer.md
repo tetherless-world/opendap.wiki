@@ -74,7 +74,7 @@ dataset
 
 #### Processing data from OPeNDAP using HTTP
 
-The URL will be something like http://opendap.tw.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]
+The URL will be something like http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]
 
 Requesting the URI above will result in a provenance record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). OPeNDAP will be configured to name the request using the date (as YYYYMMdd and epoch) and a short UUID. It will also create the [directory structure based on that name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization), rooted at the "abstract dataset" location `/home/prizms/prizms/opendap/data/source/us/opendap-prov`  (e.g. "/version/20140123-1390489968-016e/source/").
 
