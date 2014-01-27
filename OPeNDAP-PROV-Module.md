@@ -107,4 +107,6 @@ To build, cd into `prov_module` and do the following (as per [issue 25](https://
 % make
 ```
 
+Then, [restart OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#wiki-running-opendap).
+
 #### Mapping TheBESKeys+TheBESLog to PROV
