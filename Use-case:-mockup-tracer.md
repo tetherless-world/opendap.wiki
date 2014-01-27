@@ -10,7 +10,7 @@ This page walks through an end-to-end example of loading data into OPeNDAP, requ
 
 ### Let's get to it
 
-See [[Our branch of opendap]] about the similarities and difference between `/opt/opendap/branch/share/hyrax` and `/opt/opendap/hyrax-1.8_1/share/hyrax`.
+See [[our branch of opendap]] about the similarities and difference between `/opt/opendap/branch/share/hyrax` and `/opt/opendap/hyrax-1.8_1/share/hyrax`.
 
 #### Loading data into OPeNDAP
 
