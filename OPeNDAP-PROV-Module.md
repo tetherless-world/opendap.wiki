@@ -118,4 +118,6 @@ Then, [restart OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP
 % /opt/opendap/branch/bin/besctl start
 ```
 
+After you've run `autoreconf` and `./configure` once, you need only run `make ; make install`.
+
 #### Mapping TheBESKeys+TheBESLog to PROV
