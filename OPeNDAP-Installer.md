@@ -66,6 +66,14 @@ Or, a bit closer to an init.d type:
 /opt/opendap/branch/bin/besctl start
 ```
 
+With debug mode:
+
+```
+besctl -d "/opt/opendap/branch/var/bes.debug,all" start
+```
+
+Turns on debug mode and we can see what's going on. Logging just says "hey I got a request, request is being handled step 1, step 2, step 3, done".
+
 ##### Shutting down OPeNDAP Manually
 
 ```
