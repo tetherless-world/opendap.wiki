@@ -99,7 +99,7 @@ The Module class registered the reporter so will get called for any and all requ
 
 #### Building prov_module
 
-To build, cd into `prov_module` (??e.g. `~/prizms/opendap/opendap/prov_module/`??) and do the following (as per [issue 25](https://github.com/tetherless-world/opendap/issues/25#issuecomment-33282980)):
+To build, cd into `prov_module` and do the following (as per [issue 25](https://github.com/tetherless-world/opendap/issues/25#issuecomment-33282980)):
 
 ```
 % cd ~/prizms/opendap/opendap/prov_module
