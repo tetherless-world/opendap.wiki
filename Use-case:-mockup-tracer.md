@@ -10,14 +10,16 @@ This page walks through an end-to-end example of loading data into OPeNDAP, requ
 
 ### Let's get to it
 
+See [[Our branch of opendap]] about the similarities and difference between `/opt/opendap/branch/share/hyrax` and `/opt/opendap/hyrax-1.8_1/share/hyrax`.
+
 #### Loading data into OPeNDAP
 
-Data is loaded into OPenDAP by placing files into its **BES.Catalog.catalog.RootDirectory**, which is a [configuration variable](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#configuring-opendap). This directory is analogous to Apache's "htdocs" directory; you plop files into it, and they get served. On our machine, the RootDirectory is `/opt/opendap/hyrax-1.9_1/share/hyrax`. We'll create our own little corner of the RootDirectory for this example with `cd /opt/opendap/hyrax-1.9_1/share/hyrax; mkdir ipaw2014/mockup-tracer` and steal some [OPeNDAP-able file that already exists](http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc) (while [remembering where it came from](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh), of course).
+Data is loaded into OPenDAP by placing files into its **BES.Catalog.catalog.RootDirectory**, which is a [configuration variable](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#configuring-opendap). This directory is analogous to Apache's "htdocs" directory; you plop files into it, and they get served. On our machine, the RootDirectory is `/opt/opendap/branch/share/hyrax`. We'll create our own little corner of the RootDirectory for this example with `cd /opt/opendap/branch/share/hyrax; mkdir ipaw2014/mockup-tracer` and steal some [OPeNDAP-able file that already exists](http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc) (while [remembering where it came from](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh), of course).
 
 ```
-lebot@opendap:/opt/opendap/hyrax-1.9_1/share/hyrax/ipaw2014/mockup-tracer$ pcurl.sh http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
+lebot@opendap:/opt/opendap/branch/share/hyrax/share/hyrax/ipaw2014/mockup-tracer$ pcurl.sh http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
 
-lebot@opendap:/opt/opendap/hyrax-1.9_1/share/hyrax/ipaw2014/mockup-tracer$ ls -lt
+lebot@opendap:/opt/opendap/branch/share/hyrax/share/hyrax/ipaw2014/mockup-tracer$ ls -lt
 total 1592
 -rw-r--r-- 1 lebot tw    6268 2014-01-23 15:39 b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.prov.ttl
 -rw-r--r-- 1 lebot tw 1620480 2014-01-23 15:39 b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc
@@ -36,7 +38,7 @@ We stole [a copy of some netCDF file from opendap.rpi.edu](http://opendap.rpi.ed
 #### Accessing data from OPeNDAP using the Command Line
 
 ```
-/opt/opendap/hyrax-1.9_1/bin/bescmdln -h localhost -p 10022
+/opt/opendap/branch/share/hyrax/bin/bescmdln -h localhost -p 10022
 
 BESClient> show catalog;
         ...
