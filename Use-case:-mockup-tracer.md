@@ -115,7 +115,7 @@ lebot@provenanceweb:$ ls -lt
 
 The downstream client hosts its copy at [1-239.nc](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc), with provenance about it at [1-239.nc.prov.ttl](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl). At this point, the derivation of opendap.tw's resource is merely a copy. Although more complicated derivations are more interesting, we keep it simple here and report provenanceweb.org's copy back to opendap.tw.
 
-At this point the provenance capture of the HTTP Headers becomes important. [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) doesn't do it (yet), but [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py) does.
+At this point the provenance capture of the HTTP Headers becomes important. [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) doesn't do it (yet), but [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py) does ([issue 31](https://github.com/tetherless-world/opendap/issues/31)).
 
 #### Reporting derivations of OPeNDAP requests
 
