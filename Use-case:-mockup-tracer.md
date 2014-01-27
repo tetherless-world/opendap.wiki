@@ -76,6 +76,21 @@ dataset
 
 OPeNDAP allows the client to request certain processing of a file within the request itself. For example, to filter the data elements in [b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc) and return only the portion of the file, one can requet the URL http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239].
 
+We'll pretend that our client is someone on provenanceweb.org, and request a filtered version of b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc using:
+
+```
+lebot@provenanceweb:$ cd /home/lebot/prizms/provenanceweb/data                                 # Go to our data root.
+lebot@provenanceweb:$ cd source/provenanceweb/opendap-mockup-tracer/version/2014-Jan-23/source # Situate our retrieval.
+
+lebot@provenanceweb:$ pcurl.sh 'http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]' -n 1-239 -e nc
+
+lebot@provenanceweb:$ ls -lt
+-rw-r--r-- 1 lebot tw    6213 2014-01-23 16:36 1-239.nc.prov.ttl
+-rw-r--r-- 1 lebot tw 1620480 2014-01-23 16:36 1-239.nc
+```
+
+The downstream client hosts its copy at [1-239.nc](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc), with provenance about it at [1-239.nc.prov.ttl](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl). At this point, the derivation of opendap.tw's resource is merely a copy. Although more complicated derivations are more interesting, we keep it simple here and report provenanceweb.org's copy back to opendap.tw. Because we want the downstream to remember (and use) the pingback URI, capture the HTTP Headers becomes very important. [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) doesn't do it (yet), but [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py) does ([issue 31](https://github.com/tetherless-world/opendap/issues/31)).
+
 When the [prov_module](OPeNDAP PROV Module) is installed and configured, requesting the URL above will result in a provenance record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). The prov_module first names the request using the date (as YYYYMMdd and epoch) and a short UUID. It also creates the [directory structure based on that name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization), rooted at the "abstract dataset" location `/home/prizms/prizms/opendap/data/source/us/opendap-prov`  (e.g. "/version/20140123-1390489968-016e/source/"). See [[OPeNDAP PROV Module]] for more details on implementation and functionality.
 
 The OPeNDAP prov_module returns "Link" headers in its HTTP Response, similar to the following.
@@ -99,23 +114,6 @@ grep prov:Activity us/opendap-prov/version/20140123-1390489968-016e/source/opend
 ```
 
 cron will invoke the [publication trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers) for dataset [source/us/opendap-prov](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh) to publish the unpublished provenance record as the [void](http://www.w3.org/TR/void/):Dataset http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140123-1390489968-016e. Notice that this is the same URI that OPenDAP points to with its "HTTP http://www.w3.org/ns/prov#has_provenance Response Header Link" shown above.
-
-We'll pretend that our client is someone on provenanceweb.org, and request a filtered version of b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc using:
-
-```
-lebot@provenanceweb:$ cd /home/lebot/prizms/provenanceweb/data                                 # Go to our data root.
-lebot@provenanceweb:$ cd source/provenanceweb/opendap-mockup-tracer/version/2014-Jan-23/source # Situate our retrieval.
-
-lebot@provenanceweb:$ pcurl.sh 'http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]' -n 1-239 -e nc
-
-lebot@provenanceweb:$ ls -lt
--rw-r--r-- 1 lebot tw    6213 2014-01-23 16:36 1-239.nc.prov.ttl
--rw-r--r-- 1 lebot tw 1620480 2014-01-23 16:36 1-239.nc
-```
-
-The downstream client hosts its copy at [1-239.nc](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc), with provenance about it at [1-239.nc.prov.ttl](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl). At this point, the derivation of opendap.tw's resource is merely a copy. Although more complicated derivations are more interesting, we keep it simple here and report provenanceweb.org's copy back to opendap.tw.
-
-At this point the provenance capture of the HTTP Headers becomes important. [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) doesn't do it (yet), but [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py) does ([issue 31](https://github.com/tetherless-world/opendap/issues/31)).
 
 #### Reporting derivations of OPeNDAP requests
 
