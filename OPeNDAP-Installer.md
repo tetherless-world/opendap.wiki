@@ -69,7 +69,7 @@ Or, a bit closer to an init.d type:
 With debug mode:
 
 ```
-besctl -d "/opt/opendap/branch/var/bes.debug,all" start
+besctl start -d "/opt/opendap/branch/var/bes.debug,all"
 ```
 
 Turns on debug mode and we can see what's going on. Logging just says "hey I got a request, request is being handled step 1, step 2, step 3, done".
@@ -78,7 +78,7 @@ The -d option you can specify a specific module. Or you can set to "all" which i
 
 this one we would just see debugging from the prov module:
 ```
-besctl -d "/opt/opendap/branch/var/bes.debug,prov" start
+besctl start -d "/opt/opendap/branch/var/bes.debug,prov"
 ```
 
 ##### Shutting down OPeNDAP Manually
