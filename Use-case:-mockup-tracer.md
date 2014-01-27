@@ -78,7 +78,7 @@ OPeNDAP allows the client to request certain processing of a file within the req
 
 When the [prov_module](OPeNDAP PROV Module) is installed and configured, requesting the URL above will result in a provenance record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). The prov_module first names the request using the date (as YYYYMMdd and epoch) and a short UUID. It also creates the [directory structure based on that name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization), rooted at the "abstract dataset" location `/home/prizms/prizms/opendap/data/source/us/opendap-prov`  (e.g. "/version/20140123-1390489968-016e/source/").
 
-The OPeNDAP prov_module returns the following in its HTTP Response Header:
+The OPeNDAP prov_module returns "Link" headers in its HTTP Response, similar to the following.
 
 ```
 HTTP/1.1 200 OK
