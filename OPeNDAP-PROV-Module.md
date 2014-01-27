@@ -45,21 +45,31 @@ Prov.PlaceToStoreShtuff=/tmp
 ##### Base URI
 
 ```
---cr-base-uri=http://opendap.tw.rpi.edu
+Prov.cr_base_uri=http://opendap.tw.rpi.edu
 ```
 
 ##### Conversion Root
 
 ```
---cr-conversion-root=/home/prizms/prizms/opendap/data/source
---cr-source-id=us
---cr-dataset-id=opendap-prov
+Prov.cr_conversion_root=/home/prizms/prizms/opendap/data/source
+Prov.cr_source_id=us
+Prov.cr_dataset_id=opendap-prov
 ```
 
 or, all in one:
 
 ```
---cr-dataset-dir=/home/prizms/prizms/opendap/data/source/us/opendap-prov
+Prov.cr_dataset_dir=/home/prizms/prizms/opendap/data/source/us/opendap-prov
+```
+
+##### Request Name Template
+
+How to name each request made? This becomes the "version" of the "opendap-prov" dataset.
+
+For now, a fixed and ignored value of:
+
+```
+Prov.request_name_template=yyyyMMdd-s-uuid[4]
 ```
 
 #### Implementation
