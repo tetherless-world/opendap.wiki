@@ -90,8 +90,8 @@ Prov.request_name_template=yyyyMMdd-s-uuid[4]
 * ProvReporter class ([.h](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.h) / [.cc](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.cc)).
     * The report method ([.h](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.h#L56) / [.cc](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/ProvReporter.cc#L59)) is what we'll use. 
     * You can take a look at the *dhi* ([BESDataHandlerInterface](https://scm.opendap.org/svn/trunk/bes/dispatch/BESDataHandlerInterface.h)) parameter to the report method to see the kinds of things we can report.
-    * Configuration information will come from the TheBESKeys singleton ([.h](https://scm.opendap.org/svn/trunk/bes/dispatch/BESKeys.h) / [.cc](https://scm.opendap.org/svn/trunk/bes/dispatch/BESKeys.cc))
-    * Logging is done against the TheBESLog singleton ([.h](https://scm.opendap.org/svn/trunk/bes/dispatch/BESLog.h) / [.cc](https://scm.opendap.org/svn/trunk/bes/dispatch/BESLog.cc)). 
+    * Configuration information will come from the **TheBESKeys** singleton ([.h](https://scm.opendap.org/svn/trunk/bes/dispatch/BESKeys.h) / [.cc](https://scm.opendap.org/svn/trunk/bes/dispatch/BESKeys.cc))
+    * Logging is done against the **TheBESLog** singleton ([.h](https://scm.opendap.org/svn/trunk/bes/dispatch/BESLog.h) / [.cc](https://scm.opendap.org/svn/trunk/bes/dispatch/BESLog.cc)). 
         * Should we encode [TIC](https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments) into the same log file that OPenDAP already uses?
 
 The Module class registered the reporter so will get called for any and all request documents. We just need to figure out which ones we want to handle (specifically any ones that have a GET request).
