@@ -11,7 +11,7 @@ This page introduces a new OPeNDAP module, *prov_module*, that records provenanc
 
 #### Configuration
 
-`/opt/opendap/branch/etc/bes/modules/prov.conf` will contain the solution to [#24](https://github.com/tetherless-world/opendap/issues/24).
+`/opt/opendap/branch/etc/bes/modules/prov.conf` will contain the solution to [#24](https://github.com/tetherless-world/opendap/issues/24). The design of the variables will follow suit with Prizms' [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) principles.
 
 It starts out looking like:
 
