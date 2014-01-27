@@ -31,7 +31,7 @@ First, we need to make sure [OPeNDAP server is running](https://github.com/tethe
 
 ##### Accessing data from OPeNDAP using HTTP
 
-OLFS is an OPeNDAP module to provide HTTP access, rooted at http://opendap.tw.rpi.edu/tomcat/opendap/. So, the example directory that we made `/opt/opendap/branch/share/hyrax/ipaw2014/mockup-tracer` ~= http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/contents.html.
+OLFS is an OPeNDAP module that provides HTTP access, rooted in our case at http://opendap.tw.rpi.edu/tomcat/opendap/. So, the example directory that we made `/opt/opendap/branch/share/hyrax/ipaw2014/mockup-tracer` ~= http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/contents.html.
 
 ##### Accessing data from OPeNDAP using the Command Line
 
