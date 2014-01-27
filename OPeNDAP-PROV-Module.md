@@ -57,10 +57,10 @@ Prov.cr_base_uri=http://opendap.tw.rpi.edu
 
 These are [Prizms-aligned configurations](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
 
-The **Conversion Root** is the absolute directory path of a Prizms dataset collection. This variable is the same as Prizms' [CSV2RDF4LOD_CONVERT_DATA_ROOT](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_CONVERT_DATA_ROOT) environment variable.
+The **Data Root** is the absolute directory path of a Prizms dataset collection. This variable is the same as Prizms' [CSV2RDF4LOD_CONVERT_DATA_ROOT](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_CONVERT_DATA_ROOT) environment variable.
 
 ```
-Prov.cr_conversion_root=/home/prizms/prizms/opendap/data/source
+Prov.cr_data_root=/home/prizms/prizms/opendap/data/source
 Prov.cr_source_id=us
 Prov.cr_dataset_id=opendap-prov
 ```
