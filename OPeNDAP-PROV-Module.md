@@ -114,8 +114,8 @@ To build, cd into `prov_module` and do the following (as per [issue 25](https://
 Then, [restart OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#wiki-running-opendap):
 
 ```
-% /opt/opendap/branch/bin/besctl stop
-% /opt/opendap/branch/bin/besctl start
+% sudo /opt/opendap/branch/bin/besctl stop
+% sudo /opt/opendap/branch/bin/besctl start -d "/opt/opendap/branch/var/bes.debug,all"
 ```
 
 After you've run `autoreconf` and `./configure` once, you need only run `make ; make install`.
