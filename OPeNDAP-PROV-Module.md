@@ -54,7 +54,7 @@ Prov.cr_base_uri=http://opendap.tw.rpi.edu
 
 ##### Data Root
 
-The **Data Root** is the absolute directory path of a Prizms dataset collection. This variable is the same as Prizms' [CSV2RDF4LOD_CONVERT_DATA_ROOT](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_CONVERT_DATA_ROOT) environment variable.
+The **Data Root** is the absolute directory path of a Prizms dataset collection (many source organizations, many datasets, many versions). This variable is the same as Prizms' [CSV2RDF4LOD_CONVERT_DATA_ROOT](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_CONVERT_DATA_ROOT) environment variable.
 
 These are [Prizms-aligned configurations](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
 
