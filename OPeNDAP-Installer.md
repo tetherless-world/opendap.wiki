@@ -36,7 +36,6 @@ see https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Installer#shell-bas
 
 https://github.com/tetherless-world/opendap/issues/8
 
-
 #### Configuring OPeNDAP
 
 Discussed on [2014-Jan-21](https://hackpad.com/OPeNDAPPROV-2014-Jan-21-d101g3OGf54); move that here.
@@ -66,7 +65,7 @@ Or, a bit closer to an init.d type:
 /opt/opendap/branch/bin/besctl start
 ```
 
-With debug mode:
+The `-d` flag can be set to enable debugging, and accepts a file path for the log file, followed by a list of the modules to log (where "all" can also be used).
 
 ```
 besctl start -d "/opt/opendap/branch/var/bes.debug,all"
