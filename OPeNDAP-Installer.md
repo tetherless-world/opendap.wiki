@@ -45,9 +45,13 @@ Configuration is maintained in the OPeNDAP's `/etc/` directory, in "*.conf" file
 
 #### Running OPeNDAP
 
-##### Running OPeNDAP Manually
+##### Checking OPeNDAP Status Manually
 
 `ps -eaf | grep bes | grep -v grep` will show if the server is running.
+
+##### Running OPeNDAP Manually
+
+??
 
 ##### Shutting down OPeNDAP Manually
 
