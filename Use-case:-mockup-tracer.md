@@ -5,7 +5,7 @@
 
 ### What we will cover
 
-This page walks through an end-to-end example of loading data into OPeNDAP, requesting it, accessing the provenance of the request, and reporting downstream derivations back to the server.
+This page walks through an end-to-end example of loading data into OPeNDAP, requesting it, accessing the provenance of the request, reporting downstream derivations back to the server, and finally serving pointers to downstream derivations.
 
 ### Let's get to it
 
