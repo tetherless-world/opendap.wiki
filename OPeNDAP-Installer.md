@@ -41,6 +41,8 @@ https://github.com/tetherless-world/opendap/issues/8
 
 Discussed on [2014-Jan-21](https://hackpad.com/OPeNDAPPROV-2014-Jan-21-d101g3OGf54); move that here.
 
+Configuration is maintained in the OPeNDAP's `/etc/` directory, in "*.conf" files.
+
 #### Running OPeNDAP
 
 ##### Running OPeNDAP Manually
