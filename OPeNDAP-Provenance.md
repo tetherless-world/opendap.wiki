@@ -496,3 +496,5 @@ See discussion at [[PROV Access and Query]].
 * [[StatSVN]] to analyze an SVN repository.
 * [[Modeling VCS with PROV]]
 * [[PROV Access and Query]]
+* [[OPeNDAP PROV Module]] in [[Our branch of OPeNDAP]]
+* [[Use case: mockup tracer]] - a more concise end-to-end example, actually implemented.
