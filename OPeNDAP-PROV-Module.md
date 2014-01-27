@@ -11,11 +11,11 @@ This page introduces a new OPeNDAP module, *prov_module*, that records provenanc
 
 #### Installing prov_module
 
-Right now, the prov_module [src](https://github.com/tetherless-world/opendap/tree/master/opendap/prov_module) only lives in [[our branch of OPeNDAP]], deployed at http://opendap.tw.rpi.edu/tomcat/opendap/. As our new module gets back into the mainstream OPeNDAP SVN, it'll show up in the [tetherless-world](https://scm.opendap.org/svn/branch/tetherless-world/prov_module) branch, then hopefully to into their [production trunk](https://scm.opendap.org/svn/trunk/prov_module).
+Right now, the prov_module [src](https://github.com/tetherless-world/opendap/tree/master/opendap/prov_module) only lives in [[our branch of OPeNDAP]], deployed at http://opendap.tw.rpi.edu/tomcat/opendap/. As our new module gets back into the mainstream OPeNDAP SVN, it'll show up in the [tetherless-world](https://scm.opendap.org/svn/branch/tetherless-world/prov_module) branch, then hopefully to into their [production trunk](https://scm.opendap.org/svn/trunk/prov_module). The design of the configuration variables is [issue 24](https://github.com/tetherless-world/opendap/issues/24).
 
 #### Configuration
 
-`/opt/opendap/branch/etc/bes/modules/prov.conf` will contain the solution to [#24](https://github.com/tetherless-world/opendap/issues/24). The design of the variables will follow suit with Prizms' [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) principles.
+[opendap/prov_module/prov.conf.in](https://github.com/tetherless-world/opendap/blob/master/opendap/prov_module/prov.conf.in) is the default template for the "prov.conf" that gets installed for any particular OPeNDAP instance. For example, our prov.conf appears at `/opt/opendap/branch/etc/bes/modules/prov.conf`. The design of most of the configuration variables follow suit with Prizms' [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) principles.
 
 It starts out looking like:
 
