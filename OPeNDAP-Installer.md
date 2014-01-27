@@ -60,6 +60,12 @@ OK: Successfully started the BES
 PID: 32661 UID: 528
 ```
 
+Or, a bit closer to an init.d type:
+
+```
+/opt/opendap/branch/bin/besctl start
+```
+
 ##### Shutting down OPeNDAP Manually
 
 ```
