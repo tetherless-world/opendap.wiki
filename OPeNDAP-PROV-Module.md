@@ -44,7 +44,9 @@ Prov.PlaceToStoreShtuff=/tmp
 
 ##### "CR" Base URI
 
-e.g. `http://opendap.tw.rpi.edu`
+```
+--cr-base-uri=http://opendap.tw.rpi.edu
+```
 
 ##### "CR" Conversion Root
 
