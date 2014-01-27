@@ -104,9 +104,9 @@ To build, cd into `prov_module` and do the following (as per [issue 25](https://
 ```
 % cd ~/prizms/opendap/opendap/prov_module
 % git pull
-% source /opt/opendap/branch/opendap.ksh
+% source /opt/opendap/branch/opendap.ksh # This sets OPENDAP_ROOT
 % autoreconf --force --install
-% ./configure
+% ./configure --prefix=$OPENDAP_ROOT
 % make
 ```
 
