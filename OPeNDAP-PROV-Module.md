@@ -1,7 +1,7 @@
 ### What is first
 
-* [[OPenDAP Provenance]]
-* The OPeNDAP PROV Module is part of [[Our branch of OPeNDAP]]
+* The OPeNDAP PROV Module started life in our [[Our branch of OPeNDAP]]
+* [[Use case: mockup tracer]] provides a simple, end-to-end example of [[OPenDAP Provenance]].
 
 ### What we'll cover
 
