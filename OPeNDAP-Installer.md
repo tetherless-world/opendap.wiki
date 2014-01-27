@@ -103,3 +103,5 @@ To get the user ID/group ID, `cat /etc/passwd | grep prizms`
 BES.User=prizms
 BES.Group=prizms
 ```
+
+If this option is used, sudo is required to start the server (since it is changing user).
