@@ -107,8 +107,8 @@ Link: <http://opendap.tw.rpi.edu/prov-pingback/20140128-1390939889-ab12/mykey>;
 After the request, we can see the provenance record on the server's file system:
 
 ```
-cd /home/prizms/prizms/opendap/data/source/
-grep prov:Activity us/opendap-prov/version/20140128-1390939889-ab12/source/opendap-provenance.ttl
+$ cd /home/prizms/prizms/opendap/data/source/
+$ cat us/opendap-prov/version/20140128-1390939889-ab12/source/opendap-provenance.ttl
 
 @prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix prov:    <http://www.w3.org/ns/prov#>.
