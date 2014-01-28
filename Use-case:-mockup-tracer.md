@@ -133,22 +133,22 @@ POST [our provenance](http://provenanceweb.org/source/provenanceweb/file/opendap
 curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/source/1-239.txt.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140128-1390939889-ab12/mykey
 ```
 
-POSTing to the URI above will result in a DCAT access metadata record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). Beyond the "host" and "port" parameters to [prov-pingpback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py), the `--cr-base-uri` and `--cr-conversion-root` parameters are assigned values http://opendap.tw.rpi.edu and `/home/prizms/prizms/opendap/data/source`, respectively, according to [SDV Organization conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization). The curl command above results in a new "versioned dataset" on the server file system within the Prizms data root. The first three portions of the version identifier (e.g. `20140128-1390939889-ab12`) are the same as the request that led to a derivation, and the last portion (e.g. `f716f5b6fa6e2aa10164b4cd2ea51a7a`) is the md5 of the provenance URL given by the downstream client.
+POSTing to the URI above will result in a DCAT access metadata record placed within Prizms' [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`/home/prizms/prizms/opendap/data/source/`). Beyond the "host" and "port" parameters to [prov-pingpback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py), the `--cr-base-uri` and `--cr-conversion-root` parameters are assigned values http://opendap.tw.rpi.edu and `/home/prizms/prizms/opendap/data/source`, respectively, according to [SDV Organization conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization). The curl command above results in a new "versioned dataset" on the server file system within the Prizms data root. The first three portions of the version identifier (e.g. `20140128-1390939889-ab12`) are the same as the request that led to a derivation, and the last portion (e.g. `e5fa38d0963746de046fc68183ac549e`) is the md5 of the provenance URL given by the downstream client.
 
 ```
 lebot@opendap:$ cd /home/prizms/prizms/opendap/data/source
-lebot@opendap:$ cd provenanceweb-org/prov-pingback/version/20140128-1390939889-ab12-f716f5b6fa6e2aa10164b4cd2ea51a7a
+lebot@opendap:$ cd provenanceweb-org/prov-pingback/version/20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e
 lebot@opendap:$ cat access.ttl
 
 ...
-<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140128-1390939889-ab12-f716f5b6fa6e2aa10164b4cd2ea51a7a>
+<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e>
    a void:Dataset, dcat:Dataset, conversion:PingbackDataset;
    conversion:source_identifier  "provenanceweb-org";
    conversion:dataset_identifier "prov-pingback";
-   prov:wasDerivedFrom :download_f716f5b6fa6e2aa10164b4cd2ea51a7a;
+   prov:wasDerivedFrom :download_e5fa38d0963746de046fc68183ac549e;
 .
 
-:download_f716f5b6fa6e2aa10164b4cd2ea51a7a
+:download_e5fa38d0963746de046fc68183ac549e
    a dcat:Distribution;
    dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/source/1-239.txt.prov.ttl>;
 .
