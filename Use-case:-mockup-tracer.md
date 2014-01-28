@@ -74,7 +74,7 @@ dataset
 
 #### Processing data from OPeNDAP using HTTP
 
-OPeNDAP allows the client to request certain processing of a file within the request itself. For example, to filter the data elements in [b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc) and return only the portion of the file, one can requet the URL http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.ascii?date[0:1:239],ndcur[0:1:239],time_written[0:1:239].
+OPeNDAP allows the client to request certain processing of a file within the request itself. For example, to filter the data elements in [b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc) and return only the portion of the file, one can request the URL http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.ascii?date[0:1:239],ndcur[0:1:239],time_written[0:1:239].
 
 We'll pretend that our client is someone on provenanceweb.org, and request a filtered version of b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc using:
 
