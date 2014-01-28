@@ -79,14 +79,14 @@ OPeNDAP allows the client to request certain processing of a file within the req
 We'll pretend that our client is someone on provenanceweb.org, and request a filtered version of b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc using:
 
 ```
-lebot@provenanceweb:$ cd /home/lebot/prizms/provenanceweb/data                                 # Go to our data root.
-lebot@provenanceweb:$ cd source/provenanceweb/opendap-mockup-tracer/version/2014-Jan-23/source # Situate our retrieval.
+lebot@provenanceweb:$ cd /home/prizms/prizms/provenanceweb/data                                 # Go to our data root.
+lebot@provenanceweb:$ cd source/provenanceweb/opendap-mockup-tracer/version/2014-Jan-28/source # Situate our retrieval.
 
-lebot@provenanceweb:$ pcurl.sh 'http://opendap.rpi.edu/opendap/hyrax/ESG/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc?date[0:1:239],ndcur[0:1:239],time[0:1:239]' -n 1-239 -e nc
+lebot@provenanceweb:$ pcurl.sh 'http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.ascii?date%5B0:1:239%5D,ndcur%5B0:1:239%5D,time_written%5B0:1:239%5D' -n 1-239 -e txt
 
 lebot@provenanceweb:$ ls -lt
--rw-r--r-- 1 lebot tw    6213 2014-01-23 16:36 1-239.nc.prov.ttl
--rw-r--r-- 1 lebot tw 1620480 2014-01-23 16:36 1-239.nc
+-rw-r--r-- 1 lebot tw    6213 2014-01-23 16:36 1-239.txt.prov.ttl
+-rw-r--r-- 1 lebot tw 1620480 2014-01-23 16:36 1-239.txt
 ```
 
 The downstream client hosts its copy at [1-239.nc](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc), with provenance about it at [1-239.nc.prov.ttl](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-23/source/1-239.nc.prov.ttl). At this point, the derivation of opendap.tw's resource is merely a copy. Although more complicated derivations are more interesting, we keep it simple here and report provenanceweb.org's copy back to opendap.tw. Because we want the downstream to remember (and use) the pingback URI, capturing the HTTP Headers becomes very important. [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) doesn't do it (yet), but [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py) does ([issue 31](https://github.com/tetherless-world/opendap/issues/31)).
