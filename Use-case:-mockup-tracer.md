@@ -199,20 +199,20 @@ Similar to the previous pingback, a new dataset is created:
 
 ```
 lebot@opendap:$ cd /home/prizms/prizms/opendap/data/source
-lebot@opendap:$ cd provenanceweb-org/prov-pingback/version/20140128-1390939889-ab12-5619af7751977f979801cb31113dc16e
+lebot@opendap:$ cd provenanceweb-org/prov-pingback/version/20140128-1390939889-ab12-e7d583c1870e76fc25c363cd13f07276
 lebot@opendap:$ cat access.ttl 
 
 ...
-<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140128-1390939889-ab12-5619af7751977f979801cb31113dc16e>
+<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140128-1390939889-ab12-e7d583c1870e76fc25c363cd13f07276>
    a void:Dataset, dcat:Dataset, conversion:PingbackDataset;
    conversion:source_identifier  "provenanceweb-org";
    conversion:dataset_identifier "prov-pingback";
-   prov:wasDerivedFrom :download_5619af7751977f979801cb31113dc16e;
+   prov:wasDerivedFrom :download_e7d583c1870e76fc25c363cd13f07276;
 .
 
-:download_5619af7751977f979801cb31113dc16e
+:download_e7d583c1870e76fc25c363cd13f07276
    a dcat:Distribution;
-   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/manual/logo@2x.png.prov.ttl>;
+   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/manual/git.png.prov.ttl>;
 .
 ...
 ```
