@@ -14,7 +14,7 @@ See [[our branch of opendap]] about the similarities and differences between `/o
 
 #### Activity diagram
 
-The following activity diagram illustrates the use case; clicking it will give you a PDF.
+The following activity diagram illustrates the use case; clicking it will give you a PDF containing hyperlinks.
 
 <a href="https://raw.github.com/tetherless-world/opendap/master/doc/mockup-tracer.pdf">
 <img src="https://raw.github.com/tetherless-world/opendap/master/doc/mockup-tracer.png"
