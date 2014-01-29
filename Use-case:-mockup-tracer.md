@@ -185,10 +185,6 @@ lebot@opendap:$ find latest
 2014-Jan-29/publish/us-pr-aggregate-pingbacks-latest.ttl.gz
 2014-Jan-29/publish/us-pr-aggregate-pingbacks-2014-Jan-29.void.ttl
 2014-Jan-29/publish/us-pr-aggregate-pingbacks-2014-Jan-29.sd_name
-2014-Jan-29/publish/bin
-2014-Jan-29/publish/bin/virtuoso-delete-us-pr-aggregate-pingbacks-2014-Jan-29.sh
-2014-Jan-29/publish/bin/virtuoso-load-us-pr-aggregate-pingbacks-2014-Jan-29.sh
-2014-Jan-29/publish/bin/ln-to-www-root-us-pr-aggregate-pingbacks-2014-Jan-29.sh
 2014-Jan-29/publish/us-pr-aggregate-pingbacks-2014-Jan-29.ttl.gz
 ```
 
