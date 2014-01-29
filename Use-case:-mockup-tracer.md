@@ -13,7 +13,7 @@ The following activity diagram illustrates the use case; clicking it will give y
 <a href="https://raw.github.com/tetherless-world/opendap/master/doc/mockup-tracer.pdf">
 <img src="https://raw.github.com/tetherless-world/opendap/master/doc/mockup-tracer.png"
      alt="activity diagram for mockup tracer use case"
-     width="400px"/>
+     width="600px"/>
 </a>
 
 ### Let's get to it
