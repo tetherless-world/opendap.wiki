@@ -217,6 +217,13 @@ lebot@opendap:$ cat access.ttl
 ...
 ```
 
+[Expect two](https://github.com/timrdf/prizms/issues/86) in /home/prizms/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version/2014-Jan-29/source/:
+
+```
+lebot@opendap:$ find latest
+2014-Jan-29/source/provenanceweb-org-prov-pingback-20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e.ttl
+```
+
 ### What is next
 
 * OPeNDAP is sketching out provenance: https://scm.opendap.org/trac/ticket/2065
