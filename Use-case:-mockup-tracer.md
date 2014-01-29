@@ -157,6 +157,19 @@ lebot@opendap:$ cat access.ttl
 
 The prizms cron will [use cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L142) to trigger on the access metadata to retrieve it. It won't publish it, which is a good thing because we'll want to curate/verify it before we publish it. One could point to a virus that we just pulled onto the server!
 
+```
+prizms@opendap:~/prizms/opendap/data/source/provenanceweb-org/prov-pingback/version$ pwd
+/home/prizms/prizms/opendap/data/source/provenanceweb-org/prov-pingback/version
+prizms@opendap:~/prizms/opendap/data/source/provenanceweb-org/prov-pingback/version$ find 20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e
+20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e
+20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e/access.ttl
+20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e/retrieve.sh
+20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e/source
+20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e/source/1-239.txt.prov.ttl
+20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e/source/1-239.txt.prov.ttl.prov.ttl
+20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e/source/cr-droid.ttl
+```
+
 [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh) verifies and aggregates all pingbacks that the Prizms node receives. It is enabled using the [Secondary Derived Datasets framework](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#wiki-enabling).
 
 ### What is next
