@@ -167,9 +167,32 @@ source
 source/1-239.txt.prov.ttl
 source/1-239.txt.prov.ttl.prov.ttl
 source/cr-droid.ttl
+VERIFY THIS
 ```
 
 [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh) verifies and aggregates all pingbacks that the Prizms node receives. It is enabled using the [Secondary Derived Datasets framework](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#wiki-enabling).
+
+```
+lebot@opendap:$ cd /home/prizms/prizms/opendap/data/source
+lebot@opendap:$ cd us/pr-aggregate-pingbacks/version
+
+lebot@opendap:$ ls -lt
+drwxr-xr-x 5 prizms prizms 4096 2014-01-29 16:23 2014-Jan-29
+lrwxrwxrwx 1 prizms prizms   85 2014-01-29 16:23 latest -> /home/prizms/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version/2014-Jan-29
+
+lebot@opendap:$ find latest
+2014-Jan-29/
+2014-Jan-29/source/provenanceweb-org-prov-pingback-20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e.ttl
+2014-Jan-29/automatic/meta.ttl
+2014-Jan-29/publish/us-pr-aggregate-pingbacks-latest.ttl.gz
+2014-Jan-29/publish/us-pr-aggregate-pingbacks-2014-Jan-29.void.ttl
+2014-Jan-29/publish/us-pr-aggregate-pingbacks-2014-Jan-29.sd_name
+2014-Jan-29/publish/bin
+2014-Jan-29/publish/bin/virtuoso-delete-us-pr-aggregate-pingbacks-2014-Jan-29.sh
+2014-Jan-29/publish/bin/virtuoso-load-us-pr-aggregate-pingbacks-2014-Jan-29.sh
+2014-Jan-29/publish/bin/ln-to-www-root-us-pr-aggregate-pingbacks-2014-Jan-29.sh
+2014-Jan-29/publish/us-pr-aggregate-pingbacks-2014-Jan-29.ttl.gz
+```
 
 
 We'll report back that we derived the [Git logo](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/manual/logo@2x.png) from the [OPeNDAP response](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.ascii?date%5B0:1:239%5D,ndcur%5B0:1:239%5D,time_written%5B0:1:239%5D):
