@@ -217,11 +217,15 @@ lebot@opendap:$ cat access.ttl
 ...
 ```
 
-[Expect two](https://github.com/timrdf/prizms/issues/86) in /home/prizms/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version/2014-Jan-29/source/:
+And both appear in the pr-aggregated-pingbacks dataset:
 
 ```
-lebot@opendap:$ find latest
-2014-Jan-29/source/provenanceweb-org-prov-pingback-20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e.ttl
+lebot@opendap:$ cd /home/prizms/prizms/opendap/data/source
+lebot@opendap:$ cd us/pr-aggregate-pingbacks/version/2014-Jan-29/source
+lebot@opendap:$ ls
+
+provenanceweb-org-prov-pingback-20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e
+provenanceweb-org-prov-pingback-20140128-1390939889-ab12-e7d583c1870e76fc25c363cd13f07276
 ```
 
 ### What is next
