@@ -171,6 +171,13 @@ source/cr-droid.ttl
 
 [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh) verifies and aggregates all pingbacks that the Prizms node receives. It is enabled using the [Secondary Derived Datasets framework](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#wiki-enabling).
 
+
+We'll report back that that we derived the [Git logo](http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/manual/logo@2x.png) from the [OPeNDAP response](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/mockup-tracer/b30.004.cam2.h0.DTV_zav.0100-01_cat_0119-12.nc.ascii?date%5B0:1:239%5D,ndcur%5B0:1:239%5D,time_written%5B0:1:239%5D):
+
+```
+curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/manual/logo@2x.png.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140128-1390939889-ab12/mykey
+```
+
 ### What is next
 
 * OPeNDAP is sketching out provenance: https://scm.opendap.org/trac/ticket/2065
