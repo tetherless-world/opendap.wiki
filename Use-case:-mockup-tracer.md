@@ -8,19 +8,19 @@
 
 This page walks through an end-to-end example of loading data into OPeNDAP, requesting it, accessing the provenance of the request, reporting downstream derivations back to the server, and finally serving pointers to downstream derivations.
 
+### Let's get to it
+
+See [[our branch of opendap]] about the similarities and differences between `/opt/opendap/branch/share/hyrax` and `/opt/opendap/hyrax-1.8_1/share/hyrax` (they're both opendap roots, the former has prov_module and sits around our GitHub, the latter doesn't and comes straight from opendap.org's SVN).
+
+#### Activity diagram
+
 The following activity diagram illustrates the use case; clicking it will give you a PDF.
 
-<center>
 <a href="https://raw.github.com/tetherless-world/opendap/master/doc/mockup-tracer.pdf">
 <img src="https://raw.github.com/tetherless-world/opendap/master/doc/mockup-tracer.png"
      alt="activity diagram for mockup tracer use case"
      width="700px"/>
 </a>
-</center>
-
-### Let's get to it
-
-See [[our branch of opendap]] about the similarities and differences between `/opt/opendap/branch/share/hyrax` and `/opt/opendap/hyrax-1.8_1/share/hyrax` (they're both opendap roots, the former has prov_module and sits around our GitHub, the latter doesn't and comes straight from opendap.org's SVN).
 
 #### Loading data into OPeNDAP
 
