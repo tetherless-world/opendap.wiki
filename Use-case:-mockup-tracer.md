@@ -178,6 +178,28 @@ We'll report back that that we derived the [Git logo](http://provenanceweb.org/s
 curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/manual/logo@2x.png.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140128-1390939889-ab12/mykey
 ```
 
+Similar to the previous pingback, a new dataset is created:
+
+```
+lebot@opendap:$ cd /home/prizms/prizms/opendap/data/source
+lebot@opendap:$ cd provenanceweb-org/prov-pingback/version/20140128-1390939889-ab12-5619af7751977f979801cb31113dc16e
+lebot@opendap:$ cat access.ttl 
+
+...
+<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140128-1390939889-ab12-5619af7751977f979801cb31113dc16e>
+   a void:Dataset, dcat:Dataset, conversion:PingbackDataset;
+   conversion:source_identifier  "provenanceweb-org";
+   conversion:dataset_identifier "prov-pingback";
+   prov:wasDerivedFrom :download_5619af7751977f979801cb31113dc16e;
+.
+
+:download_5619af7751977f979801cb31113dc16e
+   a dcat:Distribution;
+   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-mockup-tracer/version/2014-Jan-28/manual/logo@2x.png.prov.ttl>;
+.
+...
+```
+
 ### What is next
 
 * OPeNDAP is sketching out provenance: https://scm.opendap.org/trac/ticket/2065
