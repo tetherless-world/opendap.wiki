@@ -181,7 +181,6 @@ drwxr-xr-x 5 prizms prizms 4096 2014-01-29 16:23 2014-Jan-29
 lrwxrwxrwx 1 prizms prizms   85 2014-01-29 16:23 latest -> /home/prizms/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version/2014-Jan-29
 
 lebot@opendap:$ find latest
-2014-Jan-29/
 2014-Jan-29/source/provenanceweb-org-prov-pingback-20140128-1390939889-ab12-e5fa38d0963746de046fc68183ac549e.ttl
 2014-Jan-29/automatic/meta.ttl
 2014-Jan-29/publish/us-pr-aggregate-pingbacks-latest.ttl.gz
