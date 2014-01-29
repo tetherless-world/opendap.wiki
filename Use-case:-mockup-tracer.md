@@ -167,7 +167,6 @@ source
 source/1-239.txt.prov.ttl
 source/1-239.txt.prov.ttl.prov.ttl
 source/cr-droid.ttl
-VERIFY THIS
 ```
 
 [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh) verifies and aggregates all pingbacks that the Prizms node receives. It is enabled using the [Secondary Derived Datasets framework](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#wiki-enabling).
