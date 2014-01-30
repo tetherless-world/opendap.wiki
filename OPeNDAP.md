@@ -24,7 +24,7 @@ A lot of the builds are listed at http://www.opendap.org/pub/source/.
 ### Publications that use OPeNDAP to do their analysis
 
 * [Chahine et al., 2008, Fig.3](http://yly-mac.gps.caltech.edu/OCO/4raphael/Chahine_CO2_08%20copy.pdf)
-** See [ESIP](http://wiki.esipfed.org/index.php/Making_Science_Data_Easier_to_Use_with_OPeNDAP#Ferret.2FGrADS_Example) for files and commands.
+    * See [ESIP](http://wiki.esipfed.org/index.php/Making_Science_Data_Easier_to_Use_with_OPeNDAP#Ferret.2FGrADS_Example) for files and commands.
 
 ### What is next?
 
