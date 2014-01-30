@@ -18,8 +18,8 @@ A lot of the builds are listed at http://www.opendap.org/pub/source/.
 ### Documentation
 
 * The ESIP Federation advocates [OPeNDAP](http://wiki.esipfed.org/index.php/Making_Science_Data_Easier_to_Use_with_OPeNDAP)
-** Remote Access to Data--at a sub-file level
-** Presents data in (mostly) format-independent model
+    * Remote Access to Data--at a sub-file level
+    * Presents data in (mostly) format-independent model
 
 ### Publications that use OPeNDAP to do their analysis
 
