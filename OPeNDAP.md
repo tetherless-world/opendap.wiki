@@ -15,6 +15,17 @@ A lot of the builds are listed at http://www.opendap.org/pub/source/.
 ***Q:*** How do you load data into an opendap server?
 * You throw the files in a directory and point OPeNDAP at that directory. For example, see http://opendap.rpi.edu/
 
+### Documentation
+
+* The ESIP Federation advocates [OPeNDAP](http://wiki.esipfed.org/index.php/Making_Science_Data_Easier_to_Use_with_OPeNDAP)
+** Remote Access to Data--at a sub-file level
+** Presents data in (mostly) format-independent model
+
+### Publications that use OPeNDAP to do their analysis
+
+* [Chahine et al., 2008, Fig.3](http://yly-mac.gps.caltech.edu/OCO/4raphael/Chahine_CO2_08%20copy.pdf)
+** See [ESIP](http://wiki.esipfed.org/index.php/Making_Science_Data_Easier_to_Use_with_OPeNDAP#Ferret.2FGrADS_Example) for files and commands.
+
 ### What is next?
 
 * [[OPeNDAP Provenance]]
