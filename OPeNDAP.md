@@ -17,6 +17,7 @@ A lot of the builds are listed at http://www.opendap.org/pub/source/.
 
 ### Documentation
 
+* [What Will OPeNDAP Do For Me?](http://www.opendap.org/support?q=whatDODS) lists client and servers.
 * The ESIP Federation advocates [OPeNDAP](http://wiki.esipfed.org/index.php/Making_Science_Data_Easier_to_Use_with_OPeNDAP)
     * Remote Access to Data--at a sub-file level
     * Presents data in (mostly) format-independent model
