@@ -80,3 +80,5 @@ That request returns HTTP Header:
 ```
 Link:
 ```
+
+Resolve [issue 32](https://github.com/tetherless-world/opendap/issues/32) to shorten the duration that the has_provenance link 404s before it 200s.
