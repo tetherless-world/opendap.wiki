@@ -72,3 +72,5 @@ OPeNDAP doesn't support the LAS format, so we'll stuff it into HDF5 at [TODO: CA
 ```
 :-(
 ```
+
+Then, a client can request a portion with the request: TODO(change attributes) http://opendap.tw.rpi.edu/tomcat/opendap/hyrax/ipaw2014/disneyland/CA_OrangeCo_2011_000402.hd5.ascii?date[0:1:239],ndcur[0:1:239],time_written[0:1:239].
