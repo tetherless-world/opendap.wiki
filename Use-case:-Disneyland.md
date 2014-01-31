@@ -58,6 +58,7 @@ LAS is binary, but it can be transformed to text with "las2txt":
 
 ```
 libLAS-1.7.0/las2txt -i CA_OrangeCo_2011_000402.las -o CA_OrangeCo_2011_000402.txt --delimiter " " --parse xyziC
+...
 414783.24 3741669.72 40.32 26 Water
 414782.09 3741669.31 40.44 3 Water
 414782.73 3741670.04 40.40 10 Water
