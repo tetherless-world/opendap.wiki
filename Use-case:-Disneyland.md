@@ -5,7 +5,7 @@
 
 ### What we will cover
 
-This page describes a use case where a community collaborates to categorize the points in a LiDAR scan of Disneyland.
+This page describes a use case where a PROV pingback-enabled community collaborates to categorize the points in a LiDAR scan of Disneyland.
 
 ### Let's get to it
 
