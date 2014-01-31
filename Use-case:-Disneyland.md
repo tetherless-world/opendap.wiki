@@ -36,7 +36,7 @@ libLAS-1.7.0/lasinfo CA_OrangeCo_2011_000402.las -p 0
 ---------------------------------------------------------
 ```
 
-LAS is binary, but it can transformed to text with "las2txt":
+LAS is binary, but it can be transformed to text with "las2txt":
 
 ```
 libLAS-1.7.0/las2txt -i CA_OrangeCo_2011_000402.las -o CA_OrangeCo_2011_000402.txt --delimiter " " --parse xyziC
