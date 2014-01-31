@@ -16,7 +16,7 @@ The following is a rendering of the Disneyland LiDAR.
 
 [libLAS](http://www.liblas.org/download.html) is a set of tools to work with the [LAS format](http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf), which is how USGS provides its LiDAR at http://earthexplorer.usgs.gov/. Getting the LiDAR from USGS is kind of convoluted, but the example that we're using came from [CA_OrangeCo_2011_metadata.zip](http://dds.cr.usgs.gov/lidar/CA/2011/CA_OrangeCo_2011/metadata/CA_OrangeCo_2011_metadata.zip).
 
-Let's grab it, remember where we got it, and serve it in OPeNDAP at http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland:
+Let's grab it, remember where we got it, and serve it in OPeNDAP at http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland :
 
 ```
 lebot@opendap:$ cd /opt/opendap/branch/share/hyrax/ipaw2014
