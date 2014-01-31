@@ -1,3 +1,13 @@
+### What is first
+
+* [[OPeNDAP Provenance]]
+* [[Use case: mockup tracer]] is the first, simplest end-to-end use case.
+
+### What we will cover
+
+
+### Let's get to it
+
 USGS LiDAR in [LAS format](http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf) from http://earthexplorer.usgs.gov/
 
 [libLAS download](http://www.liblas.org/download.html)
