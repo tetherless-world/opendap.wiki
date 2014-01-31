@@ -66,3 +66,9 @@ libLAS-1.7.0/las2txt -i CA_OrangeCo_2011_000402.las -o CA_OrangeCo_2011_000402.t
 414781.51 3741671.03 40.34 22 Water
 ...
 ```
+
+OPeNDAP doesn't support the LAS format, so we'll stuff it into HDF5:
+
+```
+:-(
+```
