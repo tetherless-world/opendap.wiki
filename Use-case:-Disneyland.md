@@ -2,7 +2,7 @@
 
 * [[OPeNDAP Provenance]]
 * [[Use case: mockup tracer]] is the first, simplest end-to-end use case.
-* This use case still assumes [[our branch of OPenDAP]] and [[OPeNDAP PROV Module]].
+* This use case still assumes [[our branch of OPenDAP]], with [[OPeNDAP PROV Module]].
 
 ### What we will cover
 
