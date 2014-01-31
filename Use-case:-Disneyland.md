@@ -26,6 +26,9 @@ lebot@opendap:$ l
 total 24956
 -rw-r--r-- 1 lebot tw     6106 2014-01-31 16:27 CA_OrangeCo_2011_metadata.zip.prov.ttl
 -rw-r--r-- 1 lebot tw 25544901 2014-01-31 16:27 CA_OrangeCo_2011_metadata.zip
+
+lebot@opendap:$ punzip.sh CA_OrangeCo_2011_metadata.zip
+...
 ```
 
 ```
