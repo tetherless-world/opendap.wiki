@@ -9,9 +9,11 @@ This page describes a use case where a PROV pingback-enabled community collabora
 
 ### Let's get to it
 
-[libLAS](http://www.liblas.org/download.html) is a set of tools to work with the [LAS format](http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf), which is how USGS provides its LiDAR at http://earthexplorer.usgs.gov/.
+The following is a rendering of the Disneyland LiDAR.
 
 <img src="https://github.com/tetherless-world/opendap/raw/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.png" alt="LiDAR of Disneyland" width="600"/>
+
+[libLAS](http://www.liblas.org/download.html) is a set of tools to work with the [LAS format](http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf), which is how USGS provides its LiDAR at http://earthexplorer.usgs.gov/.
 
 ```
 libLAS-1.7.0/lasinfo CA_OrangeCo_2011_000402.las -p 0
