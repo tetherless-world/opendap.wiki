@@ -19,9 +19,9 @@ The following is a rendering of the Disneyland LiDAR.
 Let's grab it and serve it in OPeNDAP (remembering where we got it):
 
 ```
-lebot@opendap:$cd /opt/opendap/branch/share/hyrax/ipaw2014
-lebot@opendap:$mkdir disneyland; cd disneyland
-lebot@opendap:$pcurl.sh http://dds.cr.usgs.gov/lidar/CA/2011/CA_OrangeCo_2011/metadata/CA_OrangeCo_2011_metadata.zip
+lebot@opendap:$ cd /opt/opendap/branch/share/hyrax/ipaw2014
+lebot@opendap:$ mkdir disneyland; cd disneyland
+lebot@opendap:$ pcurl.sh http://dds.cr.usgs.gov/lidar/CA/2011/CA_OrangeCo_2011/metadata/CA_OrangeCo_2011_metadata.zip
 lebot@opendap:$ l
 total 24956
 -rw-r--r-- 1 lebot tw     6106 2014-01-31 16:27 CA_OrangeCo_2011_metadata.zip.prov.ttl
