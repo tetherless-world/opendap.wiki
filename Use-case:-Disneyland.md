@@ -67,7 +67,7 @@ libLAS-1.7.0/las2txt -i CA_OrangeCo_2011_000402.las -o CA_OrangeCo_2011_000402.t
 ...
 ```
 
-OPeNDAP doesn't support the LAS format, so we'll stuff it into HDF5:
+OPeNDAP doesn't support the LAS format, so we'll stuff it into HDF5 at [CA_OrangeCo_2011_000402.hd5](http://opendap.tw.rpi.edu/tomcat/opendap/hyrax/ipaw2014/disneyland/CA_OrangeCo_2011_000402.hd5):
 
 ```
 :-(
