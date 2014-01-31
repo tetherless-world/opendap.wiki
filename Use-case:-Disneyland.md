@@ -31,6 +31,8 @@ lebot@opendap:$ punzip.sh CA_OrangeCo_2011_metadata.zip
 ...
 ```
 
+We can see the attributes available on the first point in the file:
+
 ```
 libLAS-1.7.0/lasinfo CA_OrangeCo_2011_000402.las -p 0
 ---------------------------------------------------------
