@@ -2,7 +2,7 @@ USGS LiDAR in [LAS format](http://www.asprs.org/a/society/committees/standards/L
 
 [libLAS download](http://www.liblas.org/download.html)
 
-<img src="https://github.com/tetherless-world/opendap/raw/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.png" alt="LiDAR of Disneyland"/>
+<img src="https://github.com/tetherless-world/opendap/raw/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.png" alt="LiDAR of Disneyland" width="600"/>
 
 ```
 libLAS-1.7.0/lasinfo CA_OrangeCo_2011_000402.las -p 0
