@@ -1,0 +1,24 @@
+USGS LiDAR in [LAS format](http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf) from http://earthexplorer.usgs.gov/
+
+[libLAS download](http://www.liblas.org/download.html)
+
+```
+libLAS-1.7.0/lasinfo CA_OrangeCo_2011_000402.las -p 0
+---------------------------------------------------------
+  X: 			414160.250000
+  Y: 			3742079.060000
+  Z: 			58.960000
+  Time: 		8715464.691142
+  Return Number: 	1
+  Return Count: 	1
+  Flightline Edge: 	0
+  Intensity: 		91
+  Scan Direction: 	0
+  Scan Angle Rank: 	-18
+  Classification: 	Unclassified
+         witheld: 	false
+        keypoint: 	false
+       synthetic: 	false
+  RGB Color: 		0 0 0
+---------------------------------------------------------
+```
