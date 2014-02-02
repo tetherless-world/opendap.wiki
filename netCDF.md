@@ -26,7 +26,7 @@ http://www.unidata.ucar.edu/software/netcdf/docs/netcdf/CDL-Syntax.html
 
 #### netCDF-4
 
-The netCDF-4 API writes files that are a subset of the HDF5 format.
+The netCDF-4 files are a subset of the HDF5 format.
 * http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_format.html
 * http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_4_spec.html
 
