@@ -80,7 +80,7 @@ Building netCDF requires additional configuration to enable netCDF-4:
 * "NetCDF-4 files can't be created at all, unless the netCDF configure script is run with –enable-netcdf-4. This also requires version 1.8.0 of HDF5." ([see](http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_format.html))
 * http://www.unidata.ucar.edu/software/netcdf/docs/build_hdf4.html
 
-#### Simple CDL -> netCDF with 
+#### Simple CDL -> netCDF with ncgen
 
 The following shows how to create a (binary) netCDF file from a human-readable CDL file, and verifies it with a round-trip.
 
