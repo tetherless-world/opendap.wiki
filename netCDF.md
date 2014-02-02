@@ -43,7 +43,8 @@ Building netCDF
     * Finally, back to netcdf
         * `export LD_LIBRARY_PATH=$PWD/local; CPPFLAGS=-I$PWD/local/include LDFLAGS=-L$PWD/local/lib`
         * `pushd netcdf-c-4.3.1`
-        * `./configure --prefix=${PWD%/*}/local`
+        * `CPPFLAGS=-I${PWD%/*}/local/include LDFLAGS=-L${PWD%/*}/local/lib ./configure --prefix=${PWD%/*}/local`
+
       
 
 Building netCDF requires additional configuration to enable netCDF-4:
