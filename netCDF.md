@@ -23,6 +23,9 @@ The USGS data that we care about is lat, long, alt, intensity, and category:
 CDL (Common Data Language) is a human-readable version of netCDF
 http://www.unidata.ucar.edu/software/netcdf/docs/netcdf/CDL-Syntax.html
 
+#### netCDF-4 is a subset of HDF5
+
+http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_4_spec.html
 
 ### What is next
 
