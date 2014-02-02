@@ -49,7 +49,7 @@ Building netCDF
 
 Put the netCDF binaries on your path with:
 ```
-export PATH=$PATH:`pwd`/local/bin.
+export PATH=$PATH:`pwd`/local/bin
 ```
 
 Building netCDF requires additional configuration to enable netCDF-4:
