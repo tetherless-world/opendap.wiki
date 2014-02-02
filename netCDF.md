@@ -6,6 +6,16 @@ This page describes netCDF from an outsider's perspective.
 
 I don't want to use netCDF, but I need something that OPeNDAP can read for [[Use case: Disneyland]], and it can't read the LAS format that I got from USGS. I have a tabular text version of the Disneyland LAS LiDAR that I can put into some other format. I'd like to use HDF5 because some in my community recognizes that over netCDF, but that looks just as hard to use as netCDF and I already have a week or so experience with netCDF from 4 years ago. :-/
 
+My data is lat, long, alt, intensity, and category:
+
+```
+414783.24 3741669.72 40.32 26 Water
+414782.09 3741669.31 40.44 3 Water
+414782.73 3741670.04 40.40 10 Water
+414782.03 3741670.63 40.28 26 Water
+414781.51 3741671.03 40.34 22 Water
+```
+
 CDL is a human-readable version of netCDF
 http://www.unidata.ucar.edu/software/netcdf/docs/netcdf/CDL-Syntax.html
 
