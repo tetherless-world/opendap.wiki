@@ -30,8 +30,9 @@ The netCDF-4 API writes files that are a subset of the HDF5 format.
 * http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_4_spec.html
 
 Building netCDF
-* http://www.unidata.ucar.edu/software/netcdf/docs/getting.html points [to GitHub](https://github.com/Unidata/netcdf-c/releases), where we can find [netcdf-c-4.3.1.tar.gz](https://github.com/Unidata/netcdf-c/archive/v4.3.1.tar.gz)
+* http://www.unidata.ucar.edu/software/netcdf/docs/getting.html points to [GitHub releases](https://github.com/Unidata/netcdf-c/releases), where we can find [netcdf-c-4.3.1.tar.gz](https://github.com/Unidata/netcdf-c/archive/v4.3.1.tar.gz)
 * http://www.unidata.ucar.edu/software/netcdf/docs/building.html points to lots of ways to build, but the ["usual way"](http://www.unidata.ucar.edu/software/netcdf/docs/build_default.html) is with netCDF-4 and Remote Data Client.
+    * You need to obtain the HDF5 1.8.9 and zlib 1.2.7 packages from [netCDF-4 ftp site](ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf-4). 
 
 Building netCDF requires additional configuration to enable netCDF-4:
 * "NetCDF-4 files can't be created at all, unless the netCDF configure script is run with –enable-netcdf-4. This also requires version 1.8.0 of HDF5." ([see](http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_format.html))
