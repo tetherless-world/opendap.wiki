@@ -40,6 +40,11 @@ Building netCDF
         * `pushd hdf5-1.8.9`
         * `./configure --with-zlib=${PWD%/*}/local --prefix=${PWD%/*}/local; make; make check; make install; make check-install`
         * `popd`
+    * Finally, back to netcdf
+        * `export LD_LIBRARY_PATH=$PWD/local; CPPFLAGS=-I$PWD/local/include LDFLAGS=-L$PWD/local/lib`
+        * `pushd netcdf-c-4.3.1`
+        * `./configure --prefix=${PWD%/*}/local`
+      
 
 Building netCDF requires additional configuration to enable netCDF-4:
 * "NetCDF-4 files can't be created at all, unless the netCDF configure script is run with –enable-netcdf-4. This also requires version 1.8.0 of HDF5." ([see](http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_format.html))
