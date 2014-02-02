@@ -44,6 +44,8 @@ Building netCDF
         * `export LD_LIBRARY_PATH=$PWD/local; CPPFLAGS=-I$PWD/local/include LDFLAGS=-L$PWD/local/lib`
         * `pushd netcdf-c-4.3.1`
         * `CPPFLAGS=-I${PWD%/*}/local/include LDFLAGS=-L${PWD%/*}/local/lib ./configure --prefix=${PWD%/*}/local`
+        * `make check install`
+        * `popd`
 
       
 
