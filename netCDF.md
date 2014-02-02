@@ -46,7 +46,11 @@ Building netCDF
         * `CPPFLAGS=-I${PWD%/*}/local/include LDFLAGS=-L${PWD%/*}/local/lib ./configure --prefix=${PWD%/*}/local`
         * `make check install`
         * `popd`
-    * Put the binaries on your path with `export PATH=$PATH:`pwd`/local/bin`.
+
+Put the binaries on your path with:
+```
+export PATH=$PATH:`pwd`/local/bin`.
+```
 
 Building netCDF requires additional configuration to enable netCDF-4:
 * "NetCDF-4 files can't be created at all, unless the netCDF configure script is run with –enable-netcdf-4. This also requires version 1.8.0 of HDF5." ([see](http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_format.html))
