@@ -1,3 +1,7 @@
+### What is first
+
+* A [2010 netCDF tutorial](http://www.unidata.ucar.edu/software/netcdf/workshops/2010/utilities/OtherUtilities.html) hints how one can convert among the GRADS, ASCII, NetCDF, GRIB, HDF4, NDF5, and Vis5D formats with mostly Unix tools, but one critical tool (cdf2hdf) in Win32.
+
 ### What we will cover
 
 This page describes netCDF from an outsider's perspective. 
