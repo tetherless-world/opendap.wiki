@@ -3,6 +3,7 @@
 * [[OPeNDAP Provenance]]
 * [[Use case: mockup tracer]] is the first, simplest end-to-end use case.
 * This use case still assumes [[our branch of OPenDAP]], with [[OPeNDAP PROV Module]].
+* Wrestling with getting LAS format into [[HDF5]] or [[netCDF]] to serve it in OPeNDAP.
 
 ### What we will cover
 
