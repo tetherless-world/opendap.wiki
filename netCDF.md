@@ -34,8 +34,8 @@ Building netCDF
 * [netcdf/docs/building.html](http://www.unidata.ucar.edu/software/netcdf/docs/building.html) points to lots of ways to build, but the ["usual way"](http://www.unidata.ucar.edu/software/netcdf/docs/build_default.html) is with netCDF-4 and Remote Data Client.
     * You need to obtain and build the [HDF5 1.8.9](ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf-4/hdf5-1.8.9.tar.gz) and [zlib 1.2.7](ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf-4/zlib-1.2.7.tar.gz) packages from [netCDF-4 ftp site](ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf-4). 
     * For zlib, "In short `./configure; make test`, and if that goes well, `make install` should work for most flavors of Unix."
-        * `pushd zlib-1.2.7; ./configure --prefix=${PWD%/*}/local; make check; make install; popd`
         * netCDF instructions want you to `make check` zlib to make sure things are okay.
+        * `pushd zlib-1.2.7; ./configure --prefix=${PWD%/*}/local; make check; make install; popd`
 
 Building netCDF requires additional configuration to enable netCDF-4:
 * "NetCDF-4 files can't be created at all, unless the netCDF configure script is run with –enable-netcdf-4. This also requires version 1.8.0 of HDF5." ([see](http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_format.html))
