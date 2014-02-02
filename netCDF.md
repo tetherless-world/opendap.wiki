@@ -86,7 +86,6 @@ The following shows how to create a (binary) netCDF file from a human-readable C
 
 ```
 bash-3.2$ cat crawl_2010-09-22_record_19816.cdl
-
 netcdf crawl_2010-09-22_record_19816 {
   dimensions:
   variables:
@@ -104,7 +103,6 @@ bash-3.2$ du -sh crawl_2010-09-22_record_19816.cdl*
 4.0K	crawl_2010-09-22_record_19816.cdl.nc
 
 bash-3.2$ ncdump crawl_2010-09-22_record_19816.cdl.nc
-
 netcdf crawl_2010-09-22_record_19816.cdl {
 
 // global attributes:
