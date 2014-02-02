@@ -82,7 +82,7 @@ Building netCDF requires additional configuration to enable netCDF-4:
 
 #### Simple CDL -> netCDF with ncgen
 
-The following shows how to create a (binary) netCDF file from a human-readable CDL file, and verifies it with a round-trip.
+The following shows how to create a (binary) netCDF file from a human-readable CDL file, and verifies it with a round-trip. The data is from a [2010 project that monitored data.gov](http://logd.tw.rpi.edu/demo/data_gov_survey_dataset_modification_dates_compared).
 
 ```
 bash-3.2$ cat crawl_2010-09-22_record_19816.cdl
