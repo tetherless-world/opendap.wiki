@@ -30,7 +30,7 @@ The netCDF-4 API writes files that are a subset of the HDF5 format.
 * http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_4_spec.html
 
 Building netCDF
-* http://www.unidata.ucar.edu/software/netcdf/docs/getting.html
+* http://www.unidata.ucar.edu/software/netcdf/docs/getting.html points to GitHub: https://github.com/Unidata/netcdf-c/releases
 * http://www.unidata.ucar.edu/software/netcdf/docs/building.html
 
 Building netCDF requires additional configuration to enable netCDF-4:
