@@ -21,7 +21,7 @@ The USGS data that we care about is lat, long, alt, intensity, and category:
 414781.51 3741671.03 40.34 22 Water
 ```
 
-CDL ([Common Data Language](http://www.unidata.ucar.edu/software/netcdf/docs/netcdf/CDL-Syntax.html)) is a human-readable version of netCDF
+CDL ([Common Data Language](http://www.unidata.ucar.edu/software/netcdf/docs/netcdf/CDL-Syntax.html)) is a human-readable version of netCDF. The command line utility `ncgen` can convert CDL files into the HDF5-based NetCDF-4 file format.
 
 Our current attempt is at [CA_OrangeCo_2011_000402.sample.cdl](https://github.com/tetherless-world/opendap/blob/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.sample.cdl), but it has some problems.
 
