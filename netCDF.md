@@ -47,7 +47,7 @@ Building netCDF
         * `make check install`
         * `popd`
 
-Put the binaries on your path with:
+Put the netCDF binaries on your path with:
 ```
 export PATH=$PATH:`pwd`/local/bin.
 ```
