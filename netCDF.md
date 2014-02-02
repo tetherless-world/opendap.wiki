@@ -16,7 +16,7 @@ The USGS data that we care about is lat, long, alt, intensity, and category:
 414781.51 3741671.03 40.34 22 Water
 ```
 
-CDL is a human-readable version of netCDF
+CDL (Common Data Language) is a human-readable version of netCDF
 http://www.unidata.ucar.edu/software/netcdf/docs/netcdf/CDL-Syntax.html
 
 
