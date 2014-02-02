@@ -27,7 +27,8 @@ http://www.unidata.ucar.edu/software/netcdf/docs/netcdf/CDL-Syntax.html
 
 netCDF-4 is a subset of HDF5: http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_4_spec.html
 
-http://www.unidata.ucar.edu/software/netcdf/docs/getting.html
+* http://www.unidata.ucar.edu/software/netcdf/docs/getting.html
+* http://www.unidata.ucar.edu/software/netcdf/docs/building.html
 
 ### What is next
 
