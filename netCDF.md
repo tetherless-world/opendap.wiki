@@ -82,7 +82,7 @@ Building netCDF requires additional configuration to enable netCDF-4:
 
 #### Simple CDL -> netCDF with ncgen
 
-The following shows how to create a (binary) netCDF file from a human-readable CDL file, and verifies it with a round-trip. The data is from a [2010 project that monitored data.gov](http://logd.tw.rpi.edu/demo/data_gov_survey_dataset_modification_dates_compared).
+The following shows how to create a (binary) netCDF file from a human-readable CDL file, and verifies it with a round-trip. The data is from a [2010 project that monitored data.gov](http://logd.tw.rpi.edu/demo/data_gov_survey_dataset_modification_dates_compared). First, we look at the human-readable CLD file, then we create the binary file with `ncgen`, then we compare the file size (both 4k), then we ask `ncdump` for a human-readable version of the netCDF file.
 
 ```
 bash-3.2$ cat crawl_2010-09-22_record_19816.cdl
@@ -96,6 +96,8 @@ netcdf crawl_2010-09-22_record_19816 {
      :modified = "2005-06-29 18:14:08" ;
   data:
 }
+
+bash-3.2$ ncgen -o crawl_2010-09-22_record_19816.cdl.nc crawl_2010-09-22_record_19816.cdl
 
 bash-3.2$ du -sh crawl_2010-09-22_record_19816.cdl*
 4.0K	crawl_2010-09-22_record_19816.cdl
