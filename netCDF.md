@@ -50,6 +50,30 @@ Building netCDF
 Put the netCDF binaries on your path with:
 ```
 export PATH=$PATH:`pwd`/local/bin
+
+ls local/bin/
+gif2h5
+h52gif
+h5cc
+h5copy
+h5debug
+h5diff
+h5dump
+h5import
+h5jam
+h5ls
+h5mkgrp
+h5perf_serial
+h5redeploy
+h5repack
+h5repart
+h5stat
+h5unjam
+nc-config
+nccopy
+ncdump
+ncgen
+ncgen3
 ```
 
 Building netCDF requires additional configuration to enable netCDF-4:
