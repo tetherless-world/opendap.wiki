@@ -24,6 +24,8 @@ The USGS data that we care about is lat, long, alt, intensity, and category:
 CDL (Common Data Language) is a human-readable version of netCDF
 http://www.unidata.ucar.edu/software/netcdf/docs/netcdf/CDL-Syntax.html
 
+Our current attempt is at [CA_OrangeCo_2011_000402.sample.cdl](https://github.com/tetherless-world/opendap/blob/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.sample.cdl), but it has some problems.
+
 #### netCDF-4
 
 The netCDF-4 files are a subset of the HDF5 format.
