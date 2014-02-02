@@ -80,6 +80,39 @@ Building netCDF requires additional configuration to enable netCDF-4:
 * "NetCDF-4 files can't be created at all, unless the netCDF configure script is run with –enable-netcdf-4. This also requires version 1.8.0 of HDF5." ([see](http://www.unidata.ucar.edu/software/netcdf/docs/netcdf_format.html))
 * http://www.unidata.ucar.edu/software/netcdf/docs/build_hdf4.html
 
+#### Simple CDL -> netCDF with 
+
+The following shows how to create a (binary) netCDF file from a human-readable CDL file, and verifies it with a round-trip.
+
+```
+bash-3.2$ cat crawl_2010-09-22_record_19816.cdl
+
+netcdf crawl_2010-09-22_record_19816 {
+  dimensions:
+  variables:
+     :crawl_ending = "2010-09-22 09:24:09" ;
+     :detailsURL = "http://www.data.gov/details/2363" ;
+     :agencyURL = "http://www.eia.doe.gov/pub/oil_gas/petroleum/data_publications/company_level_imports/historical/2004/data/impa04d.xls" ;
+     :modified = "2005-06-29 18:14:08" ;
+  data:
+}
+
+bash-3.2$ du -sh crawl_2010-09-22_record_19816.cdl*
+4.0K	crawl_2010-09-22_record_19816.cdl
+4.0K	crawl_2010-09-22_record_19816.cdl.nc
+
+bash-3.2$ ncdump crawl_2010-09-22_record_19816.cdl.nc
+
+netcdf crawl_2010-09-22_record_19816.cdl {
+
+// global attributes:
+		:crawl_ending = "2010-09-22 09:24:09" ;
+		:detailsURL = "http://www.data.gov/details/2363" ;
+		:agencyURL = "http://www.eia.doe.gov/pub/oil_gas/petroleum/data_publications/company_level_imports/historical/2004/data/impa04d.xls" ;
+		:modified = "2005-06-29 18:14:08" ;
+}
+```
+
 ### What is next
 
 * [[HDF5]] is a similar format
