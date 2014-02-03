@@ -104,7 +104,25 @@ That request returns HTTP Header:
 Link:
 ```
 
-Resolve [issue 32](https://github.com/tetherless-world/opendap/issues/32) to shorten the duration that the has_provenance link 404s before it 200s.
+Resolve [issue 32](https://github.com/tetherless-world/opendap/issues/32) to shorten the duration that the has_provenance link 404s before it 200s. 
+
+```
+$ cd /home/prizms/prizms/opendap/data/source/us/opendap-prov/version
+$ ls
+drwxr-xr-x 4 prizms prizms 4096 2014-02-03 19:43 20140203-1391455247-ab12
+
+$ cat 20140203-1391455247-ab12/source/opendap-provenance.ttl 
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix prov:    <http://www.w3.org/ns/prov#>.
+
+@base <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140203-1391455247-ab12/>.
+
+<response> a prov:Entity;
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/286>;
+.
+
+$ ./publish.sh
+```
 
 ### What is next
 
