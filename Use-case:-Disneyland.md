@@ -152,6 +152,38 @@ Client downloads a point to 730241.txt and creates 730241.cdl to categorize the 
 curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140203-1391455247-ab12/mykey
 ```
 
+On the server, we see the access metadata and can retrieve it.
+
+```
+$ cd /home/prizms/prizms/opendap/data/source/provenanceweb-org/prov-pingback/version
+$ ls
+drwxr-xr-x 2 prizms prizms 4096 2014-02-03 20:32 20140203-1391455247-ab12-13ee2e4f64dffcc750356da9dcc92b3b
+$ ls 20140203-1391455247-ab12-13ee2e4f64dffcc750356da9dcc92b3b/access.ttl
+$ cd 20140203-1391455247-ab12-13ee2e4f64dffcc750356da9dcc92b3b
+$ cr-retrieve.sh -w
+```
+
+After retrieving, we need to verify it and publish it.
+
+```
+prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ ./retrieve.sh
+```
+
+So that it can be available as Linked Data:
+
+```
+curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140203-1391455247-ab12-13ee2e4f64dffcc750356da9dcc9
+<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140203-1391455247-ab12-13ee2e4f64dffcc750356da9dcc92b3b>
+   rdf:type ns2:VersionedDataset , ns0:Dataset ;                                       
+   ns3:modified "2014-02-03T20:36:13Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+   ns2:source_identifier "provenanceweb-org" ;
+   ns2:version_identifier "20140203-1391455247-ab12-13ee2e4f64dffcc750356da9dcc92b3b" ;
+   ns2:base_uri "http://opendap.tw.rpi.edu" ;
+   ns2:dataset_identifier "prov-pingback" .
+```
+
+
+
 ### What is next
 
 * http://comlmaps.org/how-to/layers-and-resources/oceanographic-data/global-hycom-model describes a data processing that we could use for the next use case.
