@@ -13,6 +13,8 @@ http://www.liblas.org/
 
 http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf
 
+[[GDAL]] might be able to read LAS, and OPeNDAP' gateway_module can tap into transformers to access LAS as a file type that it does know (e.g. [[HDF5]]). 
+
 #### Installing liblas
 
 * http://www.liblas.org/compilation.html latest [release page](http://www.liblas.org/download.html#download) lists [libLAS-1.7.0.tar.gz](http://download.osgeo.org/liblas/libLAS-1.7.0.tar.gz)
