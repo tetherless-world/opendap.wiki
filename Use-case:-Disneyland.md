@@ -96,7 +96,7 @@ data:
 }
 ```
 
-Then, a client can request a portion with the request: http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.ascii?northing[7],easting[7],altitude[7],intensity[7],category[7]. This subset isn't very interesting, since we're only getting the 7th data point in the series of points. It would be more interesting to select all uncategorized data points, but the current organization of our NetCDF file doesn't support that.
+Then, a client can request a portion with the request: http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.ascii?northing[7],easting[7],altitude[7],intensity[7],category[7]. This subset isn't very interesting, since we're only getting the 7th data point in the series of points. It would be more interesting to select all uncategorized data points, but the current organization of our NetCDF file doesn't support that. This problem is more with OPeNDAP+NetCDF and not the provenance of OPeNDAP requests, so we'll look over this for now.
 
 That request returns HTTP Header:
 
