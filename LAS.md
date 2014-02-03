@@ -16,7 +16,7 @@ http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf
 #### Installing liblas
 
 * http://www.liblas.org/compilation.html latest [release page](http://www.liblas.org/download.html#download) lists [libLAS-1.7.0.tar.gz](http://download.osgeo.org/liblas/libLAS-1.7.0.tar.gz)
-    * Requires [Boost](http://www.boost.org/users/history/version_1_55_0.html)
+    * Requires [Boost](http://www.boost.org/users/history/version_1_55_0.html), latest is [boost_1_55_0.tar.gz](http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.gz/download)
         * _"The good news is that often, there's nothing to build."_ - We'll hope so and move on after uncompressing the tarball.
     * *"Set `Boost_INCLUDE_DIR` if CMake cannot find it in a default location. Additionally, set `Boost_LIBRARY_DIRS` if it cannot find your libraries."* -[liblas.org](http://www.liblas.org/compilation.html#boost)
 
