@@ -17,6 +17,6 @@ http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf
 
 * http://www.liblas.org/compilation.html#prerequisites
     * Requires [Boost](http://www.boost.org/users/history/version_1_55_0.html)
-        * "The good news is that often, there's nothing to build." - We'll hope so and move on after uncompressing the tarball.
+        * _"The good news is that often, there's nothing to build."_ - We'll hope so and move on after uncompressing the tarball.
 
 ### What is next
