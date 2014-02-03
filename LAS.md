@@ -19,11 +19,11 @@ http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf
     * Requires [cmake](http://www.cmake.org/cmake/resources/software.html), which has a [.dmg](http://www.cmake.org/files/v2.8/cmake-2.8.12.2-Darwin64-universal.dmg)
     * Requires [Boost](http://www.boost.org/users/history/version_1_55_0.html), latest is [boost_1_55_0.tar.gz](http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.gz/download)
         * _"The good news is that often, there's nothing to build."_ - We'll hope so and move on after uncompressing the tarball.
+        * But, is anything ever that easy? `pushd boost_1_55_0; ./bootstrap.sh --prefix=${PWD%/*}/boost-installed; ./b2; popd`
     * *"Set `Boost_INCLUDE_DIR` if CMake cannot find it in a default location. Additionally, set `Boost_LIBRARY_DIRS` if it cannot find your libraries."* -[liblas.org](http://www.liblas.org/compilation.html#boost)
         * `pushd boost_1_55_0; export BOOST_ROOT=`pwd`; popd`
         * `pushd boost_1_55_0; export Boost_INCLUDE_DIR=`pwd`; popd`
         * `pushd boost_1_55_0/libs; export Boost_LIBRARY_DIRS=`pwd`; popd`
-    * `pushd boost_1_55_0; ./bootstrap.sh --prefix=${PWD%/*}/boost-installed; ./b2; popd`
     * `cd libLAS-1.7.0; mkdir makefiles; cd makefiles; cmake -G "Unix Makefiles" ../`
 
 ### What is next
