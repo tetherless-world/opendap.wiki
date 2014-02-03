@@ -68,10 +68,36 @@ libLAS-1.7.0/las2txt -i CA_OrangeCo_2011_000402.las -o CA_OrangeCo_2011_000402.t
 ...
 ```
 
-OPeNDAP doesn't support the [[LAS]] format, so we'll stuff it into [[NetCDF]]-4, which is [[HDF5]] compliant: [CA_OrangeCo_2011_000402.txt.cdl.nc.html](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.html).
+OPeNDAP doesn't support the [[LAS]] format, so we'll stuff it into [[NetCDF]]-4, which is [[HDF5]] compliant: [CA_OrangeCo_2011_000402.txt.cdl.nc.html](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.html). The following shows an example CDL for five of the data points.
 
 ```
-:-(
+netcdf disneyland_lidar {
+
+dimensions:
+   point = 5 ;
+
+variables:
+   float northing(point) ;
+      northing:units = "UTM meters; zone 11" ;
+   float easting(point) ;
+      easting:units = "UTM meters; zone 11" ;
+   float altitude(point) ;
+      altitude:units = "?" ;
+   float intensity(point) ;
+      intensity:units = "?" ;
+   int category(point) ;
+
+data:
+   northing = 414783.24, 414782.09, 414782.73, 414782.03, 414781.51 ;
+
+   easting = 3741669.72, 3741669.31, 3741670.04, 3741670.63, 3741671.03 ;
+
+   altitude = 40.32, 40.44, 40.40, 40.28, 40.34 ;
+
+   intensity = 26, 3, 10, 26, 22 ;
+
+   category = 9, 9, 9, 9, 9 ;
+}
 ```
 
 Then, a client can request a portion with the request: TODO(change attributes) http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.ascii?northing[7],easting[7],altitude[7],intensity[7],category[7].
