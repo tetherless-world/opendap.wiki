@@ -28,6 +28,6 @@ http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf
         * `pushd boost_1_55_0; export Boost_INCLUDE_DIR=`pwd`; popd`
         * `pushd boost_1_55_0/stage/lib; export Boost_LIBRARY_DIRS=`pwd`; popd`
     * `mkdir liblas-installed; export CMAKE_INSTALL_PREFIX=`pwd`/liblas-installed`
-    * `mkdir -p libLAS-1.7.0/makefiles; cd libLAS-1.7.0/makefiles; cmake -G "Unix Makefiles" ../`
+    * `mkdir -p libLAS-1.7.0/makefiles; cd libLAS-1.7.0/makefiles; cmake -G "Unix Makefiles" ../; make; make install`
 
 ### What is next
