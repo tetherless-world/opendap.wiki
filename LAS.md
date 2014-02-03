@@ -23,6 +23,7 @@ http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf
         * `pushd boost_1_55_0; export BOOST_ROOT=`pwd`; popd`
         * `pushd boost_1_55_0; export Boost_INCLUDE_DIR=`pwd`; popd`
         * `pushd boost_1_55_0/libs; export Boost_LIBRARY_DIRS=`pwd`; popd`
+    * `pushd boost_1_55_0; ./bootstrap.sh --prefix=${PWD%/*}/boost-installed; ./b2; popd`
     * `cd libLAS-1.7.0; mkdir makefiles; cd makefiles; cmake -G "Unix Makefiles" ../`
 
 ### What is next
