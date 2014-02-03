@@ -74,7 +74,7 @@ OPeNDAP doesn't support the [[LAS]] format, so we'll stuff it into [[NetCDF]]-4,
 :-(
 ```
 
-Then, a client can request a portion with the request: TODO(change attributes) http://opendap.tw.rpi.edu/tomcat/opendap/hyrax/ipaw2014/disneyland/CA_OrangeCo_2011_000402.hd5.ascii?date[0:1:239],ndcur[0:1:239],time_written[0:1:239].
+Then, a client can request a portion with the request: TODO(change attributes) http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.ascii?northing[7],easting[7],altitude[7],intensity[7],category[7].
 
 That request returns HTTP Header:
 
