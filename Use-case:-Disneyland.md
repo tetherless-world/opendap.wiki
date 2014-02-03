@@ -68,7 +68,7 @@ libLAS-1.7.0/las2txt -i CA_OrangeCo_2011_000402.las -o CA_OrangeCo_2011_000402.t
 ...
 ```
 
-OPeNDAP doesn't support the [[LAS]] format, so we'll stuff it into [[NetCDF]]-4, which is [[HDF5]] compliant: [CA_OrangeCo_2011_000402.txt.cdl.nc.html](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.html). The following shows [an example CDL](https://github.com/tetherless-world/opendap/blob/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.sample.cdl) for five of the data points.
+OPeNDAP doesn't support the [[LAS]] format, so we'll stuff it into [[NetCDF]]-4, which is [[HDF5]] compliant: [CA_OrangeCo_2011_000402.txt.cdl.nc.html](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.html). The following shows [an example CDL](https://github.com/tetherless-world/opendap/blob/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.sample.cdl) for five of the data points. For our use case, we're pretending that we don't know what category each point is (e.g., water, ground). Here, we pretend that separate individuals derive those conclusions on their own "downstream" from the original source, and pingback their results.
 
 ```
 netcdf disneyland_lidar {
@@ -92,7 +92,7 @@ data:
    easting = 3741669.72, 3741669.31, 3741670.04, 3741670.63, 3741671.03 ;
    altitude = 40.32, 40.44, 40.40, 40.28, 40.34 ;
    intensity = 26, 3, 10, 26, 22 ;
-   category = 9, 9, 9, 9, 9 ;
+   category = 0, 0, 0, 0, 0 ;
 }
 ```
 
