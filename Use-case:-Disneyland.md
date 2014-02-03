@@ -132,7 +132,7 @@ $ ./publish.sh
 The provenance records are then available as Linked Data:
 
 ```
-$ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140203-1391455247-ab12
+$ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140203-1391455247-ab12 
 ...
 <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140203-1391455247-ab12>
     dcterms:modified "2014-02-03T19:43:27Z"^^xsd:dateTime ;
@@ -145,6 +145,12 @@ $ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/o
 ```
 
 TODO: Need a void:dataDump to get to the prov records themselves, and void:sparqlEndpoint or dcat:distribution to an sd:Service for that file loaded in http://opendap.tw.rpi.edu/sparql.
+
+Client downloads a point to 730241.txt and creates 730241.cdl to categorize the point as "Water", the provenance of this is at http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl, and the client reports this provenance back to opendap.tw.
+
+```
+curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140203-1391455247-ab12/mykey
+```
 
 ### What is next
 
