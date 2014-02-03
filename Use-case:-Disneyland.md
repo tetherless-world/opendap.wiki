@@ -68,9 +68,7 @@ libLAS-1.7.0/las2txt -i CA_OrangeCo_2011_000402.las -o CA_OrangeCo_2011_000402.t
 ...
 ```
 
-OPeNDAP doesn't support the LAS format, so we'll stuff it into [[NetCDF]]-4, which is [[HDF5]] compliant: [CA_OrangeCo_2011_000402.txt.cdl.nc.html](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.html).
-
-[GDAL](http://www.gdal.org/) might be able to read LAS, and OPeNDAP' gateway_module can tap into transformers to access LAS as a file type that it does know (e.g. [[HDF5]]). Or a [[NetCDF]] file would work just as well for this iteration.
+OPeNDAP doesn't support the [[LAS]] format, so we'll stuff it into [[NetCDF]]-4, which is [[HDF5]] compliant: [CA_OrangeCo_2011_000402.txt.cdl.nc.html](http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.html).
 
 ```
 :-(
