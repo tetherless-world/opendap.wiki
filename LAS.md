@@ -18,6 +18,6 @@ http://www.asprs.org/a/society/committees/standards/LAS_1_4_r11.pdf
 * http://www.liblas.org/compilation.html#prerequisites
     * Requires [Boost](http://www.boost.org/users/history/version_1_55_0.html)
         * _"The good news is that often, there's nothing to build."_ - We'll hope so and move on after uncompressing the tarball.
-    * *"Set Boost_INCLUDE_DIR if CMake cannot find it in a default location. Additionally, set Boost_LIBRARY_DIRS if it cannot find your libraries."* -[liblas.org](http://www.liblas.org/compilation.html#boost)
+    * *"Set `Boost_INCLUDE_DIR` if CMake cannot find it in a default location. Additionally, set `Boost_LIBRARY_DIRS` if it cannot find your libraries."* -[liblas.org](http://www.liblas.org/compilation.html#boost)
 
 ### What is next
