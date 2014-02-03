@@ -101,7 +101,12 @@ Then, a client can request a portion with the request: http://opendap.tw.rpi.edu
 That request returns HTTP Header:
 
 ```
-Link:
+HTTP/1.1 200 OK
+Link: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140203-1391455247-ab12>;
+  rel="http://www.w3.org/ns/prov#has_provenance";
+  anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140203-1391455247-ab12/response"
+Link: <http://opendap.tw.rpi.edu/prov-pingback/20140203-1391455247-ab12/mykey>;
+  rel="http://www.w3.org/ns/prov#pingback";
 ```
 
 Resolve [issue 32](https://github.com/tetherless-world/opendap/issues/32) to shorten the duration that the has_provenance link 404s before it 200s. 
@@ -124,6 +129,20 @@ $ cat 20140203-1391455247-ab12/source/opendap-provenance.ttl
 $ ./publish.sh
 ```
 
+The provenance records are then available as Linked Data:
+
+```
+$ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140203-1391455247-ab12
+...
+<http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140203-1391455247-ab12>
+    dcterms:modified "2014-02-03T19:43:27Z"^^xsd:dateTime ;
+    conversion:base_uri "http://opendap.tw.rpi.edu" ;
+    conversion:dataset_identifier "opendap-prov" ;
+    conversion:source_identifier "us" ;
+    conversion:version_identifier "20140203-1391455247-ab12" ;
+    a conversion:VersionedDataset, void:Dataset .
+...
+```
 ### What is next
 
 * http://comlmaps.org/how-to/layers-and-resources/oceanographic-data/global-hycom-model describes a data processing that we could use for the next use case.
