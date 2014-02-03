@@ -143,6 +143,9 @@ $ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/o
     a conversion:VersionedDataset, void:Dataset .
 ...
 ```
+
+TODO: Need a void:dataDump to get to the prov records themselves, and void:sparqlEndpoint or dcat:distribution to an sd:Service for that file loaded in http://opendap.tw.rpi.edu/sparql.
+
 ### What is next
 
 * http://comlmaps.org/how-to/layers-and-resources/oceanographic-data/global-hycom-model describes a data processing that we could use for the next use case.
