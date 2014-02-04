@@ -18,7 +18,7 @@ The following is a rendering of the Disneyland LiDAR.
 <a href="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland.pdf">
    <img src="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland.png"
         alt="activity diagram for provenance of Disneyland LiDAR"
-        width="600"/>
+        width="700"/>
 </a>
 
 [libLAS](http://www.liblas.org/download.html) is a set of tools to work with the [[LAS]] format, which is how USGS provides its LiDAR at http://earthexplorer.usgs.gov. Getting the LiDAR from USGS is kind of convoluted, but the example that we're using came from [CA_OrangeCo_2011_metadata.zip](http://dds.cr.usgs.gov/lidar/CA/2011/CA_OrangeCo_2011/metadata/CA_OrangeCo_2011_metadata.zip).
