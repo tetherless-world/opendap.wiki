@@ -11,9 +11,11 @@ This page describes a use case where a PROV pingback-enabled community collabora
 
 ### Let's get to it
 
-The following is a rendering of the Disneyland LiDAR.
+The following is a rendering of the Disneyland LiDAR used in this use case.
 
 <img src="https://github.com/tetherless-world/opendap/raw/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.png" alt="LiDAR of Disneyland" width="600"/>
+
+The following activity diagram shows the interactions between an OPeNDAP+PROV [pingback] server and one of its clients.
 
 <a href="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland.pdf">
    <img src="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland.png"
