@@ -13,5 +13,8 @@ Approach:
     * Model the transformations using [COGS](https://github.com/timrdf/pml/wiki/COGS).
     * Include [prov:has_provenance](http://www.w3.org/TR/prov-aq/#content-negotiation-redirection-and-link-headers) Link in HTTP responses, [served up by Prizms](https://github.com/tetherless-world/opendap/wiki/Use-case%3A-mockup-tracer#wiki-processing-data-from-opendap-using-http).
     * Include [prov:pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback) Link in HTTP responses, [accepted and served up by Prizms](https://github.com/tetherless-world/opendap/wiki/Use-case%3A-mockup-tracer#wiki-reporting-derivations-of-opendap-requests).
+* Apply to use cases
+    * [[Use case: mockup tracer]]
+    * [[Use case: Disneyland]]
 
 Note: We use the term *structural* to refer to any provenance that exists **before** OPeNDAP handles a request, and the term *behavioral* to refer to any provenance creating **during** the OPeNDAP's handling of a request.
