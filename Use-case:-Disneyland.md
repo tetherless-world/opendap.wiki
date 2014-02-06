@@ -192,6 +192,35 @@ $ cd 20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc92b3b
 $ cr-retrieve.sh -w
 ```
 
+__access.ttl__ contains:
+
+```
+#
+#3> <> dcterms:modified "2014-02-06T22:17:39.478793+00:00"^^xsd:dateTime .
+#
+
+@prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix conversion: <http://purl.org/twc/vocab/conversion/> .
+@prefix dcat:       <http://www.w3.org/ns/dcat#> .
+@prefix void:       <http://rdfs.org/ns/void#> .
+@prefix nfo:        <http://www.semanticdesktop.org/ontologies/nfo/#> .
+@prefix prov:       <http://www.w3.org/ns/prov#> .
+@prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#> .
+@prefix :           <http://opendap.tw.rpi.edu/id/> .
+
+<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc92b3b>
+   a void:Dataset, dcat:Dataset, conversion:PingbackDataset;
+   conversion:source_identifier  "provenanceweb-org";
+   conversion:dataset_identifier "prov-pingback";
+   prov:wasDerivedFrom :download_13ee2e4f64dffcc750356da9dcc92b3b;
+.
+
+:download_13ee2e4f64dffcc750356da9dcc92b3b
+   a dcat:Distribution;
+   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl>;
+.
+```
+
 #### Retrieving, verifying, and publishing the PROV pingback
 
 After retrieving, we need to verify it and publish it.
