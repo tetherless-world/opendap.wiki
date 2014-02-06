@@ -124,10 +124,10 @@ That request returns HTTP Header:
 
 ```
 HTTP/1.1 200 OK
-Link: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391724678-ab12>;
+Link: <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12>;
   rel="http://www.w3.org/ns/prov#has_provenance";
-  anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391724678-ab12/response"
-Link: <http://opendap.tw.rpi.edu/prov-pingback/20140206-1391724678-ab12/mykey>;
+  anchor="http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12/response"
+Link: <http://opendap.tw.rpi.edu/prov-pingback/20140206-1391726619-ab12/mykey>;
   rel="http://www.w3.org/ns/prov#pingback";
 ```
 
@@ -138,13 +138,13 @@ Resolve [issue 32](https://github.com/tetherless-world/opendap/issues/32) to sho
 ```
 $ cd /home/prizms/prizms/opendap/data/source/us/opendap-prov/version
 $ ls
-drwxr-xr-x 4 prizms prizms 4096 2014-02-03 19:43 20140206-1391724678-ab12
+drwxr-xr-x 4 prizms prizms 4096 2014-02-03 19:43 20140206-1391726619-ab12
 
-$ cat 20140206-1391724678-ab12/source/opendap-provenance.ttl 
+$ cat 20140206-1391726619-ab12/source/opendap-provenance.ttl 
 @prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix prov:    <http://www.w3.org/ns/prov#>.
 
-@base <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391724678-ab12/>.
+@base <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12/>.
 
 <response> a prov:Entity;
    dcterms:format <http://provenanceweb.org/formats/pronom/fmt/286>;
@@ -156,15 +156,15 @@ $ ./publish.sh
 The provenance records are then available as Linked Data:
 
 ```
-$ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391724678-ab12 
+$ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12 
 ...
-<http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391724678-ab12>
+<http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12>
     dcterms:modified "2014-02-03T19:43:27Z"^^xsd:dateTime ;
     conversion:base_uri "http://opendap.tw.rpi.edu" ;
     conversion:dataset_identifier "opendap-prov" ;
     conversion:source_identifier "us" ;
-    conversion:version_identifier "20140206-1391724678-ab12" ;
-    void:dataDump <http://opendap.tw.rpi.edu/source/us/file/opendap-prov/version/20140206-1391724678-ab12/conversion/us-opendap-prov-20140206-1391724678-ab12.ttl> ;
+    conversion:version_identifier "20140206-1391726619-ab12" ;
+    void:dataDump <http://opendap.tw.rpi.edu/source/us/file/opendap-prov/version/20140206-1391726619-ab12/conversion/us-opendap-prov-20140206-1391726619-ab12.ttl> ;
     a conversion:VersionedDataset, void:Dataset .
 ...
 ```
@@ -176,7 +176,7 @@ A void:dataDump links allows the consumer to get to the prov records themselves,
 Client downloads a point to 730241.txt and creates 730241.cdl to categorize the point as "Water", the provenance of this is at http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl, and the client reports this provenance back to opendap.tw.
 
 ```
-curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140206-1391724678-ab12/mykey
+curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140206-1391726619-ab12/mykey
 ```
 
 #### Prizms accepts the client's PROV pingback
@@ -186,9 +186,9 @@ On the server, we see the access metadata and can retrieve it.
 ```
 $ cd /home/prizms/prizms/opendap/data/source/provenanceweb-org/prov-pingback/version
 $ ls
-drwxr-xr-x 2 prizms prizms 4096 2014-02-03 20:32 20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc92b3b
-$ ls 20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc92b3b/access.ttl
-$ cd 20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc92b3b
+drwxr-xr-x 2 prizms prizms 4096 2014-02-03 20:32 20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc92b3b
+$ ls 20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc92b3b/access.ttl
+$ cd 20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc92b3b
 $ cr-retrieve.sh -w
 ```
 
@@ -208,7 +208,7 @@ __access.ttl__ contains:
 @prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#> .
 @prefix :           <http://opendap.tw.rpi.edu/id/> .
 
-<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc92b3b>
+<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc92b3b>
    a void:Dataset, dcat:Dataset, conversion:PingbackDataset;
    conversion:source_identifier  "provenanceweb-org";
    conversion:dataset_identifier "prov-pingback";
@@ -221,7 +221,7 @@ __access.ttl__ contains:
 .
 ```
 
-TODO: include `prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391724678-ab12/response>`.
+TODO: include `prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12/response>`.
 
 #### Retrieving, verifying, and publishing the PROV pingback
 
@@ -234,12 +234,12 @@ prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ .
 So that it can be available as Linked Data:
 
 ```
-curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc9
-<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc92b3b>
+curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc9
+<http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc92b3b>
    rdf:type ns2:VersionedDataset , ns0:Dataset ;                                       
    ns3:modified "2014-02-03T20:36:13Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
    ns2:source_identifier "provenanceweb-org" ;
-   ns2:version_identifier "20140206-1391724678-ab12-13ee2e4f64dffcc750356da9dcc92b3b" ;
+   ns2:version_identifier "20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc92b3b" ;
    ns2:base_uri "http://opendap.tw.rpi.edu" ;
    ns2:dataset_identifier "prov-pingback" .
 ```
