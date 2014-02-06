@@ -406,19 +406,19 @@ We reuse [URIs for file formats from provenanceweb.org](http://provenanceweb.org
 #
 :hdf_1 a foaf:Document, prov:Entity; 
    nfo:fileName   "monday.h5"; 
-   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/286>;
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/286>; # HDF5 1.0
 .
 :hdf_2 a foaf:Document, prov:Entity; 
    nfo:fileName   "tuesday.h5";
-   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/287>
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/287> # HDF5 2.0
 .
 :hdf_3 a foaf:Document, prov:Entity;
    nfo:fileName   "wednesday.h5";
-   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/283>
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/283> # netCDF-3 64-bit
 .
 :hdf_4 a foaf:Document, prov:Entity; 
    nfo:fileName   "thursday.h5";
-   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/282>
+   dcterms:format <http://provenanceweb.org/formats/pronom/fmt/282> # netCDF-3 Classic
 .
 
 <http://test.opendap.org/dap/data/h5/monday.h5>
