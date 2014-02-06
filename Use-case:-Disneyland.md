@@ -221,7 +221,7 @@ __access.ttl__ contains:
 .
 ```
 
-TODO: include `prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12/response>`.
+The access.ttl includes `prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12/response>` to point back to the request that the client made.
 
 #### Retrieving, verifying, and publishing the PROV pingback
 
@@ -231,7 +231,7 @@ After retrieving, we need to verify it and publish it.
 prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ ./retrieve.sh
 ```
 
-So that it can be available as Linked Data:
+So that it can be available as Linked Data (the dataset for the client's provenance has URI http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc92b3b):
 
 ```
 curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140206-1391726619-ab12-13ee2e4f64dffcc750356da9dcc9
