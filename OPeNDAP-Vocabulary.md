@@ -1,6 +1,6 @@
 This page outlines concepts that seem to be specific to OPeNDAP and thus may warrant a new RDFS vocabulary.
 
-http://prefix.cc/od is available.
+We just took http://prefix.cc/od.
 
 ### Constraint
 
