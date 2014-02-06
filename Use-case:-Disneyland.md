@@ -153,7 +153,7 @@ $ cat 20140206-1391726619-ab12/source/opendap-provenance.ttl
 $ ./publish.sh
 ```
 
-The provenance records are then available as Linked Data:
+The provenance records are then available as Linked Data (The URI for the dataset containing the provenance of the request is http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12).
 
 ```
 $ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391726619-ab12 
