@@ -170,7 +170,7 @@ Client downloads a point to 730241.txt and creates 730241.cdl to categorize the 
 curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140203-1391455247-ab12/mykey
 ```
 
-#### Prizms accepts the PROV pingback
+#### Prizms accepts the client's PROV pingback
 
 On the server, we see the access metadata and can retrieve it.
 
