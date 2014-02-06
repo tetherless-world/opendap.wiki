@@ -1,5 +1,7 @@
 This page outlines concepts that seem to be specific to OPeNDAP and thus may warrant a new RDFS vocabulary.
 
+http://prefix.cc/od is available.
+
 ### Constraint
 
 e.g. `northing%5B730342%5D,easting%5B730241%5D,altitude%5B730241%5D,intensity%5B730241%5D,category%5B730241%5D` applied to a DAP object.
