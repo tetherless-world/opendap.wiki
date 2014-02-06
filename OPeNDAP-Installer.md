@@ -77,7 +77,7 @@ The -d option you can specify a specific module. Or you can set to "all" which i
 
 this one we would just see debugging from the prov module:
 ```
-besctl start -d "/opt/opendap/branch/var/bes.debug,prov"
+sudo /opt/opendap/branch/bin/besctl start -d "/opt/opendap/branch/var/bes.debug,prov"
 ```
 
 ##### Shutting down OPeNDAP Manually
