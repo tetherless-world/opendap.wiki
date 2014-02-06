@@ -25,6 +25,8 @@ The following activity diagram illustrates the interactions between an OPeNDAP+P
         width="700"/>
 </a>
 
+#### Converting LAS to NetCDF-4 (aka HDF5)
+
 [libLAS](http://www.liblas.org/download.html) is a set of tools to work with the [[LAS]] format, which is how USGS provides its LiDAR at http://earthexplorer.usgs.gov. Getting the LiDAR from USGS is kind of convoluted, but the example that we're using came from [CA_OrangeCo_2011_metadata.zip](http://dds.cr.usgs.gov/lidar/CA/2011/CA_OrangeCo_2011/metadata/CA_OrangeCo_2011_metadata.zip).
 
 Let's grab it, remember where we got it from, and serve it in OPeNDAP at http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland :
@@ -106,6 +108,8 @@ data:
 }
 ```
 
+#### Requesting a portion of the LiDAR file
+
 Then, a client can request a portion with the request: http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.ascii?northing[730241],easting[730241],altitude[730241],intensity[730241],category[730241]. This subset isn't very interesting, since we're only getting the 7th data point in the series of points. It would be more interesting to select all uncategorized data points, but the current organization of our NetCDF file doesn't support that. This problem is more with OPeNDAP+NetCDF and not the provenance of OPeNDAP requests, so we'll look over this for now.
 
 That request returns HTTP Header:
@@ -120,6 +124,8 @@ Link: <http://opendap.tw.rpi.edu/prov-pingback/20140203-1391455247-ab12/mykey>;
 ```
 
 Resolve [issue 32](https://github.com/tetherless-world/opendap/issues/32) to shorten the duration that the has_provenance link 404s before it 200s. 
+
+#### OPeNDAP's provenance recording of the request
 
 ```
 $ cd /home/prizms/prizms/opendap/data/source/us/opendap-prov/version
@@ -154,13 +160,17 @@ $ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/o
 ...
 ```
 
-TODO: Need a void:dataDump to get to the prov records themselves, and void:sparqlEndpoint or dcat:distribution to an sd:Service for that file loaded in http://opendap.tw.rpi.edu/sparql.
+A void:dataDump links allows the consumer to get to the prov records themselves, and TODO: a void:sparqlEndpoint or dcat:distribution to an sd:Service for that file loaded in http://opendap.tw.rpi.edu/sparql.
+
+#### The client's derivation: categorizing the point as water
 
 Client downloads a point to 730241.txt and creates 730241.cdl to categorize the point as "Water", the provenance of this is at http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl, and the client reports this provenance back to opendap.tw.
 
 ```
 curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140203-1391455247-ab12/mykey
 ```
+
+#### Prizms accepts the PROV pingback
 
 On the server, we see the access metadata and can retrieve it.
 
@@ -172,6 +182,8 @@ $ ls 20140203-1391455247-ab12-13ee2e4f64dffcc750356da9dcc92b3b/access.ttl
 $ cd 20140203-1391455247-ab12-13ee2e4f64dffcc750356da9dcc92b3b
 $ cr-retrieve.sh -w
 ```
+
+#### Retrieving, verifying, and publishing the PROV pingback
 
 After retrieving, we need to verify it and publish it.
 
@@ -191,8 +203,6 @@ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/provenanceweb-
    ns2:base_uri "http://opendap.tw.rpi.edu" ;
    ns2:dataset_identifier "prov-pingback" .
 ```
-
-
 
 ### What is next
 
