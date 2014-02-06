@@ -25,7 +25,7 @@ The following activity diagram illustrates the interactions between an OPeNDAP+P
         width="700"/>
 </a>
 
-#### Converting LAS to NetCDF-4 (aka HDF5)
+#### Publishing the USGS LAS LiDAR as NetCDF-4 (aka HDF5) in OPeNDAP
 
 [libLAS](http://www.liblas.org/download.html) is a set of tools to work with the [[LAS]] format, which is how USGS provides its LiDAR at http://earthexplorer.usgs.gov. Getting the LiDAR from USGS is kind of convoluted, but the example that we're using came from [CA_OrangeCo_2011_metadata.zip](http://dds.cr.usgs.gov/lidar/CA/2011/CA_OrangeCo_2011/metadata/CA_OrangeCo_2011_metadata.zip).
 
