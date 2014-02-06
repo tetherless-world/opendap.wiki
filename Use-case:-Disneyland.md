@@ -164,6 +164,7 @@ $ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/o
     conversion:dataset_identifier "opendap-prov" ;
     conversion:source_identifier "us" ;
     conversion:version_identifier "20140206-1391724678-ab12" ;
+    void:dataDump <http://opendap.tw.rpi.edu/source/us/file/opendap-prov/version/20140206-1391724678-ab12/conversion/us-opendap-prov-20140206-1391724678-ab12.ttl> ;
     a conversion:VersionedDataset, void:Dataset .
 ...
 ```
