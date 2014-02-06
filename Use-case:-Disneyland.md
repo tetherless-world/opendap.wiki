@@ -25,6 +25,8 @@ The following activity diagram illustrates the interactions between an OPeNDAP+P
         width="700"/>
 </a>
 
+#### PROV diagram
+
 The following diagram shows a PROV representation of the OPeNDAP request used in this use case.
 
 <a href="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland-prov.pdf">
