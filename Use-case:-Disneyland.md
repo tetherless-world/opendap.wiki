@@ -221,6 +221,8 @@ __access.ttl__ contains:
 .
 ```
 
+TODO: include `prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140206-1391724678-ab12/response>`.
+
 #### Retrieving, verifying, and publishing the PROV pingback
 
 After retrieving, we need to verify it and publish it.
