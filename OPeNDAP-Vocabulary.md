@@ -18,6 +18,6 @@ Data definition (no data)
 
 DDS + the actual data
 
-#### NetCDF 4
+#### NetCDF-4
 
 NOT in PRONOM, which has 3 and 3 64-bit...
