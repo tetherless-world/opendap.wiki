@@ -9,3 +9,11 @@ e.g. `northing%5B730342%5D,easting%5B730241%5D,altitude%5B730241%5D,intensity%5B
 ### Formats
 
 https://github.com/tetherless-world/opendap/issues/45
+
+#### DDS
+
+Data definition (no data)
+
+#### DataDDS
+
+DDS + the actual data
