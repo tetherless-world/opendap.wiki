@@ -27,7 +27,7 @@ The following activity diagram illustrates the interactions between an OPeNDAP+P
 
 <a href="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland-prov.pdf">
    <img src="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland-prov.png"
-        width="700"/>
+        width="500"/>
 </a>
 #### Publishing the USGS LAS LiDAR as NetCDF-4 (aka HDF5) in OPeNDAP
 
