@@ -131,4 +131,4 @@ $ ls -lt | awk '{print $8}' | grep 2014 | head -1 | xargs -I {} cat {}/source/op
 
 Discussed on [2014 Jan 28](https://hackpad.com/OPeNDAPPROV-2014-Jan-28-W4umBFe61I7).
 
-
+2014 Feb 18, we decided that we do NOT need to model the individual data-dds entities that result from *each* BESContainer load. It is adequate to model the final data-dds after **all** loads. The extra detail could be added later if the need arises.
