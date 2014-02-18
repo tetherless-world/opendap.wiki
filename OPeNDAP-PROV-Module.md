@@ -120,6 +120,13 @@ Then, [restart OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP
 
 After you've run `autoreconf` and `./configure` once, you need only run `make ; make install`.
 
+The latest log can be found:
+
+```
+$ cd /home/prizms/prizms/opendap/data/source/us/opendap-prov/version
+$ ls -lt | awk '{print $8}' | grep 2014 | head -1 | xargs -I {} cat {}/source/opendap-provenance.ttl
+```
+
 #### Mapping TheBESKeys+TheBESLog to PROV
 
 Discussed on [2014 Jan 28](https://hackpad.com/OPeNDAPPROV-2014-Jan-28-W4umBFe61I7).
