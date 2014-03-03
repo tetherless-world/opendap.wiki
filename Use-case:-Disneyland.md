@@ -199,9 +199,9 @@ $ cat 20140303-1393872473-ab12/source/opendap-provenance.ttl
    prov:specializationOf <the-requested-url>;
    dcterms:format <http://provenanceweb.org/format/mime/text/plain>;
 .
-
-$ ./publish.sh
 ```
+
+[cron](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L177) uses "[cr-publish.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish.sh#L129) --idempotent" to invoke the [custom publish trigger](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh) for the dataset `opendap-prov`.
 
 The provenance records are then available as Linked Data (The URI for the dataset containing the provenance of the request is http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140303-1393872473-ab12).
 
