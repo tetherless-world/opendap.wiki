@@ -195,7 +195,10 @@ $ cd source/provenanceweb/opendap-disneyland/version/2014-Mar-03/manual
 $ pcurl.sh https://github.com/tetherless-world/opendap/raw/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.png
 $ ls
 CA_OrangeCo_2011_000402.png  CA_OrangeCo_2011_000402.png.prov.ttl
-$ cd ../; cr-publish.sh source/730241.txt* manual/CA_OrangeCo_2011_000402.png*
+$ cd ../; 
+$ cr-droid.sh manual/CA_OrangeCo_2011_000402.png > manual/cr-droid.ttl
+$ cr-droid.sh source/730241.txt                  > source/cr-droid.ttl
+$ cr-publish.sh source/730241.txt* manual/CA_OrangeCo_2011_000402.png* */cr-droid.ttl
 ```
 
 Dataset available as data dump [provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz](http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz)
