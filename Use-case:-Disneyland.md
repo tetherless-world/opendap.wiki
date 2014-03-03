@@ -173,7 +173,14 @@ A void:dataDump links allows the consumer to get to the prov records themselves,
 
 #### The client's derivation: categorizing the point as water
 
-Client downloads a point to 730241.txt and creates 730241.cdl to categorize the point as "Water", the provenance of this is at http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl, and the client reports this provenance back to opendap.tw.
+Client downloads a point to 730241.txt:
+
+```
+$ cd source/provenanceweb/opendap-disneyland/version/2014-Mar-03/source
+$ pcurl.sh 'http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.ascii?northing%5B730241%5D,easting%5B730241%5D,altitude%5B730241%5D,intensity%5B730241%5D,category%5B730241%5D' -n 730241 -e txt
+```
+
+and creates 730241.cdl to categorize the point as "Water", the provenance of this is at http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl, and the client reports this provenance back to opendap.tw.
 
 ```
 curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140206-1391726619-ab12/mykey
