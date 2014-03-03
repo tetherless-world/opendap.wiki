@@ -272,11 +272,8 @@ $ cr-retrieve.sh -w
 __access.ttl__ contains:
 
 ```
-#
-#3> <> dcterms:modified "2014-02-06T22:17:39.478793+00:00"^^xsd:dateTime .
-#
-
 @prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix foaf:       <http://xmlns.com/foaf/0.1/> .
 @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
 @prefix dcat:       <http://www.w3.org/ns/dcat#> .
 @prefix void:       <http://rdfs.org/ns/void#> .
@@ -289,12 +286,13 @@ __access.ttl__ contains:
    a void:Dataset, dcat:Dataset, conversion:PingbackDataset;
    conversion:source_identifier  "provenanceweb-org";
    conversion:dataset_identifier "prov-pingback";
+   prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140303-1393879480-ab12>;
    prov:wasDerivedFrom :download_92d82b6b2092807ca543c029bd93052a;
 .
 
 :download_92d82b6b2092807ca543c029bd93052a
    a dcat:Distribution;
-   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl>;
+   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz>;
 .
 ```
 
