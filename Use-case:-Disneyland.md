@@ -300,6 +300,8 @@ __access.ttl__ contains:
 
 The access.ttl includes `prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140303-1393879480-ab12/response>` to point back to the request that the client made.
 
+The access.ttl file is a trigger for Prizms to retrieve it.
+
 #### Retrieving, verifying, and publishing the PROV pingback
 
 After retrieving, we need to verify it and publish it.
