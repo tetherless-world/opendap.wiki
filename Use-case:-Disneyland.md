@@ -198,6 +198,7 @@ CA_OrangeCo_2011_000402.png  CA_OrangeCo_2011_000402.png.prov.ttl
 $ cd ../; 
 $ cr-droid.sh manual/CA_OrangeCo_2011_000402.png > manual/cr-droid.ttl
 $ cr-droid.sh source/730241.txt                  > source/cr-droid.ttl
+$ justify.sh source/730241.txt manual/CA_OrangeCo_2011_000402.png rendered
 $ cr-publish.sh source/730241.txt* manual/CA_OrangeCo_2011_000402.png* */cr-droid.ttl
 ```
 
