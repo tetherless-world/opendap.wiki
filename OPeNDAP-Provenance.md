@@ -11,16 +11,16 @@
 This page shows examples for modeling the provenance of different parts of the OPeNDAP system.
 
 * [Analyzing the SVN repository](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-analyzing-the-svn-repository)
-    * [Existing SVN tools](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#existing-svn-tools)
+    * [Existing SVN tools](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-existing-svn-tools)
     * [PROV-O from SVN XML Logs: Our Seedling Dataset](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#prov-o-from-svn-xml-logs-our-seedling-dataset)
-        * [An SVN Commit modeled as PROV](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#an-svn-commit-modeled-as-prov)
-    * [Linking SVN files to OPeNDAP modules: A two-part problem](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#linking-svn-files-to-opendap-modules-a-two-part-problem)
-        * [Problem 1/2: Knowing which SVN directories are "OPeNDAP Modules"](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules)
-        * [Problem 2/2: Grouping SVN Files by their Module/Directory Roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#problem-12-knowing-which-svn-directories-are-opendap-modules)
-            * [Walking the connections from SVN Commits to OPeNDAP Module roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#walking-the-connections-from-svn-commits-to-opendap-module-roots)
-* [Provenance of an OPeNDAP configuration](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-configuration)
-* [Provenance of an OPeNDAP module](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-module)
-* [Provenance of an OPeNDAP request handling](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-of-an-opendap-request-handling)
+        * [An SVN Commit modeled as PROV](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-an-svn-commit-modeled-as-prov)
+    * [Linking SVN files to OPeNDAP modules: A two-part problem](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-linking-svn-files-to-opendap-modules-a-two-part-problem)
+        * [Problem 1/2: Knowing which SVN directories are "OPeNDAP Modules"](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-problem-12-knowing-which-svn-directories-are-opendap-modules)
+        * [Problem 2/2: Grouping SVN Files by their Module/Directory Roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-problem-12-knowing-which-svn-directories-are-opendap-modules)
+            * [Walking the connections from SVN Commits to OPeNDAP Module roots](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-walking-the-connections-from-svn-commits-to-opendap-module-roots)
+* [Provenance of an OPeNDAP configuration](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-provenance-of-an-opendap-configuration)
+* [Provenance of an OPeNDAP module](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-provenance-of-an-opendap-module)
+* [Provenance of an OPeNDAP request handling](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-provenance-of-an-opendap-request-handling)
 * [Provenance pingback](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#provenance-pingback)
 
 ### Let's get to it
