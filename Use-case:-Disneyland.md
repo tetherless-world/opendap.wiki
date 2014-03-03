@@ -217,7 +217,7 @@ $ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/us/dataset/o
 ...
 ```
 
-A void:dataDump links allows the consumer to get to the prov records themselves, and TODO: a void:sparqlEndpoint or dcat:distribution to an sd:Service for that file loaded in http://opendap.tw.rpi.edu/sparql.
+The [void:dataDump link](http://opendap.tw.rpi.edu/source/us/file/opendap-prov/version/20140303-1393872473-ab12/conversion/us-opendap-prov-20140303-1393872473-ab12.ttl) allows the consumer to get to the prov records themselves, and TODO: a void:sparqlEndpoint or dcat:distribution to an sd:Service for that file loaded in http://opendap.tw.rpi.edu/sparql.
 
 #### The client's derivation: categorizing the point as water
 
