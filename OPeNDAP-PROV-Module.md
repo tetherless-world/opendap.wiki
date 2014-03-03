@@ -61,9 +61,21 @@ These are [Prizms-aligned configurations](https://github.com/timrdf/csv2rdf4lod-
 
 ```
 Prov.cr_data_root=/home/prizms/prizms/opendap/data/source
+```
+
+##### Provenance Records "SDV" source identifier
+
+```
 Prov.cr_source_id=us
+```
+
+##### Provenance Records "SDV" dataset identifier
+
+```
 Prov.cr_dataset_id=opendap-prov
 ```
+
+##### Dataset directory (combines the three above)
 
 or, alternatively, the three variables above can be expressed all in one:
 
