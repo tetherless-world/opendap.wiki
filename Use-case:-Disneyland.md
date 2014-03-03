@@ -298,14 +298,12 @@ __access.ttl__ contains:
 
 The access.ttl includes `prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140303-1393879480-ab12/response>` to point back to the request that the client made.
 
-The access.ttl file is a trigger for Prizms to retrieve it.
-
 #### Retrieving, verifying, and publishing the PROV pingback
 
-After retrieving, we need to verify it and publish it.
+The access.ttl file is a trigger for Prizms to retrieve it, which is done by cron with `cr-retrieve.sh -w --skip-if-exists`:
 
 ```
-prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ ./retrieve.sh
+prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ cr-retrieve.sh -w --skip-if-exists
 ```
 
 So that it can be available as Linked Data (the dataset for the client's provenance has URI http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140303-1393879480-ab12-92d82b6b2092807ca543c029bd93052a):
