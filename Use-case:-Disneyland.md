@@ -201,7 +201,11 @@ $ cr-droid.sh source/730241.txt                  > source/cr-droid.ttl
 $ cr-publish.sh source/730241.txt* manual/CA_OrangeCo_2011_000402.png* */cr-droid.ttl
 ```
 
-Dataset available as data dump [provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz](http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz)
+Dataset available as data dump [provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz](http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz)  the client reports this provenance back to opendap.tw.
+
+```
+curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz http://opendap.tw.rpi.edu/prov-pingback/20140303-1393872473-ab12/mykey
+```
 
 #### Prizms accepts the client's PROV pingback
 
