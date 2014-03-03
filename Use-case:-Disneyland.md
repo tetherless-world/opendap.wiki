@@ -313,8 +313,10 @@ provenanceweb-opendap-disneyland-2014-Mar-03.ttl.prov.ttl
 cr-droid.ttl
 ```
 
+The [Secondary Derivative Dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets) `pr-aggregate-pingbacks` 
+
 ```
-prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ 
+prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ cr-retrieve.sh -w --skip-if-exists
 ```
 
 So that it can be available as Linked Data (the dataset for the client's provenance has URI http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140303-1393879480-ab12-92d82b6b2092807ca543c029bd93052a):
