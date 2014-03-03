@@ -303,7 +303,18 @@ The access.ttl includes `prov:wasDerivedFrom <http://opendap.tw.rpi.edu/source/u
 The access.ttl file is a trigger for Prizms to retrieve it, which is done by cron with `cr-retrieve.sh -w --skip-if-exists`:
 
 ```
-prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ cr-retrieve.sh -w --skip-if-exists
+$ cd /home/prizms/prizms/opendap/data/source/provenanceweb-org/prov-pingback/version
+$ cr-retrieve.sh -w --skip-if-exists
+$ ls 20140303-1393879480-ab12-92d82b6b2092807ca543c029bd93052a/source
+provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz
+provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz.prov.ttl
+provenanceweb-opendap-disneyland-2014-Mar-03.ttl
+provenanceweb-opendap-disneyland-2014-Mar-03.ttl.prov.ttl
+cr-droid.ttl
+```
+
+```
+prizms@opendap:~/prizms/opendap/data/source/us/pr-aggregate-pingbacks/version$ 
 ```
 
 So that it can be available as Linked Data (the dataset for the client's provenance has URI http://opendap.tw.rpi.edu/source/provenanceweb-org/dataset/prov-pingback/version/20140303-1393879480-ab12-92d82b6b2092807ca543c029bd93052a):
