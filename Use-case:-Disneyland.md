@@ -191,11 +191,14 @@ curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/f
 #### The client's derivation: rendering the LiDAR as an image
 
 ```
+$ cd source/provenanceweb/opendap-disneyland/version/2014-Mar-03/manual
 $ pcurl.sh https://github.com/tetherless-world/opendap/raw/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.png
 $ ls
 CA_OrangeCo_2011_000402.png  CA_OrangeCo_2011_000402.png.prov.ttl
+$ cd ../; cr-publish.sh source/730241.txt* manual/CA_OrangeCo_2011_000402.png*
 ```
 
+Dataset available as data dump [provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz](http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz)
 
 #### Prizms accepts the client's PROV pingback
 
