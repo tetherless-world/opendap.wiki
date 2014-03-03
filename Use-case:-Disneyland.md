@@ -182,7 +182,7 @@ $ ls
 730241.txt  730241.txt.prov.ttl
 ```
 
-and creates 730241.cdl to categorize the point as "Water", the provenance of this is at http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl, and the client reports this provenance back to opendap.tw.
+and creates 730241.cdl to categorize the point as "Water", the provenance of this is at [730241.cdl.prov.ttl](http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl), and the client reports this provenance back to opendap.tw.
 
 ```
 curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Feb-03/manual/730241.cdl.prov.ttl http://opendap.tw.rpi.edu/prov-pingback/20140206-1391726619-ab12/mykey
