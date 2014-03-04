@@ -149,7 +149,6 @@ $ cat 20140304-1393961676-ab12/source/opendap-provenance.ttl
 
 @base <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140304-1393961676-ab12/>.
 
-
 <data-dds/1> a prov:Entity;
    dcterms:format <https://github.com/tetherless-world/opendap/issues/45#datadds>;
 .
@@ -160,24 +159,14 @@ $ cat 20140304-1393961676-ab12/source/opendap-provenance.ttl
    dcterms:format <https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Vocabulary#wiki-abstract-netcdf>;
 .
 
-# activity is: file read by module netcdf_handler and adds to datadds
-
 <data-dds/1> prov:wasDerivedFrom <used/1>;
 .
 
 <load/1> a prov:Activity;
          prov:wasAssociatedWith <http://opendap.tw.rpi.edu/id/component/netcdf_handler>;
-#        prov:qualifiedAssociation <load/1/association>;
          prov:used <used/1>;
          prov:generated <data-dds/1>;
 .
-
-# This is how one would model this if the loading handler (netcdf_handler) actually did the constraining
-#<load/1/association>;
-#   a prov:Association;
-#   prov:hadPlan <used/1/constraint>;
-#.
-
 
 <constraining> a prov:Activity;
    prov:wasAssociatedWith <http://opendap.tw.rpi.edu/id/component/dap_module>;
