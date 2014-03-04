@@ -239,7 +239,7 @@ curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/f
 #### The client's derivation: rendering the LiDAR as an image
 
 ```
-$ cd source/provenanceweb/opendap-disneyland/version/2014-Mar-03/manual
+$ cd source/provenanceweb/opendap-disneyland/version/2014-Mar-04/manual
 $ pcurl.sh https://github.com/tetherless-world/opendap/raw/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.png
 $ ls
 CA_OrangeCo_2011_000402.png  CA_OrangeCo_2011_000402.png.prov.ttl
@@ -250,10 +250,10 @@ $ justify.sh source/730241.txt manual/CA_OrangeCo_2011_000402.png rendered
 $ cr-publish.sh source/730241.txt* manual/CA_OrangeCo_2011_000402.png* */cr-droid.ttl
 ```
 
-Dataset available as data dump [provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz](http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz)  the client reports this provenance back to opendap.tw.
+Dataset available as data dump [provenanceweb-opendap-disneyland-2014-Mar-04.ttl.gz](http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-04/conversion/provenanceweb-opendap-disneyland-2014-Mar-04.ttl.gz)  the client reports this provenance back to opendap.tw.
 
 ```
-curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz http://opendap.tw.rpi.edu/prov-pingback/20140304-1393948965-ab12/mykey
+curl --data-urlencode provenance=http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-04/conversion/provenanceweb-opendap-disneyland-2014-Mar-04.ttl.gz http://opendap.tw.rpi.edu/prov-pingback/20140304-1393948965-ab12/mykey
 ```
 
 #### Prizms accepts the client's PROV pingback
@@ -292,7 +292,7 @@ __access.ttl__ contains:
 
 :download_d99a2dbf06b7d1e7cf6faf7e9720fd10
    a dcat:Distribution;
-   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz>;
+   dcat:downloadURL <http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-04/conversion/provenanceweb-opendap-disneyland-2014-Mar-04.ttl.gz>;
 .
 ```
 
@@ -306,10 +306,10 @@ The access.ttl file is a trigger for Prizms to retrieve it, which is done by cro
 $ cd /home/prizms/prizms/opendap/data/source/provenanceweb-org/prov-pingback/version
 $ cr-retrieve.sh -w --skip-if-exists
 $ ls 20140304-1393948965-ab12-d99a2dbf06b7d1e7cf6faf7e9720fd10/source
-provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz
-provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz.prov.ttl
-provenanceweb-opendap-disneyland-2014-Mar-03.ttl
-provenanceweb-opendap-disneyland-2014-Mar-03.ttl.prov.ttl
+provenanceweb-opendap-disneyland-2014-Mar-04.ttl.gz
+provenanceweb-opendap-disneyland-2014-Mar-04.ttl.gz.prov.ttl
+provenanceweb-opendap-disneyland-2014-Mar-04.ttl
+provenanceweb-opendap-disneyland-2014-Mar-04.ttl.prov.ttl
 cr-droid.ttl
 ```
 
