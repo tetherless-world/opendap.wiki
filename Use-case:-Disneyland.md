@@ -332,6 +332,17 @@ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/provenanceweb-
    ns2:dataset_identifier "prov-pingback" .
 ```
 
+```
+prefix prov: <http://www.w3.org/ns/prov#>
+
+select distinct ?derivation 
+{
+  ?derivation 
+  (prov:wasDerivedFrom | prov:wasQuotedFrom | prov:wasRevisionOf | prov:hadPrimarySource)+ 
+  <http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc.ascii?northing%5B730241%5D,easting%5B730241%5D,altitude%5B730241%5D,intensity%5B730241%5D,category%5B730241%5D> .
+}
+```
+
 ### What is next
 
 * http://comlmaps.org/how-to/layers-and-resources/oceanographic-data/global-hycom-model describes a data processing that we could use for the next use case.
