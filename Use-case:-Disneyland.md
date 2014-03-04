@@ -341,6 +341,32 @@ select distinct ?derivation
 }
 ```
 
+http://opendap.tw.rpi.edu/sparql
+
+```
+prefix prov:    <http://www.w3.org/ns/prov#>
+prefix dcterms: <http://purl.org/dc/terms/>
+prefix foaf:    <http://xmlns.com/foaf/0.1/>
+
+select distinct ?inputWWW ?client_copy ?client_derivation ?format ?formatL
+where {
+  ?response
+    foaf:isPrimaryTopicOf <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140304-1393967542-ab12>;
+    prov:wasDerivedFrom ?input .
+
+  ?input
+    prov:specializationOf ?inputWWW .
+
+  ?client_copy
+    (prov:wasDerivedFrom | prov:wasQuotedFrom) ?inputWWW .
+
+  ?client_derivation (prov:wasDerivedFrom | prov:wasQuotedFrom)+ ?client_copy .
+  optional{
+    ?client_derivation dcterms:format ?format 
+                            optional {?format dcterms:title ?formatL}
+  }
+}
+```
 ### What is next
 
 * http://comlmaps.org/how-to/layers-and-resources/oceanographic-data/global-hycom-model describes a data processing that we could use for the next use case.
