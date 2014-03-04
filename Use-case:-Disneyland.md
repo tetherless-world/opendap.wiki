@@ -336,5 +336,5 @@ curl -H "Accept: text/turtle" -L http://opendap.tw.rpi.edu/source/provenanceweb-
 
 * http://comlmaps.org/how-to/layers-and-resources/oceanographic-data/global-hycom-model describes a data processing that we could use for the next use case.
 
-requestid=20140303-1393879480-ab12
-pingbackid=92d82b6b2092807ca543c029bd93052a
+20140303-1393879480-ab12
+92d82b6b2092807ca543c029bd93052a
