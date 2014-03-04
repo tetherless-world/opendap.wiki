@@ -143,33 +143,41 @@ drwxr-xr-x 4 prizms prizms 4096 2014-02-03 19:43 20140304-1393961676-ab12
 $ cat 20140304-1393961676-ab12/source/opendap-provenance.ttl 
 @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#>.
 @prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix foaf:    <http://xmlns.com/foaf/0.1/>.
 @prefix prov:    <http://www.w3.org/ns/prov#>.
 @prefix pml:     <http://provenanceweb.org/ns/pml#>.
 
 @base <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140304-1393961676-ab12/>.
+
 
 <data-dds/1> a prov:Entity;
    dcterms:format <https://github.com/tetherless-world/opendap/issues/45#datadds>;
 .
 <used/1> a prov:Entity;
    rdfs:label "container name: /opt/opendap/branch/share/hyrax//ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc";
-   rdfs:comment " container type: nc";
+   prov:specializationOf <http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc>;
+   rdfs:comment " container type: stream";
    dcterms:format <https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Vocabulary#wiki-abstract-netcdf>;
 .
+
+# activity is: file read by module netcdf_handler and adds to datadds
 
 <data-dds/1> prov:wasDerivedFrom <used/1>;
 .
 
 <load/1> a prov:Activity;
          prov:wasAssociatedWith <http://opendap.tw.rpi.edu/id/component/netcdf_handler>;
+#        prov:qualifiedAssociation <load/1/association>;
          prov:used <used/1>;
          prov:generated <data-dds/1>;
 .
 
-<used/1/constraint> a pml:DeclarativePlan, prov:Plan, prov:Entity;
-   a <https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Vocabulary#Constraint>;
-   prov:value "northing%5B730241%5D,easting%5B730241%5D,altitude%5B730241%5D,intensity%5B730241%5D,category%5B730241%5D";
-.
+# This is how one would model this if the loading handler (netcdf_handler) actually did the constraining
+#<load/1/association>;
+#   a prov:Association;
+#   prov:hadPlan <used/1/constraint>;
+#.
+
 
 <constraining> a prov:Activity;
    prov:wasAssociatedWith <http://opendap.tw.rpi.edu/id/component/dap_module>;
@@ -194,9 +202,10 @@ $ cat 20140304-1393961676-ab12/source/opendap-provenance.ttl
 .
 
 <response> a prov:Entity;
-   rdfs:comment "Action: ascii";
+   foaf:isPrimaryTopicOf <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140304-1393961676-ab12>;
+   rdfs:comment "Action: stream";
    prov:wasDerivedFrom <used/1>;
-   prov:specializationOf <the-requested-url>;
+   prov:specializationOf <http://opendap.tw.rpi.edu/tomcat/opendap/ipaw2014/disneyland/CA_OrangeCo_2011_000402.txt.cdl.nc>;
    dcterms:format <http://provenanceweb.org/format/mime/text/plain>;
 .
 ```
