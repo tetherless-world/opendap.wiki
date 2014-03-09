@@ -4,6 +4,7 @@
 * [[Use case: mockup tracer]] is the first, simplest end-to-end use case.
 * This use case still assumes [[our branch of OPenDAP]], with [[OPeNDAP PROV Module]].
 * Wrestling with getting LAS format into [[HDF5]] or [[netCDF]] to serve it in OPeNDAP.
+* This use case is discussed in our [IPAW 2014 submission](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014).
 
 ### What we will cover
 
