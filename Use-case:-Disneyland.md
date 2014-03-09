@@ -15,7 +15,7 @@ The following image is a rendering of the Disneyland LiDAR used in this use case
 
 <img src="https://github.com/tetherless-world/opendap/raw/master/data/source/usgs-gov/earthexplorer/version/disneyland-2014-Jan-31/manual/CA_OrangeCo_2011_000402.png" alt="LiDAR of Disneyland" width="600"/>
 
-#### Activity diagram
+#### Sequence diagram
 
 The following activity diagram illustrates the interactions between an OPeNDAP+PROV [pingback] server and one of its clients.
 
