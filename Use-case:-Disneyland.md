@@ -21,7 +21,7 @@ The following activity diagram illustrates the interactions between an OPeNDAP+P
 
 <a href="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland.pdf">
    <img src="https://raw.github.com/tetherless-world/opendap/master/doc/disneyland.png"
-        alt="activity diagram for provenance of Disneyland LiDAR"
+        alt="sequence diagram for provenance of Disneyland LiDAR"
         width="700"/>
 </a>
 
