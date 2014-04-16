@@ -37,8 +37,8 @@ data quality evaluation framework [4], and Content-Preserving Graphics
 
 ### FOR MORE INFO
 
-[1] PROV: <http://www.w3.org/TR/prov-overview/>
-[2] OpeNDaP: <http://www.opendap.org/>
-[3] Prizms <https://github.com/timrdf/prizms/wiki>
-[4] DataFAQs <https://github.com/timrdf/DataFAQs/wiki>
-[5] http://ceur-ws.org/Vol-1034/LeboEtAl_COLD2013.pdf
+* [1] PROV: <http://www.w3.org/TR/prov-overview/>
+* [2] OpeNDaP: <http://www.opendap.org/>
+* [3] Prizms <https://github.com/timrdf/prizms/wiki>
+* [4] DataFAQs <https://github.com/timrdf/DataFAQs/wiki>
+* [5] http://ceur-ws.org/Vol-1034/LeboEtAl_COLD2013.pdf
