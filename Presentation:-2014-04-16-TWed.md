@@ -42,3 +42,4 @@ data quality evaluation framework [4], and Content-Preserving Graphics
 * [3] Prizms <https://github.com/timrdf/prizms/wiki>
 * [4] DataFAQs <https://github.com/timrdf/DataFAQs/wiki>
 * [5] http://ceur-ws.org/Vol-1034/LeboEtAl_COLD2013.pdf
+* http://bit.ly/lebo-twed-2014
