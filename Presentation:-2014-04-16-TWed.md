@@ -6,6 +6,7 @@ to deployed systems, using his current work extending OpeNDAP with
 PROV!
 
 * [slides](https://github.com/tetherless-world/opendap/raw/master/doc/presentations/2014.04.16_lebo_opendap-prov_twed.ppt.pdf) (13 MB)
+* Project [wiki](https://github.com/tetherless-world/opendap/wiki)
 
 ### ABSTRACT
 
