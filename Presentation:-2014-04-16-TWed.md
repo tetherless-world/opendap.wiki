@@ -1,6 +1,6 @@
 TWed Talk: Weds, 16 Apr (7p, Winslow 1140)
 
-Please join us TOMORROW (16 Apr) as TWC Ph.D. student Tim Lebo leads
+Please join us TOMORROW (16 Apr) as TWC Ph.D. student [Tim Lebo](http://tw.rpi.edu/instances/TimLebo) leads
 us in an interesting discussion of the challenges of adding provenance
 to deployed systems, using his current work extending OpeNDAP with
 PROV!
