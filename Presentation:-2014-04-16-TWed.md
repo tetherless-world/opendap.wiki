@@ -1,13 +1,12 @@
 TWed Talk: Weds, 16 Apr (7p, Winslow 1140)
-TITLE: "PROV and OpeNDAP"
-LEADER: Tim Lebo (TWC RPI)
 
 Please join us TOMORROW (16 Apr) as TWC Ph.D. student Tim Lebo leads
 us in an interesting discussion of the challenges of adding provenance
 to deployed systems, using his current work extending OpeNDAP with
 PROV!
 
-ABSTRACT:
+### ABSTRACT
+
 Adding provenance to existing systems can benefit users, but comes at
 an expense that may be difficult for some to justify. This trade-off
 can be overcome by increasing the value of provenance, by decreasing
@@ -24,7 +23,8 @@ an example host system, we investigate how PROV pingback could work in
 practice, demonstrate its potential, and identify outstanding issues
 that must be addressed before it can be widely adopted.
 
-BIOGRAPHY:
+### BIOGRAPHY
+
 Tim Lebo is a fifth year Ph.D. student on a campaign to capture,
 facilitate, and exploit the implicit connections throughout and among
 individual analytical processes, so that it is easier for analysts to
@@ -35,7 +35,8 @@ analyses, including Linked Data, PROV-O the PROV Ontology, DataFAQs
 data quality evaluation framework [4], and Content-Preserving Graphics
 [5].
 
-FOR MORE INFO:
+### FOR MORE INFO
+
 [1] PROV: <http://www.w3.org/TR/prov-overview/>
 [2] OpeNDaP: <http://www.opendap.org/>
 [3] Prizms <https://github.com/timrdf/prizms/wiki>
