@@ -21,6 +21,9 @@ A lot of the builds are listed at http://www.opendap.org/pub/source/.
 * The ESIP Federation advocates [OPeNDAP](http://wiki.esipfed.org/index.php/Making_Science_Data_Easier_to_Use_with_OPeNDAP)
     * Remote Access to Data--at a sub-file level
     * Presents data in (mostly) format-independent model
+* The three Dutch technological universities have a data center for publishing research datasets: http://data.3tu.nl/repository/ See an example of published data: http://data.3tu.nl/repository/uuid:6cb98f84-f0de-47d4-8a2c-d6aaeaf5db08
+ 
+Also of interest is that they endorse netCDF and OPeNDAP, and are working on Linked Data.
 
 ### Publications that use OPeNDAP to do their analysis
 
