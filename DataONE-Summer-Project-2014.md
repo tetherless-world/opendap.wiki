@@ -4,4 +4,5 @@ This summer project is extending the work that Tim and Patrick did January-March
 
 ### DataOne Materials
 
-Our DataOne Notebook is at https://notebooks.dataone.org/prov-trace/
+* The official project description for the summer effort is at TODO.
+* Our DataOne Notebook is at https://notebooks.dataone.org/prov-trace/
