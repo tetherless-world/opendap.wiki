@@ -1,6 +1,6 @@
 [Summer project 2014](DataONE Summer Project 2014 ):
 
-* [2014 May 27](https://hackpad.com/OPeNDAPPROV-27-May-2014-yKcDf4i2DF5)
+* [2014 May 27](https://hackpad.com/OPeNDAPPROV-27-May-2014-yKcDf4i2DF5) (Implementation review/overview; planning for summer effort)
 
 First quarter 2014:
 
