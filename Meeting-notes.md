@@ -1,3 +1,9 @@
+Summer project 2014:
+
+* [2014 May 27](https://hackpad.com/OPeNDAPPROV-27-May-2014-yKcDf4i2DF5)
+
+First quarter 2014:
+
 * [2014 Feb 18](https://hackpad.com/OPeNDAPPROV-2014-Feb-06-bMJ1u5wmdu0)
 * [2014 Feb 12](https://docs.google.com/document/d/1yBdymrHwNEBW28QgoE6JvHpdme5TrV-47G-DKGhbHjM/edit#) (Coordination meeting with ODSIP developers James and Nathan)
 * [2014 Feb 06](https://hackpad.com/OPeNDAPPROV-2014-Feb-06-SiBLdOMbWkN) (BES adding HTTP Link response headers)
