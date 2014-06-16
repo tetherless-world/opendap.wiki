@@ -1,6 +1,6 @@
 [Summer project 2014](DataONE Summer Project 2014 ):
 
-* [2014 Jun 09](https://hackpad.com/OPeNDAPProv-June-3-2014-NuEBzhSXvLQ) (Storyboarding for OPeNDAP splash pages, discussion of structural OPeNDAP provenance)
+* [2014 Jun 09](...) (Storyboarding for OPeNDAP splash pages, discussion of structural OPeNDAP provenance)
 * [2014 Jun 03](https://hackpad.com/OPeNDAPProv-June-3-2014-NuEBzhSXvLQ) (Prizms developer install, locating DOAP OPeNDAP entries)
 * [2014 May 27](https://hackpad.com/OPeNDAPPROV-27-May-2014-yKcDf4i2DF5) (Implementation review/overview; planning for summer effort)
 
