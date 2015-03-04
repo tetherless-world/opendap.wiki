@@ -7,7 +7,7 @@
 
 This page describes the SVN Log XML format returned by the command `svn log -v --xml`. We'll use the SVN XML log of https://scm.opendap.org/svn/tags as an example ([tags.log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/version/svn/manual/tags.log)).
 
-[data/source/opendap-org/opendap/src/grddl.xsl](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl) will transform the SVN Log XML into [PROV-O](http://www.w3.org/TR/prov-o/), following suit (mostly) with http://git2prov.org's modeling of the provenance of Git repositories. **UPDATE** Since this project, we've since created https://github.com/timrdf/pvcs/wiki/svn2prov as part of a broader attempt to unify provenance modeling of Version Control Systems -- see the newer implementation there that aligns more fully with other VCSs.
+[data/source/opendap-org/opendap/src/grddl.xsl](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl) will transform the SVN Log XML into [PROV-O](http://www.w3.org/TR/prov-o/), following suit (mostly) with http://git2prov.org's modeling of the provenance of Git repositories. **UPDATE** Since this project, we've created https://github.com/timrdf/pvcs/wiki/svn2prov as part of a broader attempt to unify provenance modeling of Version Control Systems -- see the newer implementation there that aligns more fully with other VCSs.
 
 ### Let's get to it
 
